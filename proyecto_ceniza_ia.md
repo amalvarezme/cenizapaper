@@ -16,7 +16,7 @@ Proponemos desarrollar modelos de visión por computador **ligeros (≤ 5 M de p
 - Los modelos publicados que lo automatizan (ViT, XGBoost) **no están diseñados para equipos de bajo costo** y se entrenaron sin muestras colombianas.
 - Las comunidades expuestas a la caída de ceniza (Manizales, Pasto, Popayán, Villamaría, municipios del Huila y Tolima) tienen poco acceso a herramientas que les permitan **entender y observar** la ceniza.
 
-**Pregunta de investigación:** ¿un modelo de menos de 5 M de parámetros, cuantizado a INT8 y ejecutado en un celular, alcanza una exactitud cercana a la del modelo de referencia (Vision Transformer, ≈ 93 % de exactitud sobre VolcAshDB) al clasificar componentes de ceniza volcánica colombiana?
+**Pregunta de investigación:** ¿un modelo de menos de 5 M de parámetros, cuantizado a INT8 y ejecutado en un celular, alcanza un desempeño cercano al del modelo de referencia (Vision Transformer, F1 macro de 0,93 sobre VolcAshDB) al clasificar componentes de ceniza volcánica colombiana?
 
 ## 3. Objetivos
 
@@ -75,7 +75,7 @@ Desarrollar y validar un sistema de morfometría y clasificación de partículas
 
 **Estrategia de entrenamiento**
 1. Preentrenamiento en ImageNet → ajuste fino en VolcAshDB v2 → ajuste fino en el conjunto colombiano.
-2. **Destilación de conocimiento**: un docente grande (ViT, que en la literatura alcanza ≈ 93 % de exactitud) entrena al modelo ligero.
+2. **Destilación de conocimiento**: un docente grande (ViT, que en la literatura alcanza F1 macro de 0,93) entrena al modelo ligero.
 3. **Adaptación de dominio** entre lupa y celular: aumentos de color y desenfoque, normalización de estilo y, si hace falta, adaptación no supervisada.
 4. **Modelo híbrido**: la red recibe la imagen y además los descriptores morfométricos (fusión tardía), lo que mejora la interpretabilidad.
 5. Manejo del desbalance de clases: *focal loss* y muestreo balanceado.
@@ -135,7 +135,7 @@ Desarrollar y validar un sistema de morfometría y clasificación de partículas
 
 ## 10. Referencias clave
 - Benet, D., Costa, F., Widiwijayanti, C., et al. (2024). VolcAshDB: a Volcanic Ash DataBase of classified particle images and features. *Bulletin of Volcanology*. https://doi.org/10.1007/s00445-023-01695-4
-- Benet, D., Costa, F., & Widiwijayanti, C. (2024). [Clasificación de ceniza con XGBoost y Vision Transformer sobre VolcAshDB; verificar título exacto]. *Geochemistry, Geophysics, Geosystems*. https://doaj.org/article/f79d41b2dc0142378201fbed708906ec
+- Benet, D., Costa, F., & Widiwijayanti, C. (2024). Volcanic ash classification through machine learning. *Geochemistry, Geophysics, Geosystems*. https://doi.org/10.1029/2023GC011224
 - Benet, D., et al. (2025). A repository-hosted dataset of volcanic ash particle images and features. *Scientific Data*. https://doi.org/10.1038/s41597-025-04942-9
 - VolcAshDB dataset (Figshare). https://figshare.com/collections/VolcAshDB_Dataset_of_classified_volcanic_ash_particle_images_and_features/7644656
 - Shoji, D., Noguchi, R., Otsuki, S., & Hino, H. (2018). Classification of volcanic ash particles using a convolutional neural network and probability. *Scientific Reports*, 8, 8111. https://doi.org/10.1038/s41598-018-26200-2
