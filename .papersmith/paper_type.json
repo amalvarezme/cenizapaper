@@ -1,0 +1,161 @@
+{
+ "scores": [
+  {
+   "type": "applied-ai",
+   "status": "available",
+   "line": "experimental",
+   "score": 100,
+   "raw": 4.0,
+   "matched": [
+    "deep learning",
+    "transformer",
+    "model"
+   ],
+   "pool_matched": [
+    "machine learning",
+    "deep learning",
+    "architecture",
+    "transformer",
+    "classifier",
+    "algorithm",
+    "baseline",
+    "network",
+    "neural",
+    "propos",
+    "model"
+   ],
+   "variant": null
+  },
+  {
+   "type": "review",
+   "status": "available",
+   "line": "review",
+   "score": 19,
+   "raw": 0.75,
+   "matched": [],
+   "pool_matched": [
+    "state of the art",
+    "systematic",
+    "review"
+   ],
+   "variant": null
+  },
+  {
+   "type": "observational-measurement",
+   "status": "available",
+   "line": "observational-measurement",
+   "score": 50,
+   "raw": 2.0,
+   "matched": [
+    "accuracy"
+   ],
+   "pool_matched": [
+    "cross-sectional",
+    "sensitivity",
+    "specificity",
+    "prediction",
+    "indicator",
+    "accuracy",
+    "patients",
+    "diagnos",
+    "survey"
+   ],
+   "variant": "diagnostic-validation"
+  },
+  {
+   "type": "experiment-intervention",
+   "status": "available",
+   "line": "experiment-intervention",
+   "score": 12,
+   "raw": 0.5,
+   "matched": [],
+   "pool_matched": [
+    "treatment",
+    "crop"
+   ],
+   "variant": "field-experiment"
+  },
+  {
+   "type": "qualitative-participatory",
+   "status": "available",
+   "line": "qualitative-participatory",
+   "score": 6,
+   "raw": 0.25,
+   "matched": [],
+   "pool_matched": [
+    "qualitative"
+   ],
+   "variant": "qualitative-mixed"
+  },
+  {
+   "type": "hardware",
+   "status": "available",
+   "line": "hardware",
+   "score": 75,
+   "raw": 3.0,
+   "matched": [
+    "embedded",
+    "low-cost"
+   ],
+   "pool_matched": [
+    "microcontroller",
+    "instrument",
+    "hardware",
+    "low-cost",
+    "device",
+    "iot"
+   ],
+   "variant": null
+  },
+  {
+   "type": "lab-simulation",
+   "status": "available",
+   "line": "lab-simulation",
+   "score": 0,
+   "raw": 0.0,
+   "matched": [],
+   "pool_matched": [],
+   "variant": null
+  },
+  {
+   "type": "data-resource",
+   "status": "available",
+   "line": "data-resource",
+   "score": 50,
+   "raw": 2.0,
+   "matched": [
+    "dataset"
+   ],
+   "pool_matched": [
+    "repository",
+    "challenge",
+    "benchmark",
+    "database",
+    "dataset"
+   ],
+   "variant": null
+  },
+  {
+   "type": "restructured-draft",
+   "status": "available",
+   "line": "restructure",
+   "score": 0,
+   "raw": 0.0,
+   "matched": [],
+   "pool_matched": [],
+   "variant": null
+  }
+ ],
+ "suggested": "applied-ai",
+ "confidence": "medium",
+ "idea_sha256": "f8279e52d9caf84e4650389cf9b7e55c1e47b29ffd24adb08f69e409329dbca9",
+ "pool_sha256": "a52a43133a57531d03a7e4fb1c42517d52c34267fbeb455e35efcd45ebb43f1f",
+ "computed_at": "2026-12-07T20:27:37Z",
+ "agreed": "applied-ai",
+ "agreed_variant": null,
+ "agreed_by": "operator",
+ "agreed_at": "2026-12-07T20:29:25Z",
+ "agreed_idea_sha256": "f8279e52d9caf84e4650389cf9b7e55c1e47b29ffd24adb08f69e409329dbca9",
+ "agreed_rationale": "The contribution is a lightweight distilled and quantized method for ash componentry classification on edge devices, tested against baselines.",
+ "agreed_stale": false
+}
