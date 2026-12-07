@@ -1,0 +1,195 @@
+{
+  "edges": [],
+  "generated_from": {
+    "papersmith.yaml": "7c41c9ca58133870eae242a24e806e2b2325f46de59d7920b0e7958e2178e7fd"
+  },
+  "nodes": [
+    {
+      "detail": "",
+      "id": "topic",
+      "label": "Volcanic ash particle detection and classification with lightweight deep learning models for edge deployment, with educational and community transfer in Colombia",
+      "paper_blocks": [],
+      "source": {
+        "locator": "topic",
+        "path": "papersmith.yaml"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "topic"
+    },
+    {
+      "detail": "",
+      "id": "problem:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "paper-writing (mark fact problem-statement) or proposal-deliberation (sky problem)",
+        "reason": "fact problem-statement not declared and no sky problem planet",
+        "state": "missing"
+      },
+      "type": "problem"
+    },
+    {
+      "detail": "",
+      "id": "pillar:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "proposal-deliberation (pillars in the revision's .sky.json)",
+        "reason": "no pillars in the latest proposal sky nor in .papersmith/model_spec.json",
+        "state": "missing"
+      },
+      "type": "pillar"
+    },
+    {
+      "detail": "",
+      "id": "hypothesis:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "proposal-deliberation (sky hypotheses) or experimental-deliberation (protocol)",
+        "reason": "no hypotheses in the proposal sky nor in the experiments protocol",
+        "state": "missing"
+      },
+      "type": "hypothesis"
+    },
+    {
+      "detail": "",
+      "id": "sota:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "paper-writing (citations in paper/main.tex) over the plausibility atlas",
+        "reason": "the manuscript cites no reference yet",
+        "state": "missing"
+      },
+      "type": "sota"
+    },
+    {
+      "detail": "",
+      "id": "base_concept:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "paper-writing (materials-and-methods.mm-borrowed-machinery)",
+        "reason": "no displayed equation in materials-and-methods.mm-borrowed-machinery (paper/main.tex does not exist yet)",
+        "state": "missing"
+      },
+      "type": "base_concept"
+    },
+    {
+      "detail": "",
+      "id": "novelty_concept:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "paper-writing (materials-and-methods.mm-proposal) or proposal-deliberation (equations)",
+        "reason": "no displayed equation in materials-and-methods.mm-proposal, no proposal equation and no declared contributions",
+        "state": "missing"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "detail": "",
+      "id": "experiment:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "experimental-deliberation (experiments/experiments-*-vNN.md)",
+        "reason": "no experiments protocol and no fact experimental-design",
+        "state": "missing"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "finding:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "proposal-implementation / experimental-implementation (Results/discussion.json)",
+        "reason": "no Results/discussion.json with hypotheses yet",
+        "state": "missing"
+      },
+      "type": "finding"
+    },
+    {
+      "detail": "",
+      "id": "conclusion:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "paper-writing (conclusions.concl-block-*)",
+        "reason": "no conclusions.concl-block-* written and no discussion summary (paper/main.tex does not exist yet)",
+        "state": "missing"
+      },
+      "type": "conclusion"
+    }
+  ],
+  "protocol": "",
+  "schema": "papersmith.manuscript-graph/v1",
+  "summary": {
+    "counts": {
+      "base_concept": 0,
+      "conclusion": 0,
+      "experiment": 0,
+      "finding": 0,
+      "hypothesis": 0,
+      "novelty_concept": 0,
+      "pillar": 0,
+      "problem": 0,
+      "sota": 0,
+      "topic": 1
+    },
+    "edges": 0,
+    "missing": [
+      "problem",
+      "pillar",
+      "hypothesis",
+      "sota",
+      "base_concept",
+      "novelty_concept",
+      "experiment",
+      "finding",
+      "conclusion"
+    ]
+  },
+  "superseded": []
+}

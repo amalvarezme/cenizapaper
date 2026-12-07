@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-07T20:13:31Z",
+  "bank": {
+    "choice": "banco-lia",
+    "server": "banco-lia",
+    "compatible": true,
+    "tools": [
+      "search_bank",
+      "get_item",
+      "related_items",
+      "lab_capabilities",
+      "taxonomy",
+      "export_to_insumos"
+    ],
+    "available": true,
+    "reason": null,
+    "checked_at": "2026-12-07T20:13:31Z"
+  },
+  "profile": {
+    "orcid": null,
+    "openalex_author": null,
+    "scholar_url": null,
+    "display_name": null,
+    "works_count": null,
+    "topics": [],
+    "source": null,
+    "reason": null
+  },
+  "experience": {
+    "level": null,
+    "methods": [],
+    "resources": [],
+    "time": null
+  },
+  "interests": {
+    "keywords": [],
+    "domain": null,
+    "admired_paper": null
+  },
+  "topics": [],
+  "chosen": {
+    "topic_ids": [],
+    "note": null
+  },
+  "draft": {
+    "text": "",
+    "source_topics": [],
+    "gate": {
+      "ok": false,
+      "score": null,
+      "missing": []
+    },
+    "approved": false,
+    "approved_at": null
+  },
+  "history": [
+    {
+      "at": "2026-12-07T20:13:31Z",
+      "step": "bank"
+    }
+  ]
+}
