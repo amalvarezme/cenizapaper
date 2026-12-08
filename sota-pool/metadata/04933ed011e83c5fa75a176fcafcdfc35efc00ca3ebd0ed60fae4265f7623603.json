@@ -1,0 +1,19 @@
+{
+  "identifier": "2012.12877",
+  "resolver": "asta",
+  "metadata_digest": "04933ed011e83c5fa75a176fcafcdfc35efc00ca3ebd0ed60fae4265f7623603",
+  "title": "Training data-efficient image transformers & distillation through attention",
+  "doi": "10.48550/arXiv.2012.12877",
+  "year": 2020,
+  "full_text_url": null,
+  "authors": [
+    "Hugo Touvron",
+    "M. Cord",
+    "M. Douze",
+    "Francisco Massa",
+    "Alexandre Sablayrolles",
+    "H. J\u00e9gou"
+  ],
+  "venue": "ArXiv",
+  "abstract": "Recently, neural networks purely based on attention were shown to address image understanding tasks such as image classification. However, these visual transformers are pre-trained with hundreds of millions of images using an expensive infrastructure, thereby limiting their adoption. In this work, we produce a competitive convolution-free transformer by training on Imagenet only. We train them on a single computer in less than 3 days. Our reference vision transformer (86M parameters) achieves top-1 accuracy of 83.1% (single-crop evaluation) on ImageNet with no external data. More importantly, we introduce a teacher-student strategy specific to transformers. It relies on a distillation token ensuring that the student learns from the teacher through attention. We show the interest of this token-based distillation, especially when using a convnet as a teacher. This leads us to report results competitive with convnets for both Imagenet (where we obtain up to 85.2% accuracy) and when transferring to other tasks. We share our code and models."
+}

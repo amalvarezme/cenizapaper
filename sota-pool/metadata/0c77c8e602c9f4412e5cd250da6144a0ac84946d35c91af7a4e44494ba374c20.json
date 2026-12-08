@@ -1,0 +1,19 @@
+{
+  "identifier": "1608.02989",
+  "resolver": "asta",
+  "metadata_digest": "0c77c8e602c9f4412e5cd250da6144a0ac84946d35c91af7a4e44494ba374c20",
+  "title": "Deep Convolutional Neural Networks for Microscopy-Based Point of Care Diagnostics",
+  "doi": "10.48550/arXiv.1608.02989",
+  "year": 2016,
+  "full_text_url": null,
+  "authors": [
+    "J. Quinn",
+    "Rose Nakasi",
+    "Pius K. B. Mugagga",
+    "P. Byanyima",
+    "L. William",
+    "A. Andama"
+  ],
+  "venue": "Machine Learning in Health Care",
+  "abstract": "Point of care diagnostics using microscopy and computer vision methods have been applied to a number of practical problems, and are particularly relevant to low-income, high disease burden areas. However, this is subject to the limitations in sensitivity and specificity of the computer vision methods used. In general, deep learning has recently revolutionised the field of computer vision, in some cases surpassing human performance for other object recognition tasks. In this paper, we evaluate the performance of deep convolutional neural networks on three different microscopy tasks: diagnosis of malaria in thick blood smears, tuberculosis in sputum samples, and intestinal parasite eggs in stool samples. In all cases accuracy is very high and substantially better than an alternative approach more representative of traditional medical imaging techniques."
+}

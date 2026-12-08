@@ -1,0 +1,422 @@
+{
+  "cite_source": "none",
+  "extra_systems": [],
+  "generated_from": {
+    "atlas.json": "fefcf565b3399ad598712633e15e671624452729edebfa2e02d0225c9cf1c388",
+    "candidates.json": "3ae072a6ba1852e4edf9ddde88862a6c8bfc83a65896b845d9f4a24b460ae2bb",
+    "evidence": null,
+    "main.tex": null,
+    "refs.bib": null
+  },
+  "schema": "papersmith.atlas-manuscript/v1",
+  "summary": {
+    "cited_keys": 0,
+    "cited_systems": 0,
+    "extra_cited": 0,
+    "systems_total": 40,
+    "uncited_systems": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S19",
+      "S20",
+      "S21",
+      "S22",
+      "S23",
+      "S24",
+      "S25",
+      "S26",
+      "S27",
+      "S28",
+      "S29",
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34",
+      "S35",
+      "S36",
+      "S37",
+      "S38",
+      "S39",
+      "S40"
+    ]
+  },
+  "systems": [
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S01",
+      "matches": [],
+      "title": "VolcAshDB: a Volcanic Ash DataBase of classified particle images and features (2024)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S02",
+      "matches": [],
+      "title": "A repository-hosted dataset of volcanic ash particle images and features (2025)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S03",
+      "matches": [],
+      "title": "Classification of volcanic ash particles using a convolutional neural network and probability (2018)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S04",
+      "matches": [],
+      "title": "Shape recognition of volcanic ash by simple convolutional neural network (2017)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S05",
+      "matches": [],
+      "title": "Volcanic Ash Classification Through Machine Learning (2024)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S06",
+      "matches": [],
+      "title": "Detection of ice core particles via deep neural networks (2023)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S07",
+      "matches": [],
+      "title": "Optimising shape analysis to quantify volcanic ash morphology (2015)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S08",
+      "matches": [],
+      "title": "DendroScan: an open source tool to conduct comparative statistical tests and dendrogrammatic analyses on particle morphometry (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S09",
+      "matches": [],
+      "title": "Searching for MobileNetV3 (2019)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S10",
+      "matches": [],
+      "title": "MobileNetV4 - Universal Models for the Mobile Ecosystem (2024)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S11",
+      "matches": [],
+      "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks (2019)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S12",
+      "matches": [],
+      "title": "Lightweight Deep Learning for Resource-Constrained Environments: A Survey (2024)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S13",
+      "matches": [],
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks (2018)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S14",
+      "matches": [],
+      "title": "MS-YOLO: Infrared Object Detection for Edge Deployment via MobileNetV4 and SlideLoss (2025)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S15",
+      "matches": [],
+      "title": "Distilling the Knowledge in a Neural Network (2015)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S16",
+      "matches": [],
+      "title": "Training data-efficient image transformers & distillation through attention (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S17",
+      "matches": [],
+      "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference (2017)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S18",
+      "matches": [],
+      "title": "Integer Quantization for Deep Learning Inference: Principles and Empirical Evaluation (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S19",
+      "matches": [],
+      "title": "A Comprehensive Benchmark of Deep Learning Libraries on Mobile Devices (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S20",
+      "matches": [],
+      "title": "MCUNet: Tiny Deep Learning on IoT Devices (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S21",
+      "matches": [],
+      "title": "MCUNetV2: Memory-Efficient Patch-based Inference for Tiny Deep Learning (2021)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S22",
+      "matches": [],
+      "title": "Deep learning enhanced mobile-phone microscopy (2017)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S23",
+      "matches": [],
+      "title": "Automated screening of sickle cells using a smartphone-based microscope and deep learning (2019)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S24",
+      "matches": [],
+      "title": "Deep Learning for Smartphone-Based Malaria Parasite Detection in Thick Blood Smears (2019)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S25",
+      "matches": [],
+      "title": "Deep Convolutional Neural Networks for Microscopy-Based Point of Care Diagnostics (2016)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S26",
+      "matches": [],
+      "title": "Softmax-Free Linear Transformers (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S27",
+      "matches": [],
+      "title": "Random Features for Kernel Approximation: A Survey on Algorithms, Theory, and Beyond (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S28",
+      "matches": [],
+      "title": "LMS-ViT: a multi-scale vision transformer approach for real-time smartphone-based skin cancer detection (2025)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S29",
+      "matches": [],
+      "title": "An Optimized Hybrid Transformer for Enhanced Ultra-Fine-Grained Thin Sections Categorization via Integrated Region-to-Region and Token-to-Token Approaches (2023)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S30",
+      "matches": [],
+      "title": "Deep Kernel Learning (2015)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S31",
+      "matches": [],
+      "title": "Calibrating Deep Convolutional Gaussian Processes (2018)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S32",
+      "matches": [],
+      "title": "Rethinking Attention with Performers (2020)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S33",
+      "matches": [],
+      "title": "Nyströmformer: A Nystöm-based Algorithm for Approximating Self-Attention (2021)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S34",
+      "matches": [],
+      "title": "Vision Xformers: Efficient Attention for Image Classification (2021)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S35",
+      "matches": [],
+      "title": "MobileViT: Light-weight, General-purpose, and Mobile-friendly Vision Transformer (2021)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S36",
+      "matches": [],
+      "title": "A Simple Approach to Improve Single-Model Deep Uncertainty via Distance-Awareness (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S37",
+      "matches": [],
+      "title": "EfficientViT: Multi-Scale Linear Attention for High-Resolution Dense Prediction (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S38",
+      "matches": [],
+      "title": "EfficientFormer: Vision Transformers at MobileNet Speed (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S39",
+      "matches": [],
+      "title": "TinyViT: Fast Pretraining Distillation for Small Vision Transformers (2022)"
+    },
+    {
+      "blocks": [],
+      "cite_keys": [],
+      "cited": false,
+      "claims": [],
+      "id": "S40",
+      "matches": [],
+      "title": "Calibrating Transformers via Sparse Gaussian Processes (2023)"
+    }
+  ]
+}

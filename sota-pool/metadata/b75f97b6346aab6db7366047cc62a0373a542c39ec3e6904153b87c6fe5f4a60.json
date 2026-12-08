@@ -1,0 +1,17 @@
+{
+  "identifier": "10.1007/978-3-031-75236-0_22",
+  "resolver": "openalex",
+  "metadata_digest": "b75f97b6346aab6db7366047cc62a0373a542c39ec3e6904153b87c6fe5f4a60",
+  "title": "Lightweight and Interpretable DL Model Using Convolutional RFF for AMC",
+  "doi": "https://doi.org/10.1007/978-3-031-75236-0_22",
+  "year": 2024,
+  "full_text_url": null,
+  "authors": [
+    "Carlos Enrique Mosquera-Trujilo",
+    "Diego Fabi\u00e1n Collazos-Huertas",
+    "Andr\u00e9s Marino \u00c1lvarez-Meza",
+    "German Castellanos-Dominguez"
+  ],
+  "venue": "Communications in computer and information science",
+  "abstract": null
+}

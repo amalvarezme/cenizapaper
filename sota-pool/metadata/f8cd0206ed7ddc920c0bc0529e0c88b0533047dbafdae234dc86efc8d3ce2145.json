@@ -1,0 +1,16 @@
+{
+  "identifier": "10.1016/j.grj.2015.09.001",
+  "resolver": "asta",
+  "metadata_digest": "f8cd0206ed7ddc920c0bc0529e0c88b0533047dbafdae234dc86efc8d3ce2145",
+  "title": "Optimising shape analysis to quantify volcanic ash morphology",
+  "doi": "10.1016/J.GRJ.2015.09.001",
+  "year": 2015,
+  "full_text_url": null,
+  "authors": [
+    "E. Liu",
+    "K. Cashman",
+    "A. Rust"
+  ],
+  "venue": "GeoResJ",
+  "abstract": "Abstract Accurate measurements of volcanic ash morphology are critical to improving both our understanding of fragmentation processes and our ability to predict particle behaviour. In this study, we present new ways to choose and apply shape parameters relevant to volcanic ash characterisation. First, we compare shape measurements from different imaging techniques, including cross-sectional (2-D) and projected area images, and discuss their respective applications. We then focus on specific information that can be obtained from shape analysis of 2-D images. Using cluster analysis as an unbiased method to identify key controls on particle morphology, we find that four shape parameters \u2013 solidity, convexity, axial ratio, and form factor \u2013 can effectively account for the morphological variance within most ash samples. Importantly, these parameters are scaled to values between 0 and 1, and therefore contribute evenly to discrimination diagrams. In particular, co-variation in convexity and solidity can be used to distinguish different juvenile ash components based on characteristic bubble properties. By reducing observations of natural samples to simplified ash geometries, we quantify morphological changes associated with variations in the relative size and shape of bubbles and particles. Using this relationship, we assess the potential application of size-dependent shape analysis for inferring the underlying bubble size distribution, and thus the pre-fragmentation conditions. Finally, we show that particle shape analysis that includes the full range of available grain sizes can contribute not only measurements of particle size and shape, but also information on size-dependent densities."
+}

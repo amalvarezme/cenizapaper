@@ -1,0 +1,24 @@
+{
+  "identifier": "1712.04139",
+  "resolver": "asta",
+  "metadata_digest": "4f763110e0f590c36b083ae4b99ced398f85e3f8a1ffe5815f7ebd2c30158240",
+  "title": "Deep learning enhanced mobile-phone microscopy",
+  "doi": "10.1021/acsphotonics.8b00146",
+  "year": 2017,
+  "full_text_url": null,
+  "authors": [
+    "Y. Rivenson",
+    "H. C. Koydemir",
+    "Hongda Wang",
+    "Zhensong Wei",
+    "Z. Ren",
+    "Harun Gunaydin",
+    "Yibo Zhang",
+    "Zoltan S. Gorocs",
+    "Kyle Liang",
+    "Derek K. Tseng",
+    "Aydogan Ozcan"
+  ],
+  "venue": "ArXiv",
+  "abstract": "Mobile-phones have facilitated the creation of field-portable, cost-effective imaging and sensing technologies that approach laboratory-grade instrument performance. However, the optical imaging interfaces of mobile-phones are not designed for microscopy and produce spatial and spectral distortions in imaging microscopic specimens. Here, we report on the use of deep learning to correct such distortions introduced by mobile-phone-based microscopes, facilitating the production of high-resolution, denoised and colour-corrected images, matching the performance of benchtop microscopes with high-end objective lenses, also extending their limited depth-of-field. After training a convolutional neural network, we successfully imaged various samples, including blood smears, histopathology tissue sections, and parasites, where the recorded images were highly compressed to ease storage and transmission for telemedicine applications. This method is applicable to other low-cost, aberrated imaging systems, and could offer alternatives for costly and bulky microscopes, while also providing a framework for standardization of optical images for clinical and biomedical applications."
+}

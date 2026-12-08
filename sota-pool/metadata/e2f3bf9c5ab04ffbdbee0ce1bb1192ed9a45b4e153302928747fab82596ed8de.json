@@ -1,0 +1,20 @@
+{
+  "identifier": "2404.07236",
+  "resolver": "asta",
+  "metadata_digest": "e2f3bf9c5ab04ffbdbee0ce1bb1192ed9a45b4e153302928747fab82596ed8de",
+  "title": "Lightweight Deep Learning for Resource-Constrained Environments: A Survey",
+  "doi": "10.1145/3657282",
+  "year": 2024,
+  "full_text_url": null,
+  "authors": [
+    "Hou-I Liu",
+    "M. Galindo",
+    "Hong-Xia Xie",
+    "Lai-Kuan Wong",
+    "Hong-Han Shuai",
+    "Yung-Hui Li",
+    "Wen-Huang Cheng"
+  ],
+  "venue": "ACM Computing Surveys",
+  "abstract": "Over the past decade, the dominance of deep learning has prevailed across various domains of artificial intelligence, including natural language processing, computer vision, and biomedical signal processing. While there have been remarkable improvements in model accuracy, deploying these models on lightweight devices, such as mobile phones and microcontrollers, is constrained by limited resources. In this survey, we provide comprehensive design guidance tailored for these devices, detailing the meticulous design of lightweight models, compression methods, and hardware acceleration strategies. The principal goal of this work is to explore methods and concepts for getting around hardware constraints without compromising the model\u2019s accuracy. Additionally, we explore two notable paths for lightweight deep learning in the future: deployment techniques for TinyML and Large Language Models. Although these paths undoubtedly have potential, they also present significant challenges, encouraging research into unexplored areas."
+}

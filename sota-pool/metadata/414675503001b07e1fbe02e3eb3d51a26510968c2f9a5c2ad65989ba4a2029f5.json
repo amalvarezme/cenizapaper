@@ -1,0 +1,21 @@
+{
+  "identifier": "10.1038/s41597-025-04942-9",
+  "resolver": "asta",
+  "metadata_digest": "414675503001b07e1fbe02e3eb3d51a26510968c2f9a5c2ad65989ba4a2029f5",
+  "title": "A repository-hosted dataset of volcanic ash particle images and features",
+  "doi": "10.1038/s41597-025-04942-9",
+  "year": 2025,
+  "full_text_url": null,
+  "authors": [
+    "Dami\u00e0 Benet",
+    "Fidel Costa",
+    "K\u00e9vin Migadel",
+    "Daniel W. J. Lee",
+    "C. D'Oriano",
+    "M. Pompilio",
+    "D. Nurfiani",
+    "H. Rifai"
+  ],
+  "venue": "Scientific Data",
+  "abstract": "Volcanic ash is made of particles smaller than 2 mm and is produced during volcanic eruptions. Studying the properties of volcanic ash is key for a range of applications, including volcano monitoring. However, given the large variety of textures, colors, and shapes of particles from different eruptions and volcanoes it is challenging to classify them in a reproducible and systematic manner. Here, we present an open access repository-hosted dataset of 11,808 particles from 53 samples across 13 volcanoes. Particle data includes optical microscope images, physical characteristics of the shape, texture and color, and a classification label with the particle type (free-crystal, altered material, juvenile or lithic). The dataset has already been used to develop particle classifiers with Machine Learning. We plan to continue it to grow and encourage the volcano community to contribute towards standardizing volcanic ash classification."
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "10.1007/s11263-024-02035-5",
+  "resolver": "asta",
+  "metadata_digest": "d8600a8deb951b7b174d9b641cbf2d270c4751c1cb23f84371f23f90ad9495ab",
+  "title": "Softmax-Free Linear Transformers",
+  "doi": "10.1007/s11263-024-02035-5",
+  "year": 2022,
+  "full_text_url": null,
+  "authors": [
+    "Jia-Chen Lu",
+    "Junge Zhang",
+    "Xia-Tian Zhu",
+    "Jianfeng Feng",
+    "Tao Xiang",
+    "Li Zhang"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "abstract": "Vision transformers (ViTs) have pushed the state-of-the-art for visual perception tasks. The self-attention mechanism underpinning the strength of ViTs has a quadratic complexity in both computation and memory usage. This motivates the development of approximating the self-attention at linear complexity. However, an in-depth analysis in this work reveals that existing methods are either theoretically flawed or empirically ineffective for visual recognition. We identify that their limitations are rooted in the inheritance of softmax based self-attention during approximations, that is, normalizing the scaled dot-product between token feature vectors using the softmax function. As preserving the softmax operation challenges any subsequent linearization efforts. By this insight, a family of SOftmax-Free Transformers (SOFT) are proposed. Specifically, a Gaussian kernel function is adopted to replace the dot-product similarity, enabling a full self-attention matrix to be approximated under low-rank matrix decomposition. For computational robustness, we estimate the Moore\u2013Penrose inverse using an iterative Newton\u2013Raphson method in the forward process only, while calculating its theoretical gradients only once in the backward process. To further expand applicability (e.g., dense prediction tasks), an efficient symmetric normalization technique is introduced. Extensive experiments on ImageNet, COCO and ADE20K show that our SOFT significantly improves the computational efficiency of existing ViT variants. With linear complexity, much longer token sequences are permitted by SOFT, resulting in superior trade-off between accuracy and complexity. Code and models are available at https://github.com/fudan-zvg/SOFT."
+}

@@ -1,0 +1,22 @@
+{
+  "identifier": "10.1007/s00445-023-01695-4",
+  "resolver": "openalex",
+  "metadata_digest": "cfb2cdb21ba5b0b25838ce182b66ce428c971975bf771d27e8646961db594c46",
+  "title": "VolcAshDB: a Volcanic Ash DataBase of classified particle images and features",
+  "doi": "https://doi.org/10.1007/s00445-023-01695-4",
+  "year": 2024,
+  "full_text_url": "https://link.springer.com/content/pdf/10.1007/s00445-023-01695-4.pdf",
+  "authors": [
+    "Dami\u00e0 Benet",
+    "Fidel Costa",
+    "Christina Widiwijayanti",
+    "John S. Pallister",
+    "Gabriela Pedreros",
+    "P. Allard",
+    "Hanik Humaida",
+    "Yosuke Aoki",
+    "Fukashi Maeno"
+  ],
+  "venue": "Bulletin of Volcanology",
+  "abstract": "Volcanic ash provides unique pieces of information that can help to understand the progress of volcanic activity at the early stages of unrest, and possible transitions towards different eruptive styles. Ash contains different types of particles that are indicative of eruptive styles and magma ascent processes. However, classifying ash particles into its main components is not straightforward. Diagnostic observations vary depending on the magma composition and the style of eruption, which leads to ambiguities in assigning a given particle to a given class. Moreover, there is no standardized methodology for particle classification, and thus different observers may infer different interpretations. To improve this situation, we created the web-based platform Volcanic Ash DataBase (VolcAshDB). The database contains > 6,300 multi-focused high-resolution images of ash particles as seen under the binocular microscope from a wide range of magma compositions and types of volcanic activity. For each particle image, we quantitatively extracted 33 features of shape, texture, and color, and petrographically classified each particle into one of the four main categories: free crystal, altered material, lithic, and juvenile. VolcAshDB ( https://volcash.wovodat.org ) is publicly available and enables users to browse, obtain visual summaries, and download the images with their corresponding labels. The classified images could be used for comparative studies and to train Machine Learning models to automatically classify particles and minimize observer biases."
+}

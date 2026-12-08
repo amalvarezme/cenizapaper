@@ -1,0 +1,325 @@
+{
+  "system": {
+    "id": "PROPOSAL-R01",
+    "title": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash (proposal r01)",
+    "family": "F4",
+    "planets": [
+      {
+        "id": "sun",
+        "slot": "sun",
+        "orbit": 0,
+        "label": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash",
+        "detail": "Proposal r01: a shallow kernel-attention ViT student with a kernel head, distilled and quantized for offline ash componentry on edge devices.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1029/2023GC011224",
+          "quote": "a Vision Transformer (ViT) that classifies binocular, multi‐focused, particle images",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "tp",
+        "slot": "topic_app",
+        "orbit": 1,
+        "label": "Ash componentry for volcano monitoring",
+        "detail": "Particle types inform eruptive style and magma ascent during unrest.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1007/s00445-023-01695-4",
+          "quote": "Ash contains different types of particles that are indicative of eruptive styles and magma ascent processes.",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "tai",
+        "slot": "topic_ai",
+        "orbit": 1,
+        "label": "Kernelized linear-complexity self-attention",
+        "detail": "A kernel replaces dot-product softmax attention so it can be approximated at linear cost.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1007/s11263-024-02035-5",
+          "quote": "a Gaussian kernel function is adopted to replace the dot-product similarity, enabling a full self-attention matrix to be approximated under low-rank matrix decomposition",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "pr",
+        "slot": "problem",
+        "orbit": 1,
+        "label": "Accurate ViTs are too heavy for edge devices",
+        "detail": "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2207.10666",
+          "quote": "most prevailing ViT models suffer from huge number of parameters, restricting their applicability on devices with limited resources",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "app",
+        "slot": "application",
+        "orbit": 1,
+        "label": "Offline componentry at Colombian observatories and schools",
+        "detail": "Smartphone and embedded-board classification of ash for monitoring and education.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1038/s41597-025-04942-9",
+          "quote": "Studying the properties of volcanic ash is key for a range of applications, including volcano monitoring",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "fam",
+        "slot": "family",
+        "orbit": 2,
+        "label": "Efficient vision architectures: mobile CNNs and lightweight or kernelized vision transformers",
+        "detail": "The proposal joins the efficient vision architectures family.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2404.07236",
+          "quote": "deploying these models on lightweight devices, such as mobile phones and microcontrollers, is constrained by limited resources",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "nov",
+        "slot": "novelty",
+        "orbit": 1,
+        "label": "First kernel-attention lightweight ViT with a calibrated kernel head for volcanic ash",
+        "detail": "No pool reference applies kernel attention or a Gaussian-process head to ash componentry.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1029/2023GC011224",
+          "quote": "Classification using the particle images and the ViT is more accurate (macro F1‐score of 0.93)",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "c1",
+        "slot": "contribution",
+        "orbit": 1,
+        "label": "Shallow kernel-attention ViT student",
+        "detail": "Random-feature or Nystrom kernel attention with at most four blocks and at most five million parameters, distilled from a multilabel ViT teacher.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1007/s11263-024-02035-5",
+          "quote": "With linear complexity, much longer token sequences are permitted by SOFT, resulting in superior trade-off between accuracy and complexity",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "c2",
+        "slot": "contribution",
+        "orbit": 1,
+        "label": "Deep or shallow kernel classification head",
+        "detail": "A random Fourier feature Gaussian-process head in the style of SNGP on the distilled features, for calibration and out-of-distribution detection.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2205.00403",
+          "quote": "replacing the last output layer with a Gaussian process layer",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "c3",
+        "slot": "contribution",
+        "orbit": 1,
+        "label": "Distillation, INT8 edge deployment and Colombian adaptation",
+        "detail": "Teacher distillation, INT8 deployment on a Raspberry Pi 5 and a smartphone, few-shot fine-tuning on Colombian ash and per-particle morphometry.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2207.10666",
+          "quote": "The central idea is to transfer knowledge from large pretrained models to small ones",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "r1",
+        "slot": "result",
+        "orbit": 3,
+        "label": "Expected: macro F1 >= 0.90 at <= 5M parameters (H1)",
+        "detail": "Design target relative to the 0.93 ViT teacher; not a measured result.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1029/2023GC011224",
+          "quote": "Classification using the particle images and the ViT is more accurate (macro F1‐score of 0.93)",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "r2",
+        "slot": "result",
+        "orbit": 3,
+        "label": "Expected: lower ECE and higher OOD AUROC (H2)",
+        "detail": "Design target for the kernel head; not a measured result.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2205.00403",
+          "quote": "SNGP outperforms other single-model approaches in prediction, calibration and out-of-domain detection",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "r3",
+        "slot": "result",
+        "orbit": 3,
+        "label": "Expected: <= 1 point F1 loss under INT8 (H3)",
+        "detail": "Design target for edge deployment; not a measured result.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "2404.07236",
+          "quote": "getting around hardware constraints without compromising the model’s accuracy",
+          "retrieved": "2026-12-07"
+        }
+      },
+      {
+        "id": "k1",
+        "slot": "conclusion",
+        "orbit": 3,
+        "label": "Cross-volcano generalization must be tested on Colombian samples",
+        "detail": "The teacher's own authors flag limited volcanoes and eruptive styles.",
+        "provenance": "grouped",
+        "evidence": {
+          "origin": "10.1029/2023GC011224",
+          "quote": "the training dataset is limited in number of particles, ranges of eruptive styles, and volcanoes",
+          "retrieved": "2026-12-07"
+        }
+      }
+    ]
+  },
+  "links": [
+    {
+      "from": "c1",
+      "to_system": "S26",
+      "to": "nov",
+      "rel": "extends"
+    },
+    {
+      "from": "tai",
+      "to_system": "S27",
+      "to": "tai",
+      "rel": "about"
+    },
+    {
+      "from": "c2",
+      "to_system": "S36",
+      "to": "nov",
+      "rel": "extends"
+    },
+    {
+      "from": "c3",
+      "to_system": "S39",
+      "to": "nov",
+      "rel": "extends"
+    },
+    {
+      "from": "nov",
+      "to_system": "S05",
+      "to": "nov",
+      "rel": "extends"
+    },
+    {
+      "from": "pr",
+      "to_system": "S05",
+      "to": "pr",
+      "rel": "addresses"
+    },
+    {
+      "from": "app",
+      "to_system": "S02",
+      "to": "app",
+      "rel": "about"
+    },
+    {
+      "from": "fam",
+      "to_system": "S26",
+      "to": "fam",
+      "rel": "shares-family-with"
+    }
+  ],
+  "pillars": [
+    {
+      "id": "C1",
+      "label": "Shallow kernel-attention ViT student",
+      "detail": "Random-feature or Nystrom kernel attention with at most four blocks and at most five million parameters, distilled from a multilabel ViT teacher.",
+      "contribution": "c1"
+    },
+    {
+      "id": "C2",
+      "label": "Deep or shallow kernel classification head",
+      "detail": "A random Fourier feature Gaussian-process head in the style of SNGP on the distilled features, for calibration and out-of-distribution detection.",
+      "contribution": "c2"
+    },
+    {
+      "id": "C3",
+      "label": "Distillation, INT8 edge deployment and Colombian adaptation",
+      "detail": "Teacher distillation, INT8 deployment on a Raspberry Pi 5 and a smartphone, few-shot fine-tuning on Colombian ash and per-particle morphometry.",
+      "contribution": "c3"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "The shallow kernel-attention student reaches macro F1 of at least 0.90 on VolcAshDB, within 0.03 of the 0.93 ViT teacher, with at most 5M parameters and lower latency than softmax attention at equal depth.",
+      "pillar": "C1",
+      "experiments": []
+    },
+    {
+      "id": "H2",
+      "statement": "The random-feature Gaussian-process head lowers expected calibration error against a softmax head at equal parameters, with a macro F1 drop of at most 0.01 and a higher out-of-distribution AUROC.",
+      "pillar": "C2",
+      "experiments": []
+    },
+    {
+      "id": "H3",
+      "statement": "INT8 quantization costs at most one macro F1 point, and few-shot fine-tuning on a small Colombian ash set recovers the cross-volcano domain-shift loss.",
+      "pillar": "C3",
+      "experiments": []
+    }
+  ],
+  "problem_tree": {
+    "central": {
+      "text": "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring"
+    },
+    "causes": [
+      {
+        "id": "DC1",
+        "text": "Quadratic softmax self-attention and deep stacks make accurate vision-transformer ash classifiers too heavy for INT8 inference on edge devices."
+      },
+      {
+        "id": "DC2",
+        "text": "Labeled ash images for Colombian volcanoes are scarce and domain-shifted, since VolcAshDB covers other volcanoes and imaging setups."
+      },
+      {
+        "id": "DC3",
+        "text": "Overconfident softmax heads in compact models give uncalibrated componentry predictions under smartphone-microscope domain shift."
+      }
+    ],
+    "effects": [
+      {
+        "id": "EF1",
+        "text": "Componentry determination stays manual and slow at Colombian volcano observatories.",
+        "caused_by": [
+          "DC1",
+          "DC2"
+        ]
+      },
+      {
+        "id": "EF2",
+        "text": "Low-cost community and school monitoring cannot rely on automated componentry outputs.",
+        "caused_by": [
+          "DC1",
+          "DC3"
+        ]
+      },
+      {
+        "id": "EF3",
+        "text": "Misclassified particles propagate undetected into eruption monitoring reports.",
+        "caused_by": [
+          "DC3"
+        ]
+      }
+    ]
+  }
+}

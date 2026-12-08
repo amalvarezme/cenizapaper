@@ -1,0 +1,18 @@
+{
+  "identifier": "1805.10522",
+  "resolver": "asta",
+  "metadata_digest": "7dfae721fb9f255a5b795db861b23bce60b97cf71503f4f425c4c37bbaec7397",
+  "title": "Calibrating Deep Convolutional Gaussian Processes",
+  "doi": "10.48550/arXiv.1805.10522",
+  "year": 2018,
+  "full_text_url": null,
+  "authors": [
+    "Gia-Lac Tran",
+    "Edwin V. Bonilla",
+    "J. Cunningham",
+    "P. Michiardi",
+    "M. Filippone"
+  ],
+  "venue": "International Conference on Artificial Intelligence and Statistics",
+  "abstract": "The wide adoption of Convolutional Neural Networks (CNNs) in applications where decision-making under uncertainty is fundamental, has brought a great deal of attention to the ability of these models to accurately quantify the uncertainty in their predictions. Previous work on combining CNNs with Gaussian processes (GPs) has been developed under the assumption that the predictive probabilities of these models are well-calibrated. In this paper we show that, in fact, current combinations of CNNs and GPs are miscalibrated. We proposes a novel combination that considerably outperforms previous approaches on this aspect, while achieving state-of-the-art performance on image classification tasks."
+}

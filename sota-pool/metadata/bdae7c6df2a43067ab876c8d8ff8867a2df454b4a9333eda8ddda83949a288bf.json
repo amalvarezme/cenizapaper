@@ -1,0 +1,19 @@
+{
+  "identifier": "2509.21696",
+  "resolver": "asta",
+  "metadata_digest": "bdae7c6df2a43067ab876c8d8ff8867a2df454b4a9333eda8ddda83949a288bf",
+  "title": "MS-YOLO: Infrared Object Detection for Edge Deployment via MobileNetV4 and SlideLoss",
+  "doi": "10.1109/IJCNN64981.2025.11228885",
+  "year": 2025,
+  "full_text_url": null,
+  "authors": [
+    "Jia-Li Zhang",
+    "Thomas S. White",
+    "Hao-Liang Zhang",
+    "Wenqing Hu",
+    "D. Wunsch",
+    "Jian Liu"
+  ],
+  "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+  "abstract": "Infrared imaging has emerged as a robust solution for urban object detection under low-light and adverse weather conditions, offering significant advantages over traditional visible-light cameras. However, challenges such as class imbalance, thermal noise, and computational constraints can significantly hinder model performance in practical settings. To address these issues, we evaluate multiple YOLO variants on the FLIR ADAS V2 dataset, ultimately selecting YOLOv8 as our baseline due to its balanced accuracy and efficiency. Building on this foundation, we present MS-YOLO (MobileNetv4 and SlideLoss based on YOLO), which replaces YOLOv8\u2019s CSPDarknet backbone with the more efficient MobileNetV4, reducing computational overhead by 1.5% while sustaining high accuracy. In addition, we introduce SlideLoss, a novel loss function that dynamically emphasizes under-represented and occluded samples, boosting precision without sacrificing recall. Experiments on the FLIR ADAS V2 benchmark show that MS-YOLO attains competitive mAP and superior precision while operating at only 6.7 GFLOPs. These results demonstrate that MS-YOLO effectively addresses the dual challenge of maintaining high detection quality while minimizing computational costs, making it well-suited for real-time edge deployment in urban environments."
+}
