@@ -1,0 +1,26 @@
+{
+  "query": "VolcAshDB",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 0
+    }
+  },
+  "hits": [],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=VolcAshDB"
+    }
+  ]
+}

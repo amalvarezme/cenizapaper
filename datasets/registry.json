@@ -1,0 +1,278 @@
+[
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by-4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "endless-forams-train",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.5281/zenodo.3996436"
+    },
+    "title": "Endless Forams MD022508 MD9712138 training sets"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by-4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "leiter2026-ukinrek-sem",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.5281/zenodo.18225618"
+    },
+    "title": "SEM raw images Leiter et al. 2026 (Ukinrek pyroclasts)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Attribution 4.0 International (CC BY 4.0)"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "mp-microscopy-sialkot",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://www.kaggle.com/datasets/muskanirfan29/microplastic-microscopy-dataset"
+    },
+    "title": "Microplastic Microscopy Dataset"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Attribution 4.0 International (CC BY 4.0)"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "mpset-nile-red",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://www.kaggle.com/datasets/sanghyeonaustinpark/mpset"
+    },
+    "title": "MP-Set Nile red microplastic segmentation"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "mudstone-thin-section",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.5281/zenodo.5071794"
+    },
+    "title": "Mudstone petrographic thin section CNN pretraining"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by-4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "rams-thin-section",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://zenodo.org/records/21704195"
+    },
+    "title": "Registered Angular Mineral Segmentation Dataset"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by-4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "sandsnap-2020-2021",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.5281/zenodo.7063226"
+    },
+    "title": "SandSnap 2020-2021 sieved grain size and imagery"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "cc-by-4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "segmenteverygrain-train",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.5281/zenodo.15786086"
+    },
+    "title": "Training data for Segmenteverygrain"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "no license stated: unknown terms are refused",
+      "source_name": "unknown"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "shoji2018-ash-images",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://www.researchgate.net/publication/324495337"
+    },
+    "title": "Shoji 2018 training particle images (Morphologi G3)"
+  },
+  {
+    "files": [
+      "datasets/volcash-toy/labels.csv",
+      "datasets/volcash-toy/toy.json",
+      "datasets/volcash-toy/TOY.md"
+    ],
+    "license": {
+      "decision": "allowed",
+      "host_license": "CC0-1.0",
+      "reason": "synthetic data owes nobody a license",
+      "source_name": "generated by this workspace"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "toy",
+    "slug": "volcash-toy",
+    "source": {
+      "kind": "synthetic",
+      "retrieved": "2026-12-08",
+      "url": ""
+    },
+    "title": "Toy procedural ash particle images (volcash-toy)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Creative Commons Attribution 4.0 International"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "volcashdb-2025",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://doi.org/10.6084/m9.figshare.c.7644656"
+    },
+    "title": "VolcAshDB: classified volcanic ash particle images and features"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "GNU General Public License v3.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "volcashdb-features-gh",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://github.com/dbenet-max/volcashdb_classification"
+    },
+    "title": "volcashdb_classification repo (qia_processed.csv)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-07",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "no license stated: unknown terms are refused",
+      "source_name": "unknown"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "volcashdb-web",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-07",
+      "url": "https://volcashdb.ipgp.fr/"
+    },
+    "title": "VolcAshDB web database (volcashdb.ipgp.fr)"
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "query": "minerals",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 20
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 12
+    }
+  },
+  "hits": [
+    {
+      "host": "kaggle",
+      "ref": "asiedubrempong/minerals-identification-dataset",
+      "title": "Minerals Identification Dataset",
+      "url": "https://www.kaggle.com/datasets/asiedubrempong/minerals-identification-dataset",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "vinven7/comprehensive-database-of-minerals",
+      "title": "Comprehensive database of Minerals",
+      "url": "https://www.kaggle.com/datasets/vinven7/comprehensive-database-of-minerals",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "ramjasmaurya/mineral-ores-around-the-world",
+      "title": "Mineral ores around the world",
+      "url": "https://www.kaggle.com/datasets/ramjasmaurya/mineral-ores-around-the-world",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "youcefattallah97/minerals-identification-classification",
+      "title": "Minet v2: Minerals Identification & Classification",
+      "url": "https://www.kaggle.com/datasets/youcefattallah97/minerals-identification-classification",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "mexwell/food-vitamins-minerals-macronutrient",
+      "title": "\ud83c\udf54 Food Vitamins, Minerals, Macronutrient",
+      "url": "https://www.kaggle.com/datasets/mexwell/food-vitamins-minerals-macronutrient",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "jocelyndumlao/prediction-of-mohs-hardness-with-machine-learning",
+      "title": "Prediction of Mohs Hardness with Machine Learning",
+      "url": "https://www.kaggle.com/datasets/jocelyndumlao/prediction-of-mohs-hardness-with-machine-learning",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "adityakadiwal/water-potability",
+      "title": "Water Quality",
+      "url": "https://www.kaggle.com/datasets/adityakadiwal/water-potability",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "lsind18/ima-database-of-mineral-properties",
+      "title": "IMA Database of Mineral Properties",
+      "url": "https://www.kaggle.com/datasets/lsind18/ima-database-of-mineral-properties",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "biomimic/periodic-table-of-elements-mapped-to-stocks",
+      "title": "Periodic Table of Elements Mapped to Stocks",
+      "url": "https://www.kaggle.com/datasets/biomimic/periodic-table-of-elements-mapped-to-stocks",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "crawford/80-cereals",
+      "title": "80 Cereals",
+      "url": "https://www.kaggle.com/datasets/crawford/80-cereals",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "shrutisaxena/food-nutrition-dataset",
+      "title": "food nutrition dataset",
+      "url": "https://www.kaggle.com/datasets/shrutisaxena/food-nutrition-dataset",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "fa23bst011/pakistan-minerals-production-dataset-20052015",
+      "title": "Pakistan Minerals Production Dataset (2005\u20132015)",
+      "url": "https://www.kaggle.com/datasets/fa23bst011/pakistan-minerals-production-dataset-20052015",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "nikitamanaenkov/titanium-group-minerals-xas-spectra",
+      "title": "Titanium Group Minerals XAS Spectra",
+      "url": "https://www.kaggle.com/datasets/nikitamanaenkov/titanium-group-minerals-xas-spectra",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "philipdave/critical-minerals-supply-risk-index",
+      "title": "Critical Minerals Supply Risk Index (USGS MYB)",
+      "url": "https://www.kaggle.com/datasets/philipdave/critical-minerals-supply-risk-index",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "peijenlin/surviving-mars-maps",
+      "title": "Surviving Mars Maps",
+      "url": "https://www.kaggle.com/datasets/peijenlin/surviving-mars-maps",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "mahmoudalforawi/igneous-metamorphic-sedimentary-rocks-and-minerals",
+      "title": "igneous metamorphic sedimentary rocks and minerals",
+      "url": "https://www.kaggle.com/datasets/mahmoudalforawi/igneous-metamorphic-sedimentary-rocks-and-minerals",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "willianoliveiragibin/metals-and-minerals",
+      "title": "Metals and Minerals",
+      "url": "https://www.kaggle.com/datasets/willianoliveiragibin/metals-and-minerals",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "thedevastator/the-nutritional-content-of-food-a-comprehensive",
+      "title": "The Nutritional Content of Food",
+      "url": "https://www.kaggle.com/datasets/thedevastator/the-nutritional-content-of-food-a-comprehensive",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "kutlayusta/type-of-rocks-and-minerals-dataset",
+      "title": "Type of Rocks and Minerals Dataset",
+      "url": "https://www.kaggle.com/datasets/kutlayusta/type-of-rocks-and-minerals-dataset",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "kaggle",
+      "ref": "spadini/mineral-classification",
+      "title": "Mineral classification",
+      "url": "https://www.kaggle.com/datasets/spadini/mineral-classification",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "smitathkr1/minerals",
+      "title": "minerals",
+      "url": "https://huggingface.co/datasets/smitathkr1/minerals",
+      "license": "apache-2.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "delmind1979/Minerals",
+      "title": "Minerals",
+      "url": "https://huggingface.co/datasets/delmind1979/Minerals",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "RichardVR/6_critical_minerals_analysis",
+      "title": "6_critical_minerals_analysis",
+      "url": "https://huggingface.co/datasets/RichardVR/6_critical_minerals_analysis",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "RichardVR/Critical_Minerals_Stock_Selection_Project",
+      "title": "Critical_Minerals_Stock_Selection_Project",
+      "url": "https://huggingface.co/datasets/RichardVR/Critical_Minerals_Stock_Selection_Project",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "fateme1380/mineral-segmentation-500",
+      "title": "mineral-segmentation-500",
+      "url": "https://huggingface.co/datasets/fateme1380/mineral-segmentation-500",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "gimarchetti/eval_sd101_minerals_pi05",
+      "title": "eval_sd101_minerals_pi05",
+      "url": "https://huggingface.co/datasets/gimarchetti/eval_sd101_minerals_pi05",
+      "license": "apache-2.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "gimarchetti/sd101-minerals-leo-3",
+      "title": "sd101-minerals-leo-3",
+      "url": "https://huggingface.co/datasets/gimarchetti/sd101-minerals-leo-3",
+      "license": "apache-2.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "electricsheepafrica/africa-synth-critical-minerals-reserves-niger",
+      "title": "africa-synth-critical-minerals-reserves-niger",
+      "url": "https://huggingface.co/datasets/electricsheepafrica/africa-synth-critical-minerals-reserves-niger",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "outpostvertical/Minerals-Ores-and-Gemstones-Eval",
+      "title": "Minerals-Ores-and-Gemstones-Eval",
+      "url": "https://huggingface.co/datasets/outpostvertical/Minerals-Ores-and-Gemstones-Eval",
+      "license": "other",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "masternodedata1/terraai.com_minerals",
+      "title": "terraai.com_minerals",
+      "url": "https://huggingface.co/datasets/masternodedata1/terraai.com_minerals",
+      "license": "unknown",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "miningbridge/critical-minerals-corridor-taxonomy",
+      "title": "critical-minerals-corridor-taxonomy",
+      "url": "https://huggingface.co/datasets/miningbridge/critical-minerals-corridor-taxonomy",
+      "license": "apache-2.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "huggingface",
+      "ref": "mineralsfree/bel-translated-fineweb",
+      "title": "bel-translated-fineweb",
+      "url": "https://huggingface.co/datasets/mineralsfree/bel-translated-fineweb",
+      "license": "odc-by",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=minerals"
+    }
+  ]
+}

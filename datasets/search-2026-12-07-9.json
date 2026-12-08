@@ -1,0 +1,187 @@
+{
+  "query": "sediment grain microscopy",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "15786086",
+      "title": "Training data for 'Segmenteverygrain'",
+      "url": "https://zenodo.org/records/15786086",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19162172",
+      "title": "Sediment rheology rather than gas production controls methane bubble storage across freshwater systems",
+      "url": "https://zenodo.org/records/19162172",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3478124",
+      "title": "X-ray computed tomography reveals that grain protrusion controls entrainment shear stress for entrainment of fluvial gravels: Dataset",
+      "url": "https://zenodo.org/records/3478124",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10462213",
+      "title": "Recommended Centrifuge Method: Specific Grain Size Separation in the <63 \u03bcm Fraction of Marine Sediments",
+      "url": "https://zenodo.org/records/10462213",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14826181",
+      "title": "Sediment Cover and Grain Size Data for the River Carron Catchment, Scotland (2022)",
+      "url": "https://zenodo.org/records/14826181",
+      "license": "cc-by-sa-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4965400",
+      "title": "Data from: Palaeoecological implications of the preservation potential of soft-bodied organisms in sediment-density flows: testing turbulent waters",
+      "url": "https://zenodo.org/records/4965400",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18134603",
+      "title": "Grain Size spatial data Bywater-Reyes et al. (2026) Resilient St Vrain Assessment",
+      "url": "https://zenodo.org/records/18134603",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "17220798",
+      "title": "Brown et al. 2025 Appendix 1",
+      "url": "https://zenodo.org/records/17220798",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10467331",
+      "title": "Median Grain Diameter of Beaches in the Pacific North West, February 2021 to December 2023",
+      "url": "https://zenodo.org/records/10467331",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15630846",
+      "title": "Gran size of the Razelm \u2013 Sinoe Lagoon sediments - May 2022 \u2013 PN 19 20 04 01 (Contract no.  13N/08.02.2019)",
+      "url": "https://zenodo.org/records/15630846",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7430395",
+      "title": "Correlative Microscopy Data for Quantification of Prior Austenite Grain Size in AF9628 Steel",
+      "url": "https://zenodo.org/records/7430395",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23197951",
+      "title": "Grain size, gamma, and age model data for sediment cores DI-H-22 and DI-6-8-23 and surface sample grain size from Dauphin Island, AL, USA.",
+      "url": "https://zenodo.org/records/23197951",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "8260752",
+      "title": "Data for the submission in Marine GeologyMARGO-D-23-00231",
+      "url": "https://zenodo.org/records/8260752",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10720003",
+      "title": "Multiple Evolution Modes of Megaripples in the Qaidam Basin and Implications for Ripple-Like Aeolian Landforms on Mars",
+      "url": "https://zenodo.org/records/10720003",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3825961",
+      "title": "Reservoir constructions reduced half the organic carbon burial in the East China Sea",
+      "url": "https://zenodo.org/records/3825961",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "21904985",
+      "title": "Molecular diversity and environmental controls of sedimentary sphingolipids in the Yangtze River Estuary",
+      "url": "https://zenodo.org/records/21904985",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "824854",
+      "title": "Stochastic modeling of sediment connectivity for reconstructing sand fluxes and origins in the unmonitored Se Kong, Se San, and Sre Pok tributaries of the Mekong River",
+      "url": "https://zenodo.org/records/824854",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18133096",
+      "title": "Table of Grain Size Data for Bywater-Reyes et al. (2026) Resilient St Vrain Assessment",
+      "url": "https://zenodo.org/records/18133096",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15446685",
+      "title": "Solitary phytoplankton cells sink in the mesopelagic ocean: Data and code",
+      "url": "https://zenodo.org/records/15446685",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "16565461",
+      "title": "Soil temperature in Vernagtferner catchment, 2022-2024",
+      "url": "https://zenodo.org/records/16565461",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=sediment%20grain%20microscopy"
+    }
+  ]
+}

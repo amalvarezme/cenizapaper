@@ -1,0 +1,195 @@
+{
+  "query": "microplastic particle images",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 1
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "kaggle",
+      "ref": "sinointel/chinese-clean-energy-battery-open-intelligence",
+      "title": "Chinese Clean Energy & Battery Open Intelligence",
+      "url": "https://www.kaggle.com/datasets/sinointel/chinese-clean-energy-battery-open-intelligence",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "16914511",
+      "title": "Sediment Cores in Narragansett Bay, RI and Associated Microplastics",
+      "url": "https://zenodo.org/records/16914511",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23523707",
+      "title": "Diet-Weighted Comparisons Reveal Species-Specific Microplastic Profiles across an Environment\u2013Prey\u2013Raptor System",
+      "url": "https://zenodo.org/records/23523707",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23882695",
+      "title": "Dataset and Code for: Microplastic Pollution in Irrigated Agricultural Soils of Hawassa City, Ethiopia",
+      "url": "https://zenodo.org/records/23882695",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18038857",
+      "title": "Microplastic data from surface waters and in stream-rearing steelhead trout (Oncorhynchus mykiss) in a rural coastal California stream",
+      "url": "https://zenodo.org/records/18038857",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23536988",
+      "title": "Microplastic and chemical emissions from degradation and biodegradation tests of recycled polyamide dolly ropes and bioseine ropes",
+      "url": "https://zenodo.org/records/23536988",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19367415",
+      "title": "Beach microplastic images",
+      "url": "https://zenodo.org/records/19367415",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23572651",
+      "title": "Multi-condition dataset of pore-scale microplastic transport in micromodels during saturation and desaturation",
+      "url": "https://zenodo.org/records/23572651",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14415011",
+      "title": "Microplastic leaching effect on soil particle transport in macropores",
+      "url": "https://zenodo.org/records/14415011",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10391708",
+      "title": "Data on the gravitational settling experiment and FLEXPART simulations output",
+      "url": "https://zenodo.org/records/10391708",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18471282",
+      "title": "Microplastics released from infant feeding bottles",
+      "url": "https://zenodo.org/records/18471282",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13899026",
+      "title": "Advancing Microplastic Detection in Zebrafish with Micro Computed Tomography: A Novel Approach to Revealing Microplastic Accumulation in Organisms.",
+      "url": "https://zenodo.org/records/13899026",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "22699315",
+      "title": "Model namelists for \"A two-state microplastic\u2013floc interaction module for FVCOM-MP\"",
+      "url": "https://zenodo.org/records/22699315",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "24502657",
+      "title": "Simulating Microplastic Distribution in Oceans: The Impact of Morphology and Sources",
+      "url": "https://zenodo.org/records/24502657",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "5903017",
+      "title": "No short-term effect of sinking microplastics on heterotrophy or sediment clearing in the tropical coral Stylophora pistillata",
+      "url": "https://zenodo.org/records/5903017",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18998270",
+      "title": "The faecal microplastic pump: zooplankton efficiently transport microplastics to the ocean depths",
+      "url": "https://zenodo.org/records/18998270",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "17660114",
+      "title": "Atmospheric microplastic emissions from land and ocean",
+      "url": "https://zenodo.org/records/17660114",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14864725",
+      "title": "Exploring the Transport of Microplastics in Natural Sediments and Soil Systems",
+      "url": "https://zenodo.org/records/14864725",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14469240",
+      "title": "Microplastics detachment and transport from soil as influenced by polymer age and aggregation within the soil",
+      "url": "https://zenodo.org/records/14469240",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7848248",
+      "title": "Particle tracking algorithm and additional data for \"Optimized and Validated Settling Velocity Measurement for Small Microplastic Particles (10\u2013400 \u00b5m)\"",
+      "url": "https://zenodo.org/records/7848248",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4321416",
+      "title": "Datasets of measurements of microplastics in the the Siberian Arctic seas",
+      "url": "https://zenodo.org/records/4321416",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=microplastic%20particle%20images"
+    }
+  ]
+}

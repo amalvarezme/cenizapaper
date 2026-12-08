@@ -1,0 +1,187 @@
+{
+  "query": "tephra particle images",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "4072462",
+      "title": "Summer Lake Pliocene Tephra Dataset",
+      "url": "https://zenodo.org/records/4072462",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6325250",
+      "title": "Granulometric data of pyroclastic fragments found at Livingston Island and Bransfield Strait (Antarctica)",
+      "url": "https://zenodo.org/records/6325250",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4074290",
+      "title": "June Lake Tephra Dataset",
+      "url": "https://zenodo.org/records/4074290",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4998353",
+      "title": "Data from: Detection of tephra layers in Antarctic sediment cores with hyperspectral imaging",
+      "url": "https://zenodo.org/records/4998353",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "24085487",
+      "title": "METEOR: Volcanic Ashfall Hazard footprints for Rungwe Volcano, Tanzania - Volcanic Explosivity Index (VEI): VEI 2 and VEI 4",
+      "url": "https://zenodo.org/records/24085487",
+      "license": "ogl-uk-3.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6568306",
+      "title": "Community Established Best Practice Recommendations for Tephra Studies-from Collection through Analysis",
+      "url": "https://zenodo.org/records/6568306",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18225618",
+      "title": "SEM_raw_images_Leiter_et_al_2026",
+      "url": "https://zenodo.org/records/18225618",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4940741",
+      "title": "Data from: Understory succession after burial by tephra from Mount St. Helens",
+      "url": "https://zenodo.org/records/4940741",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19368096",
+      "title": "Tephra Fallout Load and Thickness",
+      "url": "https://zenodo.org/records/19368096",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "5854633",
+      "title": "Individual glass and secondary standard analyses for tephra described in sediment cores from Skilak Lake, Alaska",
+      "url": "https://zenodo.org/records/5854633",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "21361695",
+      "title": "Light microscope nano-particle images for particle counting",
+      "url": "https://zenodo.org/records/21361695",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7877915",
+      "title": "gmd-2022-246",
+      "url": "https://zenodo.org/records/7877915",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19065404",
+      "title": "Geochemical and chronological dataset of Holocene explosive eruptions of Erciyes volcano (Central Anatolia, Turkey)",
+      "url": "https://zenodo.org/records/19065404",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "5644778",
+      "title": "Thermal demagnetization data of Risica et al. (Deposit-derived block-and-ash flows: the hazard posed by perched temporary tephra accumulations on volcanoes; 2018 Fuego disaster, Guatemala)",
+      "url": "https://zenodo.org/records/5644778",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13732535",
+      "title": "LSTbase - a collation of Laacher See tephra occurrences",
+      "url": "https://zenodo.org/records/13732535",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10360179",
+      "title": "Supplemental files for \"Lateral and Temporal Constraints on The Depositional History of The Bonneville Salt Flats, Utah, USA\"",
+      "url": "https://zenodo.org/records/10360179",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13316791",
+      "title": "[Simulation]\u202fDynamics, Monitoring and Forecasting of Tephra in the Atmosphere.",
+      "url": "https://zenodo.org/records/13316791",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13322242",
+      "title": "INSA soil image dataset",
+      "url": "https://zenodo.org/records/13322242",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6358536",
+      "title": "Benchmark Dataset (2D/3D) of an Industrial Rotary Kiln Combustion Chamber with Refuse-Derived Fuel Particles from a Light-Field-Camera",
+      "url": "https://zenodo.org/records/6358536",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3608350",
+      "title": "Tephra fall hazard curves in Japan",
+      "url": "https://zenodo.org/records/3608350",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=tephra%20particle%20images"
+    }
+  ]
+}

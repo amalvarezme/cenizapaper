@@ -1,0 +1,187 @@
+{
+  "query": "petrographic thin section",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "5071794",
+      "title": "Pretraining convolutional neural networks for mudstones petrographic thin section image classification",
+      "url": "https://zenodo.org/records/5071794",
+      "license": "cc-by",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13824006",
+      "title": "Santa Catalina Serpentinite Petrography",
+      "url": "https://zenodo.org/records/13824006",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "11984517",
+      "title": "IODP Expedition 360 Thin section images",
+      "url": "https://zenodo.org/records/11984517",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15127713",
+      "title": "IODP Expedition 395C Thin section images",
+      "url": "https://zenodo.org/records/15127713",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15604462",
+      "title": "IODP Expedition 334 Thin section images",
+      "url": "https://zenodo.org/records/15604462",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19635297",
+      "title": "IODP Expedition 368X Thin section images",
+      "url": "https://zenodo.org/records/19635297",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13948221",
+      "title": "IODP Expedition 356 Thin section images",
+      "url": "https://zenodo.org/records/13948221",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14866425",
+      "title": "IODP Expedition 372B/375 Thin section images",
+      "url": "https://zenodo.org/records/14866425",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18985789",
+      "title": "IODP Expedition 392 Thin section images",
+      "url": "https://zenodo.org/records/18985789",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10652195",
+      "title": "IODP Expedition 395E Thin section images",
+      "url": "https://zenodo.org/records/10652195",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14606722",
+      "title": "IODP Expedition 368 Thin section images",
+      "url": "https://zenodo.org/records/14606722",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19614572",
+      "title": "IODP Expedition 366 Thin section images",
+      "url": "https://zenodo.org/records/19614572",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "17218417",
+      "title": "IODP Expedition 329 Thin section images",
+      "url": "https://zenodo.org/records/17218417",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15556047",
+      "title": "IODP Expedition 345 Thin section images",
+      "url": "https://zenodo.org/records/15556047",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7849799",
+      "title": "IODP Expedition 374 Thin section images",
+      "url": "https://zenodo.org/records/7849799",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10406804",
+      "title": "IODP Expedition 383 Thin section images",
+      "url": "https://zenodo.org/records/10406804",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15588234",
+      "title": "IODP Expedition 344 Thin section images",
+      "url": "https://zenodo.org/records/15588234",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "8264028",
+      "title": "IODP Expedition 382 Thin section images",
+      "url": "https://zenodo.org/records/8264028",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "11238507",
+      "title": "IODP Expedition 371 Thin section images",
+      "url": "https://zenodo.org/records/11238507",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10846060",
+      "title": "IODP Expedition 378 Thin section images",
+      "url": "https://zenodo.org/records/10846060",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=petrographic%20thin%20section"
+    }
+  ]
+}

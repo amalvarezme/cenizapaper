@@ -1,0 +1,301 @@
+{
+  "title": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash",
+  "project": "cenizapaper",
+  "target_journal": "unspecified",
+  "authors": "",
+  "summary": "Volcanic ash componentry classifiers that run offline on smartphones and embedded boards lose accuracy per parameter, because softmax ViTs are heavy, Colombian labels are scarce and compact softmax heads are overconfident. The proposal distills a multilabel ViT teacher into a shallow kernel-attention student with a random-feature Gaussian-process head, quantizes it to INT8 and adapts it to Colombian ash with few samples.",
+  "nodes": [
+    {
+      "id": "core",
+      "group": "core",
+      "label": "Kernel-attention shallow ViT for edge ash classification",
+      "category": "Proposal",
+      "badge": "r01",
+      "desc": "Volcanic ash componentry classifiers that run offline on smartphones and embedded boards lose accuracy per parameter, because softmax ViTs are heavy, Colombian labels are scarce and compact softmax heads are overconfident. The proposal distills a multilabel ViT teacher into a shallow kernel-attention student with a random-feature Gaussian-process head, quantizes it to INT8 and adapts it to Colombian ash with few samples.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "problem",
+      "group": "problem",
+      "label": "Degraded accuracy-per-parameter on edge devices",
+      "category": "Central problem",
+      "badge": "Problem",
+      "desc": "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC1",
+      "group": "problem",
+      "label": "DC1",
+      "category": "Direct cause",
+      "badge": "DC1",
+      "desc": "Quadratic softmax self-attention and deep stacks make accurate vision-transformer ash classifiers too heavy for INT8 inference on edge devices.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC2",
+      "group": "problem",
+      "label": "DC2",
+      "category": "Direct cause",
+      "badge": "DC2",
+      "desc": "Labeled ash images for Colombian volcanoes are scarce and domain-shifted, since VolcAshDB covers other volcanoes and imaging setups.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC3",
+      "group": "problem",
+      "label": "DC3",
+      "category": "Direct cause",
+      "badge": "DC3",
+      "desc": "Overconfident softmax heads in compact models give uncalibrated componentry predictions under smartphone-microscope domain shift.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "C1",
+      "group": "novelty",
+      "label": "Shallow kernel-attention ViT student",
+      "category": "Pillar",
+      "badge": "C1",
+      "desc": "Random-feature or Nystrom kernel attention with at most four blocks and at most five million parameters, distilled from a multilabel ViT teacher.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "First shallow kernel-attention ViT student for volcanic ash componentry (proposal r01).",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "C2",
+      "group": "novelty",
+      "label": "Deep or shallow kernel classification head",
+      "category": "Pillar",
+      "badge": "C2",
+      "desc": "A random Fourier feature Gaussian-process head in the style of SNGP on the distilled features, for calibration and out-of-distribution detection.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "Calibrated random-feature Gaussian-process head for edge ash classification (proposal r01).",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "C3",
+      "group": "novelty",
+      "label": "Distillation, INT8 edge deployment and Colombian adaptation",
+      "category": "Pillar",
+      "badge": "C3",
+      "desc": "Teacher distillation, INT8 deployment on a Raspberry Pi 5 and a smartphone, few-shot fine-tuning on Colombian ash and per-particle morphometry.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "Offline smartphone-to-report pipeline adapted to Colombian ash with educational transfer (proposal r01).",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S05",
+      "group": "sota",
+      "label": "Benet et al. 2024 (G-Cubed): ViT ash classifier",
+      "category": "SOTA reference",
+      "badge": "S05",
+      "desc": "Multilabel ViT teacher on VolcAshDB.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "macro F1 0.93 (reported)",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S02",
+      "group": "sota",
+      "label": "VolcAshDB 2025 (Scientific Data)",
+      "category": "SOTA reference",
+      "badge": "S02",
+      "desc": "11,808 particles, 4 classes, CC-BY-4.0.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "11,808 particles (reported)",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S26",
+      "group": "sota",
+      "label": "SOFT (IJCV 2024)",
+      "category": "SOTA reference",
+      "badge": "S26",
+      "desc": "Softmax-free Gaussian-kernel linear attention.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S27",
+      "group": "sota",
+      "label": "Random features survey (TPAMI 2022)",
+      "category": "SOTA reference",
+      "badge": "S27",
+      "desc": "Random Fourier feature kernel approximation.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S36",
+      "group": "sota",
+      "label": "SNGP (Google, 2022)",
+      "category": "SOTA reference",
+      "badge": "S36",
+      "desc": "Gaussian-process output layer for calibration and OOD.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "S39",
+      "group": "sota",
+      "label": "TinyViT (Microsoft, 2022)",
+      "category": "SOTA reference",
+      "badge": "S39",
+      "desc": "Distillation into small ViTs.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "84.8% ImageNet top-1 at 21M (reported)",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r01",
+      "section_ref": "",
+      "paper_blocks": []
+    }
+  ],
+  "links": [
+    {
+      "source": "problem",
+      "target": "core",
+      "relation": "motivates"
+    },
+    {
+      "source": "DC1",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "DC2",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "DC3",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "C1",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "C2",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "C3",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "C1",
+      "target": "DC1",
+      "relation": "addresses"
+    },
+    {
+      "source": "C3",
+      "target": "DC2",
+      "relation": "addresses"
+    },
+    {
+      "source": "C2",
+      "target": "DC3",
+      "relation": "addresses"
+    },
+    {
+      "source": "C1",
+      "target": "S26",
+      "relation": "extends"
+    },
+    {
+      "source": "C1",
+      "target": "S27",
+      "relation": "extends"
+    },
+    {
+      "source": "C2",
+      "target": "S36",
+      "relation": "extends"
+    },
+    {
+      "source": "C3",
+      "target": "S39",
+      "relation": "extends"
+    },
+    {
+      "source": "core",
+      "target": "S05",
+      "relation": "extends"
+    },
+    {
+      "source": "C3",
+      "target": "S02",
+      "relation": "uses data of"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "query": "volcanic ash image classification",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "23898954",
+      "title": "Balanced Dataset of SEVIRI Observations for the Detection of Volcanic Clouds Composed of Ash, Ice, and SO2",
+      "url": "https://zenodo.org/records/23898954",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13342531",
+      "title": "Probabilistic Volcanic Ash Uncertainty",
+      "url": "https://zenodo.org/records/13342531",
+      "license": "bsd-3-clause",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3855526",
+      "title": "Eyjafjallaj\u00f6kull satellite observations",
+      "url": "https://zenodo.org/records/3855526",
+      "license": "cc-by-sa-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10562538",
+      "title": "Data for \"Using Simulated Radiances to Understand the Limitations of Satellite Retrieved Volcanic Ash Data and the Implications for Volcanic Ash Cloud Forecasting\"",
+      "url": "https://zenodo.org/records/10562538",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "24137850",
+      "title": "Data from the geotechnical characterisation of volcanic ash fluid soil cement",
+      "url": "https://zenodo.org/records/24137850",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3830363",
+      "title": "Hourly non-gridded volcanic ash properties retrieved from SEVIRI measurements for the Eyjafjallaj\u00f6kull 2010 eruption",
+      "url": "https://zenodo.org/records/3830363",
+      "license": "cc-by-sa-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3697186",
+      "title": "Dataset of REFIR and NAME simulations of the Eyjafjallajokull 2010 eruption",
+      "url": "https://zenodo.org/records/3697186",
+      "license": "",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23480931",
+      "title": "Data and Model Codes for Modeling Volcanic Ash Impacts of the 2010 Eyjafjallaj\u00f6kull Eruption",
+      "url": "https://zenodo.org/records/23480931",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "21821908",
+      "title": "FLEXPART Atmospheric Model Data - Volcanic ash concentrations - Eyjafjallajokull eruption 2010",
+      "url": "https://zenodo.org/records/21821908",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "16088330",
+      "title": "Geochemical analyses of marine tephra layers collected offshore Ecuador during the DSDP Leg 69 and ODP Legs 111 and 202",
+      "url": "https://zenodo.org/records/16088330",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3250968",
+      "title": "ENVRIplus_Stromboli_Data_September_2017_June_2018",
+      "url": "https://zenodo.org/records/3250968",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "14987940",
+      "title": "Geochemical analyses of marine tephra layers collected offshore Ecuador during the DSDP Leg 69 and ODP Legs 111 and 202",
+      "url": "https://zenodo.org/records/14987940",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4996314",
+      "title": "Data from: Litter microbial and soil faunal communities stimulated in the wake of a volcanic eruption in a semi-arid woodland in Patagonia, Argentina",
+      "url": "https://zenodo.org/records/4996314",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10308352",
+      "title": "Door #35 - Gyumri, Armenia",
+      "url": "https://zenodo.org/records/10308352",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3962778",
+      "title": "Popocatepetl ash charge as function of humidity and temperature",
+      "url": "https://zenodo.org/records/3962778",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4701683",
+      "title": "Data from: Modeling GPS signal propagation through volcanic plumes",
+      "url": "https://zenodo.org/records/4701683",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "21359864",
+      "title": "Sustained ash emission during lava effusion is a hidden volcanic hazard of silicic eruptions --- supplementary materials",
+      "url": "https://zenodo.org/records/21359864",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4711247",
+      "title": "TAMUdust2020 Database",
+      "url": "https://zenodo.org/records/4711247",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7602563",
+      "title": "Data for \"Including ash in UKESM1 model simulations of the Raikoke volcanic eruption reveal improved agreement with observations\"  by Wells et al., 2023",
+      "url": "https://zenodo.org/records/7602563",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "8207343",
+      "title": "Dataset for: \"Assessment of eruption source parameters using infrasound: a case study from the 2021 eruption of Mt. Etna, Italy\"",
+      "url": "https://zenodo.org/records/8207343",
+      "license": "",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=volcanic%20ash%20image%20classification"
+    }
+  ]
+}

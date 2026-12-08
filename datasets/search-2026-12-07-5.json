@@ -1,0 +1,187 @@
+{
+  "query": "sand grain images",
+  "retrieved": "2026-12-07",
+  "hosts": {
+    "kaggle": {
+      "status": "ok",
+      "count": 0
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 20
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "12572878",
+      "title": "Supplementary Dataset for \"Grain Size Measurements of the Eolian Stimson Formation, Gale Crater, Mars and Implications for Sand Provenance and Paleoatmospheric Conditions\"",
+      "url": "https://zenodo.org/records/12572878",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7063226",
+      "title": "The SandSnap Project: 2020 -- 2021 sieved grain-size data and associated sediment imagery",
+      "url": "https://zenodo.org/records/7063226",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7547518",
+      "title": "Single grain crushing tests on two sand types used for wheel-rail sanding",
+      "url": "https://zenodo.org/records/7547518",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15203969",
+      "title": "Data on the grain size, geochemical elements and mineral compositions of aeolian sand in the Kumtagh Sand Sea",
+      "url": "https://zenodo.org/records/15203969",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "8361474",
+      "title": "The presence and abundance of Escherichia coli in beach sediment following a coastal renourishment project",
+      "url": "https://zenodo.org/records/8361474",
+      "license": "cc-zero",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "4072462",
+      "title": "Summer Lake Pliocene Tephra Dataset",
+      "url": "https://zenodo.org/records/4072462",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6471406",
+      "title": "GloPrSM: Global Prediction of Sand Modal Composition",
+      "url": "https://zenodo.org/records/6471406",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "3605603",
+      "title": "Gini index mean score grain size estimates for Murray formation rocks (Gale crater, Mars) from ChemCam LIBS data (sols 766-1804)",
+      "url": "https://zenodo.org/records/3605603",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "7833166",
+      "title": "Textural and compositional dataset of fluvial and aeolian sand in the Yarlung Tsangpo dune system",
+      "url": "https://zenodo.org/records/7833166",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15138923",
+      "title": "Table 2 in The Coastal Talitroid Amphipods of New Caledonia (Amphipoda: Talitroidea)",
+      "url": "https://zenodo.org/records/15138923",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "15770493",
+      "title": "The linear sand transport processes in arid regions",
+      "url": "https://zenodo.org/records/15770493",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "23572651",
+      "title": "Multi-condition dataset of pore-scale microplastic transport in micromodels during saturation and desaturation",
+      "url": "https://zenodo.org/records/23572651",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13275",
+      "title": "Rhine loess at Schwalbenberg II \u2013 MIS 4 and 3 (Dataset Fig. 4-7)",
+      "url": "https://zenodo.org/records/13275",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6099266",
+      "title": "Preliminary Coastal Grain Size Portal (C-GRASP) dataset. Version 1, January 2022",
+      "url": "https://zenodo.org/records/6099266",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "8172463",
+      "title": "HLY0503-JPC22 Quartz Sand Grain SEM Analysis",
+      "url": "https://zenodo.org/records/8172463",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "13365183",
+      "title": "Grain size distribution in sediment samples from a monitoring study of sandy beach meiofauna before and after sand nourishment (Ahrenshoop, Baltic Sea)",
+      "url": "https://zenodo.org/records/13365183",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "5885780",
+      "title": "Past wet-dry climate cycles inform Central Asia's future",
+      "url": "https://zenodo.org/records/5885780",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "10137063",
+      "title": "North Carolina Outer Banks, USA Coastal Foredune Sediment Cores - Grain Size Data & Core Log Descriptions",
+      "url": "https://zenodo.org/records/10137063",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "6415047",
+      "title": "Data and code for: Grain size of fluvial gravel bars from close-range UAV imagery \u2013 uncertainty in segmentation-based data",
+      "url": "https://zenodo.org/records/6415047",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "host": "zenodo",
+      "ref": "5912287",
+      "title": "Labeled Images of Sand and Coins",
+      "url": "https://zenodo.org/records/5912287",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-07"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=sand%20grain%20images"
+    }
+  ]
+}

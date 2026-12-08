@@ -1,11 +1,53 @@
 {
-  "edges": [],
+  "edges": [
+    {
+      "from": "pillar:C1",
+      "rel": "predicts",
+      "to": "hypothesis:H1"
+    },
+    {
+      "from": "pillar:C2",
+      "rel": "predicts",
+      "to": "hypothesis:H2"
+    },
+    {
+      "from": "pillar:C3",
+      "rel": "predicts",
+      "to": "hypothesis:H3"
+    },
+    {
+      "from": "topic",
+      "rel": "frames",
+      "to": "problem"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:C1"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:C2"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:C3"
+    }
+  ],
   "generated_from": {
-    "papersmith.yaml": "7c41c9ca58133870eae242a24e806e2b2325f46de59d7920b0e7958e2178e7fd"
+    ".papersmith/model_spec.json": "7ddc9d91ed25c10fc14d9f662497736538517a1c2c71be927f5fe4dc247f8102",
+    "experiments/experiments-kernel-vit-ash-protocol-v01.md": "0d34cb18eeb4bc9b84f9a0c99d9aa5794479bc34c43cde6934d6ecee1f9d9357",
+    "papersmith.yaml": "7c41c9ca58133870eae242a24e806e2b2325f46de59d7920b0e7958e2178e7fd",
+    "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md": "7beda969fb57aaab508bd67a385a5f1f3a8375a580417ebdbf7fbe8598e6e63b",
+    "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json": "6579bd5628d97e4e5740de7c03cabf574af650cbd40afc4febefa2232de5af92",
+    "sota-pool/atlas.json": "fefcf565b3399ad598712633e15e671624452729edebfa2e02d0225c9cf1c388",
+    "sota-pool/candidates.json": "3ae072a6ba1852e4edf9ddde88862a6c8bfc83a65896b845d9f4a24b460ae2bb"
   },
   "nodes": [
     {
-      "detail": "",
+      "detail": "Ash componentry for volcano monitoring; Kernelized linear-complexity self-attention",
       "id": "topic",
       "label": "Volcanic ash particle detection and classification with lightweight deep learning models for edge deployment, with educational and community transfer in Colombia",
       "paper_blocks": [],
@@ -19,51 +61,110 @@
       "type": "topic"
     },
     {
-      "detail": "",
-      "id": "problem:missing",
-      "label": "",
+      "detail": "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring.",
+      "id": "problem",
+      "label": "Accurate ViTs are too heavy for edge devices",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "planet pr (slot problem)",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
       },
       "status": {
-        "phase": "paper-writing (mark fact problem-statement) or proposal-deliberation (sky problem)",
-        "reason": "fact problem-statement not declared and no sky problem planet",
-        "state": "missing"
+        "state": "present"
       },
       "type": "problem"
     },
     {
-      "detail": "",
-      "id": "pillar:missing",
-      "label": "",
+      "contribution": "c1",
+      "detail": "Random-feature kernel attention (Nystrom as ablation) with 8-pixel patches, at most four blocks and at most five million parameters, distilled from a ViT teacher retrained on the same split. Random-feature kernel attention (Nystrom as ablation) with 8-pixel patches, at most four blocks and at most five million parameters, distilled from a ViT teacher retrained on the same split.",
+      "id": "pillar:C1",
+      "label": "Shallow kernel-attention ViT student",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "pillars[0]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
       },
       "status": {
-        "phase": "proposal-deliberation (pillars in the revision's .sky.json)",
-        "reason": "no pillars in the latest proposal sky nor in .papersmith/model_spec.json",
-        "state": "missing"
+        "state": "present"
       },
       "type": "pillar"
     },
     {
-      "detail": "",
-      "id": "hypothesis:missing",
-      "label": "",
+      "contribution": "c2",
+      "detail": "A random Fourier feature Gaussian-process head in the style of SNGP on the distilled features, for calibration and out-of-distribution detection. A random Fourier feature Gaussian-process head in the style of SNGP on the distilled features, for calibration and out-of-distribution detection.",
+      "id": "pillar:C2",
+      "label": "Deep or shallow kernel classification head",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "pillars[1]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
       },
       "status": {
-        "phase": "proposal-deliberation (sky hypotheses) or experimental-deliberation (protocol)",
-        "reason": "no hypotheses in the proposal sky nor in the experiments protocol",
-        "state": "missing"
+        "state": "present"
       },
+      "type": "pillar"
+    },
+    {
+      "contribution": "c3",
+      "detail": "Teacher distillation, INT8 linear layers with the feature map in FP16 on a Raspberry Pi 5 and a smartphone, few-shot Colombian fine-tuning; morphometry reported descriptively. Teacher distillation, INT8 linear layers with the feature map in FP16 on a Raspberry Pi 5 and a smartphone, few-shot Colombian fine-tuning; morphometry reported descriptively.",
+      "id": "pillar:C3",
+      "label": "Distillation, INT8 edge deployment and Colombian adaptation",
+      "paper_blocks": [],
+      "source": {
+        "locator": "pillars[2]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "pillar"
+    },
+    {
+      "detail": "The shallow kernel-attention student reaches macro F1 of at least 0.90 on VolcAshDB 2025 under a sample-wise split, within 0.03 of our retrained ViT teacher, with at most 5M parameters and lower latency than softmax attention at 8-pixel patches.",
+      "id": "hypothesis:H1",
+      "label": "The shallow kernel-attention student reaches macro F1 of at least 0.90 on VolcAshDB 2025 under a sample-wise split, within 0.03 of our retrained ViT teacher, with at most 5M parameters and lower latency than softmax attention at 8-pixel patches.",
+      "paper_blocks": [],
+      "pillar": "C1",
+      "source": {
+        "locator": "hypotheses[0]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Accuracy per parameter against our retrained teacher (Ec. 14)",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "The random-feature Gaussian-process head lowers expected calibration error against a softmax head at equal parameters, with a macro F1 drop of at most 0.01 and a higher out-of-distribution AUROC.",
+      "id": "hypothesis:H2",
+      "label": "The random-feature Gaussian-process head lowers expected calibration error against a softmax head at equal parameters, with a macro F1 drop of at most 0.01 and a higher out-of-distribution AUROC.",
+      "paper_blocks": [],
+      "pillar": "C2",
+      "source": {
+        "locator": "hypotheses[1]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Calibration gain of the kernel head (Ec. 15)",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "INT8 quantization of the linear layers, with the random-feature map in FP16, costs at most one macro F1 point, and few-shot fine-tuning on a small Colombian ash set recovers the cross-volcano domain-shift loss.",
+      "id": "hypothesis:H3",
+      "label": "INT8 quantization of the linear layers, with the random-feature map in FP16, costs at most one macro F1 point, and few-shot fine-tuning on a small Colombian ash set recovers the cross-volcano domain-shift loss.",
+      "paper_blocks": [],
+      "pillar": "C3",
+      "source": {
+        "locator": "hypotheses[2]",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "INT8 cost with FP16 feature map and Colombian recovery (Ec. 16)",
       "type": "hypothesis"
     },
     {
@@ -99,34 +200,326 @@
       "type": "base_concept"
     },
     {
-      "detail": "",
-      "id": "novelty_concept:missing",
-      "label": "",
+      "concept_kind": "equation",
+      "detail": "A = \\operatorname{softmax}\\left( \\frac{Q K^\\top}{\\sqrt{d_h}} \\right) V",
+      "id": "novelty_concept:proposal-1",
+      "label": "(1) 1.1 Kernel attention (C1)",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "\\tag{1}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
       },
       "status": {
-        "phase": "paper-writing (materials-and-methods.mm-proposal) or proposal-deliberation (equations)",
-        "reason": "no displayed equation in materials-and-methods.mm-proposal, no proposal equation and no declared contributions",
-        "state": "missing"
+        "state": "present"
       },
       "type": "novelty_concept"
     },
     {
-      "detail": "",
-      "id": "experiment:missing",
-      "label": "",
+      "concept_kind": "equation",
+      "detail": "\\operatorname{Att}(X)_i = \\frac{\\sum_{j=1}^{N} \\kappa(q_i, k_j)\\, v_j}{\\sum_{j=1}^{N} \\kappa(q_i, k_j)}, \\qquad \\kappa(q, k) = \\exp\\left( \\frac{q^\\top k}{\\sqrt{d_h}} \\right)",
+      "id": "novelty_concept:proposal-2",
+      "label": "(2) 1.1 Kernel attention (C1)",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "\\tag{2}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
       },
       "status": {
-        "phase": "experimental-deliberation (experiments/experiments-*-vNN.md)",
-        "reason": "no experiments protocol and no fact experimental-design",
-        "state": "missing"
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\phi(u) = \\frac{1}{\\sqrt{m}} \\left[ \\exp\\left( \\omega_r^\\top u - \\frac{\\lVert u \\rVert^2}{2} \\right) \\right]_{r=1}^{m}, \\qquad \\omega_r \\sim \\mathcal{N}(0, I_{d_h}), \\qquad \\mathbb{E}\\left[ \\phi(q)^\\top \\phi(k) \\right] = \\exp(q^\\top k)",
+      "id": "novelty_concept:proposal-3",
+      "label": "(3) 1.1 Kernel attention (C1)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{3}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{A} = D^{-1} \\phi(Q) \\left( \\phi(K)^\\top V \\right), \\qquad D = \\operatorname{diag}\\left( \\phi(Q)\\, \\phi(K)^\\top \\mathbf{1}_N \\right)",
+      "id": "novelty_concept:proposal-4",
+      "label": "(4) 1.1 Kernel attention (C1)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{4}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "S \\approx S_{:,\\mathcal{L}} \\left( S_{\\mathcal{L},\\mathcal{L}} \\right)^{+} S_{\\mathcal{L},:}, \\qquad S_{ij} = \\exp\\left( -\\frac{\\lVert q_i - k_j \\rVert^2}{2h} \\right)",
+      "id": "novelty_concept:proposal-5",
+      "label": "(5) 1.1 Kernel attention (C1)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{5}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "W \\leftarrow \\frac{W}{\\max\\left( 1, \\lVert W \\rVert_2 / c \\right)}",
+      "id": "novelty_concept:proposal-6",
+      "label": "(6) 1.2 Kernel head (C2)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{6}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\Phi(z) = \\sqrt{\\frac{2}{D_L}} \\cos\\left( W_L z + b_L \\right), \\qquad (W_L)_{ij} \\sim \\mathcal{N}(0, 1), \\qquad (b_L)_i \\sim \\mathcal{U}(0, 2\\pi), \\qquad g_k(z) = \\Phi(z)^\\top \\beta_k",
+      "id": "novelty_concept:proposal-7",
+      "label": "(7) 1.2 Kernel head (C2)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{7}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\Sigma^{-1} = I + \\sum_{i=1}^{n} \\hat{p}_i \\left( 1 - \\hat{p}_i \\right) \\Phi_i \\Phi_i^\\top, \\qquad \\sigma^2(x) = \\Phi(x)^\\top \\Sigma\\, \\Phi(x)",
+      "id": "novelty_concept:proposal-8",
+      "label": "(8) 1.2 Kernel head (C2)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{8}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "p(y = k \\mid x) \\approx \\operatorname{softmax}_k\\left( \\frac{g_k(z)}{\\sqrt{1 + \\lambda\\, \\sigma^2(x)}} \\right), \\qquad \\lambda = \\frac{\\pi}{8}",
+      "id": "novelty_concept:proposal-9",
+      "label": "(9) 1.2 Kernel head (C2)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{9}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathcal{L} = (1 - \\alpha)\\, \\operatorname{CE}\\left( y, \\operatorname{softmax}(s) \\right) + \\alpha\\, \\tau^2\\, \\operatorname{KL}\\left( \\operatorname{softmax}(t / \\tau) \\,\\middle\\|\\, \\operatorname{softmax}(s / \\tau) \\right)",
+      "id": "novelty_concept:proposal-10",
+      "label": "(10) 1.3 Distillation, quantization and metrics (C3)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{10}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "q = \\operatorname{clamp}\\left( \\operatorname{round}(r / S) + Z,\\, -128,\\, 127 \\right), \\qquad r \\approx S \\left( q - Z \\right)",
+      "id": "novelty_concept:proposal-11",
+      "label": "(11) 1.3 Distillation, quantization and metrics (C3)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{11}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "F_1^{\\mathrm{macro}} = \\frac{1}{K} \\sum_{k=1}^{K} \\frac{2 P_k R_k}{P_k + R_k}",
+      "id": "novelty_concept:proposal-12",
+      "label": "(12) 1.3 Distillation, quantization and metrics (C3)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{12}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\operatorname{ECE} = \\sum_{b=1}^{M} \\frac{\\lvert B_b \\rvert}{n} \\left\\lvert \\operatorname{acc}(B_b) - \\operatorname{conf}(B_b) \\right\\rvert",
+      "id": "novelty_concept:proposal-13",
+      "label": "(13) 1.3 Distillation, quantization and metrics (C3)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{13}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathrm{H1}: \\quad F_1^{\\mathrm{macro}}(\\theta) \\geq 0.90, \\qquad F_1^{\\mathrm{macro}}(T) - F_1^{\\mathrm{macro}}(\\theta) \\leq 0.03, \\qquad \\lvert \\theta \\rvert \\leq 5 \\times 10^{6}",
+      "id": "novelty_concept:proposal-14",
+      "label": "(14) 1.4 Formal hypotheses",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{14}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathrm{H2}: \\quad \\operatorname{ECE}_{\\mathrm{GP}} < \\operatorname{ECE}_{\\mathrm{softmax}}, \\qquad F_1^{\\mathrm{softmax}} - F_1^{\\mathrm{GP}} \\leq 0.01, \\qquad \\operatorname{AUROC}_{\\mathrm{GP}} > \\operatorname{AUROC}_{\\mathrm{softmax}}",
+      "id": "novelty_concept:proposal-15",
+      "label": "(15) 1.4 Formal hypotheses",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{15}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathrm{H3}: \\quad F_1^{\\mathrm{FP32}} - F_1^{\\mathrm{INT8}} \\leq 0.01",
+      "id": "novelty_concept:proposal-16",
+      "label": "(16) 1.4 Formal hypotheses",
+      "paper_blocks": [],
+      "source": {
+        "locator": "\\tag{16}",
+        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "detail": "Success criterion: the upper bound of the one-sided 95 percent confidence interval of the teacher-minus-student macro F1 difference from the corrected repeated k-fold t-test lies at or below 0.03, the mean student macro F1 over the 15 units is at least 0.90, and the student parameter count is at most 5 million.",
+      "id": "experiment:E1",
+      "label": "Distilled kernel student against its teacher (H1)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E1]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: in the Friedman test followed by Holm post-hoc over the 15 units, no baseline with at most 6 million parameters ranks above the student with an adjusted p below 0.05.",
+      "id": "experiment:E2",
+      "label": "Student against the lightweight baselines",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E2]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: the upper bound of the 95 percent paired bootstrap confidence interval of the student-minus-arm median latency, with the restart as the resampling unit, lies below zero for every arm whose E2 macro F1 lies inside the student's confidence interval.",
+      "id": "experiment:E3",
+      "label": "Latency at equal macro F1 on a Raspberry Pi 5",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E3]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: under Friedman with Holm post-hoc on ECE over the 15 units, SNGP ranks below the softmax arm with an adjusted p below 0.05 and no other arm ranks below SNGP with an adjusted p below 0.05; the corrected t-test interval of the softmax-minus-SNGP macro F1 difference has its upper bound at or below 0.01; and the DeLong test shows a higher AUROC for SNGP than for softmax on both out-of-distribution sets with a Holm-adjusted p below 0.05.",
+      "id": "experiment:E4",
+      "label": "Calibration and out-of-distribution arms (H2)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E4]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: the upper bound of the 95 percent paired bootstrap confidence interval of the FP32-minus-INT8 macro F1 difference, pooled over the 15 units with images resampled within units, lies at or below 0.01; McNemar on the discordant predictions is reported beside it.",
+      "id": "experiment:E5",
+      "label": "INT8 quantization margin (H3)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E5]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: the corrected t-test interval of the softmax-minus-kernel macro F1 difference at m = 64 has its upper bound at or below 0.01, and Page's trend test over m in increasing order rejects no trend with p below 0.05.",
+      "id": "experiment:E6",
+      "label": "Kernel attention ablation and random-feature count",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E6]",
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+      },
+      "status": {
+        "state": "present"
       },
       "type": "experiment"
     },
@@ -163,30 +556,25 @@
       "type": "conclusion"
     }
   ],
-  "protocol": "",
+  "protocol": "experiments/experiments-kernel-vit-ash-protocol-v01.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
       "base_concept": 0,
       "conclusion": 0,
-      "experiment": 0,
+      "experiment": 6,
       "finding": 0,
-      "hypothesis": 0,
-      "novelty_concept": 0,
-      "pillar": 0,
-      "problem": 0,
+      "hypothesis": 3,
+      "novelty_concept": 16,
+      "pillar": 3,
+      "problem": 1,
       "sota": 0,
       "topic": 1
     },
-    "edges": 0,
+    "edges": 7,
     "missing": [
-      "problem",
-      "pillar",
-      "hypothesis",
       "sota",
       "base_concept",
-      "novelty_concept",
-      "experiment",
       "finding",
       "conclusion"
     ]
