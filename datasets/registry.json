@@ -213,7 +213,9 @@
     "title": "Toy procedural ash particle images (volcash-toy)"
   },
   {
-    "files": [],
+    "files": [
+      "datasets/volcashdb-2025/labels.csv"
+    ],
     "license": {
       "decided": "2026-12-07",
       "decision": "allowed",
@@ -221,8 +223,16 @@
       "reason": "attribution (credit the source on the dataset page)",
       "source_name": "Creative Commons Attribution 4.0 International"
     },
-    "preparation": null,
-    "qc": null,
+    "preparation": {
+      "manifest": "datasets/volcashdb-2025/PREPARATION.md",
+      "sha256": "72ad0530a7e4876627cf3320255c5dcfa8f99ce5cb0c6daeb703679365b54239",
+      "splits": "datasets/volcashdb-2025/splits.json",
+      "version": 1
+    },
+    "qc": {
+      "report": "datasets/volcashdb-2025/qc.json",
+      "status": "warn"
+    },
     "remote": null,
     "role": "full",
     "slug": "volcashdb-2025",

@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "host": "local",
+  "torch": "2.14.0+rocm10.1.0",
+  "timm": "1.0.31",
+  "threads": 24,
+  "gpu": "AMD Radeon 890M Graphics",
+  "cpu": "AMD Ryzen AI 9 HX 470 (24 threads)",
+  "measured_at": "2026-12-08T12:07:16-0500",
+  "note": "fp32, random tensors, no data loading; measured while a 5.8 GB download ran concurrently"
+ },
+ "rows": [
+  {
+   "arm": "student_kernel_m64_sngp",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.97,
+   "steps": 8,
+   "sec_per_step": 0.9554,
+   "img_per_sec": 67.0
+  },
+  {
+   "arm": "student_softmax_attn",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.97,
+   "steps": 8,
+   "sec_per_step": 1.3234,
+   "img_per_sec": 48.4
+  },
+  {
+   "arm": "student_kernel_m16",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.97,
+   "steps": 8,
+   "sec_per_step": 0.7724,
+   "img_per_sec": 82.9
+  },
+  {
+   "arm": "student_kernel_m128",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.97,
+   "steps": 8,
+   "sec_per_step": 1.1107,
+   "img_per_sec": 57.6
+  },
+  {
+   "arm": "deit_tiny",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 5.53,
+   "steps": 8,
+   "sec_per_step": 0.6099,
+   "img_per_sec": 104.9
+  },
+  {
+   "arm": "tiny_vit_5m",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 5.07,
+   "steps": 8,
+   "sec_per_step": 1.1678,
+   "img_per_sec": 54.8
+  },
+  {
+   "arm": "mobilenetv4_conv_small",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 2.5,
+   "steps": 8,
+   "sec_per_step": 0.2779,
+   "img_per_sec": 230.3
+  },
+  {
+   "arm": "mobilevit_xs",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.93,
+   "steps": 8,
+   "sec_per_step": 1.3094,
+   "img_per_sec": 48.9
+  },
+  {
+   "arm": "mobilevitv2_050",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.11,
+   "steps": 8,
+   "sec_per_step": 0.7709,
+   "img_per_sec": 83.0
+  },
+  {
+   "arm": "efficientformerv2_s0",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 3.25,
+   "steps": 8,
+   "sec_per_step": 0.8012,
+   "img_per_sec": 79.9
+  },
+  {
+   "arm": "vit_b16_teacher",
+   "device": "cuda",
+   "batch": 16,
+   "params_M": 85.8,
+   "steps": 8,
+   "sec_per_step": 1.6055,
+   "img_per_sec": 10.0
+  },
+  {
+   "arm": "student_kernel_m64_sngp+distill",
+   "device": "cuda",
+   "batch": 64,
+   "params_M": 1.97,
+   "steps": 8,
+   "sec_per_step": 3.3117,
+   "img_per_sec": 19.3
+  }
+ ]
+}

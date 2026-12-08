@@ -82,3 +82,5 @@ datasets/volcash-toy/images/
 !guidance/data-paper/*
 !.proposal-deliberation/
 !.experimental-deliberation/
+# Raw VolcAshDB download (5.8 GB, CC-BY-4.0, figshare c.7644656): re-fetch, never commit.
+datasets/volcashdb-2025/raw/
