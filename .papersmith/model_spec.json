@@ -2,7 +2,7 @@
   "title": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash",
   "target_journal": "unspecified",
   "authors": "",
-  "trl": "Phase 5 in preparation (proposal r02 judged Use-Inspired; experiments protocol experiments-kernel-vit-ash-protocol-v01 published with E1-E6 cited; toy set volcash-toy ready; no run launched)",
+  "trl": "Phase 5 in progress (protocol v01 published, E1-E6 cited; campaign plan v02 accepted 2026-12-08: pruning to 162 runs and dataset correction to 9,087 labelled VolcAshDB particles from 22 samples; VolcAshDB downloaded, checked and prepared as sample-grouped 5-fold x 3 seeds; Kaggle accounts validated; no run launched)",
   "executive_summary": "Volcanic ash componentry classifiers that run offline on smartphones and embedded boards lose accuracy per parameter, because softmax ViTs are heavy, Colombian labels are scarce and compact softmax heads are overconfident. The proposal distills a multilabel ViT teacher into a shallow kernel-attention student with a random-feature Gaussian-process head, quantizes it to INT8 and adapts it to Colombian ash with few samples.",
   "novelty": {
     "problem_statement": "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring",

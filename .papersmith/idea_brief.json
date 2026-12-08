@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T20:13:31Z",
+  "updated_at": "2026-12-08T19:44:27Z",
   "bank": {
     "choice": "banco-lia",
     "server": "banco-lia",
@@ -44,20 +44,30 @@
     "note": null
   },
   "draft": {
-    "text": "",
+    "text": "Volcanic ash componentry (juvenile, lithic, free-crystal and altered particles) and particle morphometry are key inputs for volcano monitoring, yet in Colombia they are still determined manually by a few petrologists, and no public labeled image dataset of Colombian ash exists. We hypothesize that lightweight deep learning models (at most 5 M parameters, e.g. MobileNetV3/V4, EfficientNet-Lite, YOLO11n-seg), pretrained on public ash datasets such as VolcAshDB and fine-tuned on a new Colombian dataset (Nevado del Ruiz, Galeras, Purace) with knowledge distillation from a large Vision Transformer teacher, can detect and classify ash particles with accuracy close to that teacher (about 93%) while running INT8-quantized and offline on smartphones and embedded boards (Raspberry Pi, ESP32-S3). Such models would enable low-cost smartphone-microscope ash analysis for observatories, schools and community volcano watchers, supporting educational and community transfer in Colombian volcanic risk zones.",
     "source_topics": [],
     "gate": {
-      "ok": false,
-      "score": null,
-      "missing": []
+      "ok": true,
+      "score": 75,
+      "missing": [
+        "Missing: the problem or limitation the idea addresses."
+      ]
     },
-    "approved": false,
-    "approved_at": null
+    "approved": true,
+    "approved_at": "2026-12-08T19:44:27Z"
   },
   "history": [
     {
       "at": "2026-12-07T20:13:31Z",
       "step": "bank"
+    },
+    {
+      "at": "2026-12-08T19:44:23Z",
+      "step": "draft"
+    },
+    {
+      "at": "2026-12-08T19:44:27Z",
+      "step": "draft"
     }
   ]
 }

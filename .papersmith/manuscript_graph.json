@@ -37,7 +37,7 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "7ddc9d91ed25c10fc14d9f662497736538517a1c2c71be927f5fe4dc247f8102",
+    ".papersmith/model_spec.json": "6857837e4dc177fcf58fefd1472210fba0e01f1942bdd8549f02875f36c9a4b6",
     "experiments/experiments-kernel-vit-ash-protocol-v01.md": "0d34cb18eeb4bc9b84f9a0c99d9aa5794479bc34c43cde6934d6ecee1f9d9357",
     "papersmith.yaml": "7c41c9ca58133870eae242a24e806e2b2325f46de59d7920b0e7958e2178e7fd",
     "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md": "7beda969fb57aaab508bd67a385a5f1f3a8375a580417ebdbf7fbe8598e6e63b",
