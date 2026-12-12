@@ -1,0 +1,28 @@
+{
+  "rows": 9087,
+  "columns": 5,
+  "missing": {},
+  "constant_columns": [],
+  "duplicates": 0,
+  "ranges": {},
+  "class_balance": {
+    "altered material": 3615,
+    "free crystal": 865,
+    "juvenile": 1870,
+    "lithic": 2737
+  },
+  "groups": {
+    "count": 22,
+    "min_size": 34,
+    "max_size": 1142,
+    "single_class_groups": 1
+  },
+  "status": "warn",
+  "reasons": [
+    "class imbalance above 3:1"
+  ],
+  "file": "datasets/volcashdb-2025/labels.csv",
+  "sha256": "72ad0530a7e4876627cf3320255c5dcfa8f99ce5cb0c6daeb703679365b54239",
+  "checked": "2026-12-08",
+  "domain_checks": []
+}

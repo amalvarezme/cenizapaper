@@ -1,0 +1,39 @@
+{
+  "title": "VolcAshDB: classified volcanic ash particle images",
+  "id": "amalvarezme/volcashdb-2025",
+  "subtitle": "Full dataset with its official preparation",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "tabular"
+  ],
+  "resources": [
+    {
+      "path": "labels.csv",
+      "description": "labels.csv from the papersmith workspace"
+    },
+    {
+      "path": "images-labelled.zip",
+      "description": "images-labelled.zip from the papersmith workspace"
+    },
+    {
+      "path": "README.md",
+      "description": "README.md from the papersmith workspace"
+    },
+    {
+      "path": "PREPARATION.md",
+      "description": "PREPARATION.md from the papersmith workspace"
+    },
+    {
+      "path": "splits.json",
+      "description": "splits.json from the papersmith workspace"
+    },
+    {
+      "path": "qc.json",
+      "description": "qc.json from the papersmith workspace"
+    }
+  ]
+}

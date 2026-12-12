@@ -1,0 +1,351 @@
+{
+  "slug": "volcashdb-2025",
+  "version": 1,
+  "file": "datasets/volcashdb-2025/labels.csv",
+  "sha256": "72ad0530a7e4876627cf3320255c5dcfa8f99ce5cb0c6daeb703679365b54239",
+  "label": "label",
+  "group": "sample",
+  "folds": 5,
+  "seed": 0,
+  "method": "stratified group k-fold (greedy, groups taken largest first in size strata of `folds` groups shuffled by the seed), repeated once per seed: a row's fold in a repetition is its group's fold there",
+  "assignment": {
+    "CIN-11-DB15_1": 3,
+    "CIN-11-DB2_1": 0,
+    "KEL-16-DB2_1": 4,
+    "KEL-16-DB3_1": 3,
+    "LAP-2-DB1_1": 0,
+    "MAR-47-DB1_1": 2,
+    "MAR-47-DB2_1": 3,
+    "MAR-47-DB3_1": 1,
+    "MAR-47-DB4_1": 4,
+    "MAR-47-DB5_1": 1,
+    "MAR-47-DB6_1": 4,
+    "MAR-47-DB7_1": 2,
+    "MAR-47-DB8_1": 2,
+    "MAR-47-DB9_1": 2,
+    "MEA-22post-DB1_1": 0,
+    "MEA-22post-DB2_1": 1,
+    "ONT-10-DB1_1": 4,
+    "PIN-3-DB1_1": 2,
+    "SOG-6-DB1_1": 0,
+    "SOG-6-DB2_1": 3,
+    "STH-12post-DB1_1": 1,
+    "TOB-6-DB1_1": 3
+  },
+  "folds_summary": [
+    {
+      "fold": 0,
+      "n_rows": 2031,
+      "n_groups": 4,
+      "class_counts": {
+        "altered material": 554,
+        "free crystal": 79,
+        "juvenile": 733,
+        "lithic": 665
+      }
+    },
+    {
+      "fold": 1,
+      "n_rows": 1679,
+      "n_groups": 4,
+      "class_counts": {
+        "altered material": 760,
+        "free crystal": 221,
+        "juvenile": 336,
+        "lithic": 362
+      }
+    },
+    {
+      "fold": 2,
+      "n_rows": 1729,
+      "n_groups": 5,
+      "class_counts": {
+        "altered material": 794,
+        "free crystal": 244,
+        "juvenile": 187,
+        "lithic": 504
+      }
+    },
+    {
+      "fold": 3,
+      "n_rows": 1937,
+      "n_groups": 5,
+      "class_counts": {
+        "altered material": 610,
+        "free crystal": 185,
+        "juvenile": 255,
+        "lithic": 887
+      }
+    },
+    {
+      "fold": 4,
+      "n_rows": 1711,
+      "n_groups": 4,
+      "class_counts": {
+        "altered material": 897,
+        "free crystal": 136,
+        "juvenile": 359,
+        "lithic": 319
+      }
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "repetitions": [
+    {
+      "seed": 0,
+      "assignment": {
+        "CIN-11-DB15_1": 3,
+        "CIN-11-DB2_1": 0,
+        "KEL-16-DB2_1": 4,
+        "KEL-16-DB3_1": 3,
+        "LAP-2-DB1_1": 0,
+        "MAR-47-DB1_1": 2,
+        "MAR-47-DB2_1": 3,
+        "MAR-47-DB3_1": 1,
+        "MAR-47-DB4_1": 4,
+        "MAR-47-DB5_1": 1,
+        "MAR-47-DB6_1": 4,
+        "MAR-47-DB7_1": 2,
+        "MAR-47-DB8_1": 2,
+        "MAR-47-DB9_1": 2,
+        "MEA-22post-DB1_1": 0,
+        "MEA-22post-DB2_1": 1,
+        "ONT-10-DB1_1": 4,
+        "PIN-3-DB1_1": 2,
+        "SOG-6-DB1_1": 0,
+        "SOG-6-DB2_1": 3,
+        "STH-12post-DB1_1": 1,
+        "TOB-6-DB1_1": 3
+      },
+      "folds_summary": [
+        {
+          "fold": 0,
+          "n_rows": 2031,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 554,
+            "free crystal": 79,
+            "juvenile": 733,
+            "lithic": 665
+          }
+        },
+        {
+          "fold": 1,
+          "n_rows": 1679,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 760,
+            "free crystal": 221,
+            "juvenile": 336,
+            "lithic": 362
+          }
+        },
+        {
+          "fold": 2,
+          "n_rows": 1729,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 794,
+            "free crystal": 244,
+            "juvenile": 187,
+            "lithic": 504
+          }
+        },
+        {
+          "fold": 3,
+          "n_rows": 1937,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 610,
+            "free crystal": 185,
+            "juvenile": 255,
+            "lithic": 887
+          }
+        },
+        {
+          "fold": 4,
+          "n_rows": 1711,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 897,
+            "free crystal": 136,
+            "juvenile": 359,
+            "lithic": 319
+          }
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "assignment": {
+        "CIN-11-DB15_1": 3,
+        "CIN-11-DB2_1": 0,
+        "KEL-16-DB2_1": 3,
+        "KEL-16-DB3_1": 3,
+        "LAP-2-DB1_1": 2,
+        "MAR-47-DB1_1": 4,
+        "MAR-47-DB2_1": 4,
+        "MAR-47-DB3_1": 0,
+        "MAR-47-DB4_1": 4,
+        "MAR-47-DB5_1": 2,
+        "MAR-47-DB6_1": 4,
+        "MAR-47-DB7_1": 1,
+        "MAR-47-DB8_1": 1,
+        "MAR-47-DB9_1": 1,
+        "MEA-22post-DB1_1": 2,
+        "MEA-22post-DB2_1": 1,
+        "ONT-10-DB1_1": 0,
+        "PIN-3-DB1_1": 4,
+        "SOG-6-DB1_1": 2,
+        "SOG-6-DB2_1": 3,
+        "STH-12post-DB1_1": 0,
+        "TOB-6-DB1_1": 1
+      },
+      "folds_summary": [
+        {
+          "fold": 0,
+          "n_rows": 1635,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 947,
+            "free crystal": 74,
+            "juvenile": 321,
+            "lithic": 293
+          }
+        },
+        {
+          "fold": 1,
+          "n_rows": 1651,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 859,
+            "free crystal": 184,
+            "juvenile": 136,
+            "lithic": 472
+          }
+        },
+        {
+          "fold": 2,
+          "n_rows": 2077,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 549,
+            "free crystal": 150,
+            "juvenile": 744,
+            "lithic": 634
+          }
+        },
+        {
+          "fold": 3,
+          "n_rows": 1938,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 569,
+            "free crystal": 148,
+            "juvenile": 404,
+            "lithic": 817
+          }
+        },
+        {
+          "fold": 4,
+          "n_rows": 1786,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 691,
+            "free crystal": 309,
+            "juvenile": 265,
+            "lithic": 521
+          }
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "assignment": {
+        "CIN-11-DB15_1": 2,
+        "CIN-11-DB2_1": 0,
+        "KEL-16-DB2_1": 1,
+        "KEL-16-DB3_1": 2,
+        "LAP-2-DB1_1": 0,
+        "MAR-47-DB1_1": 4,
+        "MAR-47-DB2_1": 2,
+        "MAR-47-DB3_1": 3,
+        "MAR-47-DB4_1": 3,
+        "MAR-47-DB5_1": 3,
+        "MAR-47-DB6_1": 4,
+        "MAR-47-DB7_1": 1,
+        "MAR-47-DB8_1": 4,
+        "MAR-47-DB9_1": 1,
+        "MEA-22post-DB1_1": 0,
+        "MEA-22post-DB2_1": 1,
+        "ONT-10-DB1_1": 3,
+        "PIN-3-DB1_1": 4,
+        "SOG-6-DB1_1": 0,
+        "SOG-6-DB2_1": 2,
+        "STH-12post-DB1_1": 4,
+        "TOB-6-DB1_1": 3
+      },
+      "folds_summary": [
+        {
+          "fold": 0,
+          "n_rows": 2031,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 554,
+            "free crystal": 79,
+            "juvenile": 733,
+            "lithic": 665
+          }
+        },
+        {
+          "fold": 1,
+          "n_rows": 1740,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 830,
+            "free crystal": 149,
+            "juvenile": 349,
+            "lithic": 412
+          }
+        },
+        {
+          "fold": 2,
+          "n_rows": 1903,
+          "n_groups": 4,
+          "class_counts": {
+            "altered material": 610,
+            "free crystal": 172,
+            "juvenile": 234,
+            "lithic": 887
+          }
+        },
+        {
+          "fold": 3,
+          "n_rows": 1697,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 955,
+            "free crystal": 206,
+            "juvenile": 155,
+            "lithic": 381
+          }
+        },
+        {
+          "fold": 4,
+          "n_rows": 1716,
+          "n_groups": 5,
+          "class_counts": {
+            "altered material": 666,
+            "free crystal": 259,
+            "juvenile": 399,
+            "lithic": 392
+          }
+        }
+      ]
+    }
+  ]
+}

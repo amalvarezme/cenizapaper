@@ -16,6 +16,71 @@
       "to": "hypothesis:H3"
     },
     {
+      "from": "base_concept:eq:softmax-attention",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "base_concept:eq:prf",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "base_concept:eq:linear-attention",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "base_concept:eq:kernel-smoother",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "base_concept:eq:laplace",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "base_concept:eq:rff-gp",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "base_concept:eq:mean-field",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "base_concept:eq:spectral-norm",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "base_concept:eq:kd-loss",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "base_concept:eq:affine-quant",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "base_concept:eq:prf",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:kvit-objective"
+    },
+    {
+      "from": "base_concept:eq:kd-loss",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:predictive"
+    },
+    {
+      "from": "base_concept:eq:mean-field",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:predictive"
+    },
+    {
       "from": "topic",
       "rel": "frames",
       "to": "problem"
@@ -34,11 +99,105 @@
       "from": "problem",
       "rel": "decomposes_into",
       "to": "pillar:C3"
+    },
+    {
+      "from": "sota:S26",
+      "rel": "extends",
+      "to": "pillar:C1"
+    },
+    {
+      "from": "sota:S36",
+      "rel": "extends",
+      "to": "pillar:C2"
+    },
+    {
+      "from": "sota:S39",
+      "rel": "extends",
+      "to": "pillar:C3"
+    },
+    {
+      "from": "sota:S15",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "sota:S15",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "sota:S15",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "sota:S15",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:kvit-objective"
+    },
+    {
+      "from": "sota:S15",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:predictive"
+    },
+    {
+      "from": "sota:S17",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "sota:S17",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "sota:S17",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "sota:S17",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:kvit-objective"
+    },
+    {
+      "from": "sota:S17",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:predictive"
+    },
+    {
+      "from": "sota:S32",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:student-blocks"
+    },
+    {
+      "from": "sota:S32",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:shared-covariance"
+    },
+    {
+      "from": "sota:S32",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:int8-layers"
+    },
+    {
+      "from": "sota:S32",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:kvit-objective"
+    },
+    {
+      "from": "sota:S32",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:predictive"
     }
   ],
   "generated_from": {
     ".papersmith/model_spec.json": "6857837e4dc177fcf58fefd1472210fba0e01f1942bdd8549f02875f36c9a4b6",
-    "experiments/experiments-kernel-vit-ash-protocol-v01.md": "0d34cb18eeb4bc9b84f9a0c99d9aa5794479bc34c43cde6934d6ecee1f9d9357",
+    "experiments/experiments-kernel-vit-ash-protocol-v02.md": "af2b51b84256a7401dcabf5f2014bbc78ac6e2017e6e7b5d20c5391ae1273ba9",
+    "paper/.paper-writing/evidence": "5cf412d1013d07e6c58fa4fd839ed51415aa21f1f7e06b7dee890c1147f75498",
+    "paper/couplings.json": "e0a88d531b97ce56dccdff3864ae271a11f952786f7a321db36032a88d5684fe",
+    "paper/main.tex": "dea1956d209cbc6119d62371c9c33a291e030e5f06a2a000d9c717063236bc33",
+    "paper/refs.bib": "cdcd073f7d3fc3dae261e1246415536bca803bffb5f629f4f78faa001594b645",
     "papersmith.yaml": "7c41c9ca58133870eae242a24e806e2b2325f46de59d7920b0e7958e2178e7fd",
     "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md": "7beda969fb57aaab508bd67a385a5f1f3a8375a580417ebdbf7fbe8598e6e63b",
     "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json": "6579bd5628d97e4e5740de7c03cabf574af650cbd40afc4febefa2232de5af92",
@@ -168,46 +327,854 @@
       "type": "hypothesis"
     },
     {
-      "detail": "",
-      "id": "sota:missing",
-      "label": "",
-      "paper_blocks": [],
+      "cite_keys": [
+        "benet2024volcashdb"
+      ],
+      "detail": "Different observers may infer different interpretations of ash particles; VolcAshDB was created as a web-based platform of classified ash particle images",
+      "id": "sota:S01",
+      "label": "VolcAshDB: a Volcanic Ash DataBase of classified particle images and features (2024)",
+      "paper_blocks": [
+        "introduction.block-1",
+        "materials-and-methods.mm-dataset"
+      ],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "systems[S01]",
+        "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
-        "phase": "paper-writing (citations in paper/main.tex) over the plausibility atlas",
-        "reason": "the manuscript cites no reference yet",
-        "state": "missing"
+        "state": "present"
       },
       "type": "sota"
     },
     {
-      "detail": "",
-      "id": "base_concept:missing",
-      "label": "",
-      "paper_blocks": [],
+      "cite_keys": [
+        "benet2025volcashdb"
+      ],
+      "detail": "Ash composition and properties matter for climate, aviation, health and eruption monitoring; Associating microscope observations to a particle type is often difficult; Monitoring with ash requires identifying its particle components; Volcanic ash is made of particles smaller than 2 mm produced during explosive eruptions; VolcAshDB has been used to develop machine learning models that automatically classify volcanic ash particles; Feature values only shift when image resolution falls below a threshold that the average VolcAshDB image exceeds; VolcAshDB 2025 covers particles from 53 samples across 13 volcanoes; Images were acquired on a white stage plate with two binocular scanning setups; Monitoring with ash requires identifying its particle components; Particles were labelled by visual inspection into four main types; Particles were segmented with FastSAM, which segmented about 95% of the particle images; the rest was discarded; Samples were cleaned, dried and sieved, and the coarsest available grain size was imaged; Segmented images were colour-normalized by shifting the background to an average of 200; Some samples were generated experimentally by crushing pyroclastic material; The dataset is downloadable from the figshare repository; VolcAshDB 2025 holds classified images and features of 11,808 ash particles from 53 samples of 13 volcanoes",
+      "id": "sota:S02",
+      "label": "A repository-hosted dataset of volcanic ash particle images and features (2025)",
+      "paper_blocks": [
+        "introduction.block-1",
+        "introduction.block-2",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-dataset"
+      ],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "systems[S02]",
+        "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
-        "phase": "paper-writing (materials-and-methods.mm-borrowed-machinery)",
-        "reason": "no displayed equation in materials-and-methods.mm-borrowed-machinery (paper/main.tex does not exist yet)",
-        "state": "missing"
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "shoji2018ashcnn"
+      ],
+      "detail": "Ash shape depends on eruption type and helps understand eruption mechanisms and mitigate hazards; Visual classification of ash is traditional and often subjective; A convolutional neural network has been applied to the classification of volcanic ash particles; The CNN of Shoji et al. recognized basal ash particle shapes with over 90% accuracy; Qualitative visual classification of ash particles gives subjective results, while quantitative shape analysis requires selecting shape parameters.",
+      "id": "sota:S03",
+      "label": "Classification of volcanic ash particles using a convolutional neural network and probability (2018)",
+      "paper_blocks": [
+        "introduction.block-1",
+        "introduction.block-2",
+        "introduction.block-3"
+      ],
+      "source": {
+        "locator": "systems[S03]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "benet2024ashml"
+      ],
+      "detail": "Benet et al. 2024 split VolcAshDB at random into 80% training and 20% test particles, and the random split affects the measured F1-scores; Among the image models Benet et al. compared, the ViT yielded the highest classification score.; Because the split is random, it may affect the precision and accuracy of the measured F1-scores.; Benet et al. evaluate overall performance with the unweighted average of the per-type F1-scores of the four particle types.; Benet et al. split VolcAshDB into a training set of 80% of the images and a test set.; For the fine-tuned ViT, Benet et al. obtained precision, recall, accuracy, F1-score, confusion matrix and confidence scores.; The F1-score is recommended for imbalanced datasets when false negatives and false positives are equally important.; To estimate that error, Benet et al. re-trained and evaluated the XGBoost at 1,000 different random states.; Ash informs the evolution of volcanic activity early in a crisis and transitions between eruptive styles; Classifying ash particles is not straightforward and diagnostic observations are not standardized; Benet et al. trained an XGBoost model on particle attributes and a vision transformer on particle images from VolcAshDB; Image-based classification with the vision transformer reached a macro F1-score of 0.93; In the ash ML study, each fine-tuning run of the candidate image classifiers was time consuming, lasting about 14-18 hr.; The ash ViT confidently classifies as lithic some particles labeled as juvenile.; Benet et al. 2024 split VolcAshDB at random into 80% training and 20% test particles, and the random split affects the measured F1-scores",
+      "id": "sota:S05",
+      "label": "Volcanic Ash Classification Through Machine Learning (2024)",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-1",
+        "introduction.block-2",
+        "introduction.block-3",
+        "limitations.lim-validation-items"
+      ],
+      "source": {
+        "locator": "systems[S05]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "howard2019mobilenetv3"
+      ],
+      "detail": "MobileNetV3 is tuned to mobile phone CPUs through hardware-aware network architecture search complemented by the NetAdapt algorithm.",
+      "id": "sota:S09",
+      "label": "Searching for MobileNetV3 (2019)",
+      "paper_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S09]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "qin2024mobilenetv4"
+      ],
+      "detail": "MobileNetV4 is evaluated for Pareto efficiency across diverse hardware platforms; MNv4-Conv-S reaches 73.8% top-1 ImageNet-1K accuracy with 3.8M parameters, 0.2G MACs and 2.4 ms of Pixel 6 CPU latency.; The computational constraints of mobile devices force a balance between accuracy and efficiency; MobileNetV4 is evaluated for Pareto efficiency across diverse hardware platforms",
+      "id": "sota:S10",
+      "label": "MobileNetV4 - Universal Models for the Mobile Ecosystem (2024)",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-validation-items"
+      ],
+      "source": {
+        "locator": "systems[S10]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "liu2024lightweightsurvey"
+      ],
+      "detail": "Comparing lightweight architectures is often a trade-off between accuracy and efficiency.; FLOPs, MACs and memory access cost are the three most commonly used metrics for model compression.; Despite improvements in model accuracy, deploying deep models on lightweight devices such as mobile phones and microcontrollers is constrained by limited resources.; Deploying deep learning models on lightweight devices such as mobile phones and microcontrollers is constrained by limited resources.; Lightweight deep learning seeks methods to get around hardware constraints without compromising model accuracy.",
+      "id": "sota:S12",
+      "label": "Lightweight Deep Learning for Resource-Constrained Environments: A Survey (2024)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S12]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "sandler2018mobilenetv2"
+      ],
+      "detail": "MobileNetV2 is a mobile architecture that improved the state-of-the-art performance of mobile models on multiple tasks and benchmarks and across a spectrum of model sizes.",
+      "id": "sota:S13",
+      "label": "MobileNetV2: Inverted Residuals and Linear Bottlenecks (2018)",
+      "paper_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S13]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hinton2015distilling"
+      ],
+      "detail": "Distillation trains the small model on the class probabilities of the cumbersome model as soft targets.; Distillation trains the small model to generalize in the same way as the large model it learns from; A higher softmax temperature produces a softer distribution over classes.; Distillation improves when the student is also trained on the correct labels.; Distillation trains a small model on the class probabilities of a cumbersome model used as soft targets.; Distillation trains a small model on the class probabilities of a cumbersome model used as soft targets.",
+      "id": "sota:S15",
+      "label": "Distilling the Knowledge in a Neural Network (2015)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "systems[S15]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "touvron2021deit"
+      ],
+      "detail": "DeiT-B has the same architecture as ViT-B.; DeiT-S and DeiT-Ti are DeiT models with fewer parameters that can be seen as the counterparts of ResNet-50 and ResNet-18.; DeiT-Ti has embedding dimension 192, 3 heads, 12 layers, 5M parameters and training resolution 224.; In softmax attention, the query-key products are normalized with a softmax to obtain the weights of the value vectors.; High-performing vision transformers are pre-trained on hundreds of millions of images with a large infrastructure, which limits their adoption; The smallest DeiT model, DeiT-Ti, keeps 12 layers at 5M parameters; Transformers are sensitive to initialization and optimization hyper-parameters; Queries, keys and values are linear projections of the input token sequence.; Self-attention matches each query against the keys by inner products normalized with a softmax and returns the weighted sum of the values.",
+      "id": "sota:S16",
+      "label": "Training data-efficient image transformers & distillation through attention (2020)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "systems[S16]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "jacob2018quantization"
+      ],
+      "detail": "The quantization scheme of Jacob et al. carries out inference with integer-only arithmetic, more efficient than floating-point inference on integer-only hardware; Integer-only quantized MobileNets achieve higher accuracy than floating-point MobileNets at the same runtime budget.; The quantization scheme of Jacob et al. quantizes both weights and activations as 8-bit integers.; Integer-only inference can be implemented more efficiently than floating-point inference on integer-only hardware; The quantization scheme of Jacob et al. carries out inference with integer-only arithmetic, more efficient than floating-point inference on integer-only hardware; The scale S is an arbitrary positive real number.; The scheme quantizes weights and activations as 8-bit integers.; The zero-point Z is the quantized value corresponding to the real value 0.; The scheme quantizes weights and activations as 8-bit integers.; A quantization scheme carries out inference with integer-only arithmetic, and a co-designed training procedure aims to preserve end-to-end model accuracy after quantization.",
+      "id": "sota:S17",
+      "label": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference (2017)",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S17]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wu2020intquant"
+      ],
+      "detail": "At per-tensor granularity the same quantization parameters are shared by all elements of a tensor.; Max calibration uses the maximum absolute value seen during calibration.; Quantization reduces the size of deep neural networks and improves inference latency and throughput by taking advantage of high-throughput integer instructions.; An 8-bit quantization workflow maintains accuracy within 1% of the floating-point baseline on all networks studied, including models that are more difficult to quantize such as MobileNets and BERT-large.; Quantization can reduce the size of deep neural networks and improve inference latency and throughput by exploiting high-throughput integer instructions.",
+      "id": "sota:S18",
+      "label": "Integer Quantization for Deep Learning Inference: Principles and Empirical Evaluation (2020)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S18]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "zhang2022mobilelibs"
+      ],
+      "detail": "Following prior work, MDLBench runs the libraries on 4 big cores, often the best-performing setting.; On average the first inference of a session is about 10.8 times slower on CPU and 25.7 times slower on GPU than the following ones.; The MDLBench benchmark loads the library and model to warm up and then executes inference N times, 50 by default.; The best-performing mobile deep learning library is severely fragmented across models and hardware, and library impacts can overwhelm optimizations such as model quantization.",
+      "id": "sota:S19",
+      "label": "A Comprehensive Benchmark of Deep Learning Libraries on Mobile Devices (2022)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S19]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lin2020mcunet"
+      ],
+      "detail": "MCUNet jointly designs an efficient neural architecture and a lightweight inference engine, enabling ImageNet-scale inference on microcontrollers.; Machine learning on microcontrollers is challenging because their memory is 2-3 orders of magnitude smaller than that of mobile phones.; MCUNet jointly designs an efficient neural architecture (TinyNAS) and a lightweight inference engine (TinyEngine), enabling ImageNet-scale inference on microcontrollers.; Machine learning on microcontroller-based IoT devices is challenging because microcontroller memory is 2-3 orders of magnitude smaller than that of mobile phones.",
+      "id": "sota:S20",
+      "label": "MCUNet: Tiny Deep Learning on IoT Devices (2020)",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S20]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lin2021mcunetv2"
+      ],
+      "detail": "Patch-by-patch inference scheduling cuts the peak memory of tiny deep learning on microcontrollers, but a naive implementation brings overlapping patches and computation overhead.",
+      "id": "sota:S21",
+      "label": "MCUNetV2: Memory-Efficient Patch-based Inference for Tiny Deep Learning (2021)",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S21]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "rivenson2017phonemicroscopy"
+      ],
+      "detail": "Mobile phones have enabled field-portable, cost-effective imaging and sensing technologies that approach laboratory-grade instrument performance.; The optical imaging interfaces of mobile phones are not designed for microscopy and produce spatial and spectral distortions when imaging microscopic specimens.",
+      "id": "sota:S22",
+      "label": "Deep learning enhanced mobile-phone microscopy (2017)",
+      "paper_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S22]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "yang2019malaria"
+      ],
+      "detail": "A deep learning method has been developed that detects malaria parasites in thick blood smear images and runs on smartphones.; A deep learning method detects malaria parasites in thick blood smear images and runs on smartphones.",
+      "id": "sota:S24",
+      "label": "Deep Learning for Smartphone-Based Malaria Parasite Detection in Thick Blood Smears (2019)",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S24]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "quinn2016pointofcare"
+      ],
+      "detail": "Point-of-care diagnostics using microscopy and computer vision are subject to the sensitivity and specificity limits of the computer vision methods used.; Deep convolutional neural networks have been evaluated on three microscopy tasks: malaria in thick blood smears, tuberculosis in sputum samples and intestinal parasite eggs in stool samples.; Point-of-care diagnostics that use microscopy and computer vision are subject to the limitations in sensitivity and specificity of the computer vision methods used.",
+      "id": "sota:S25",
+      "label": "Deep Convolutional Neural Networks for Microscopy-Based Point of Care Diagnostics (2016)",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[S25]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lu2024soft"
+      ],
+      "detail": "Lu et al. show attention masks to see how attention is learned by SOFT and its alternatives.; SOFT approximates the softmax-free attention matrix by a low-rank matrix decomposition.; SOFT replaces the dot product of self-attention with a Gaussian kernel, without softmax normalization.",
+      "id": "sota:S26",
+      "label": "Softmax-Free Linear Transformers (2022)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "systems[S26]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "liu2021randomfeatures"
+      ],
+      "detail": "Random features is one of the most popular techniques to speed up kernel methods in large-scale problems.; Random features are one of the most popular techniques to speed up kernel methods in large-scale problems.",
+      "id": "sota:S27",
+      "label": "Random Features for Kernel Approximation: A Survey on Algorithms, Theory, and Beyond (2020)",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S27]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wilson2016dkl"
+      ],
+      "detail": "Deep kernel learning combines the structural properties of deep learning architectures with the non-parametric flexibility of kernel methods.",
+      "id": "sota:S30",
+      "label": "Deep Kernel Learning (2015)",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S30]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "tran2019convgp"
+      ],
+      "detail": "Calibration techniques learn a transformation of the output on a validation set so that the transformed output reliably reflects class probabilities.; ECE is a summary statistic of reliability diagrams: the average absolute difference between accuracy and confidence weighted by bin size.; Reliability diagrams assess calibration by plotting accuracy as a function of confidence over subsets of predictions.; The Brier score measures the accuracy of predicted class probabilities as the squared distance between labels and outputs averaged across classes and test points.; Earlier combinations of CNNs with Gaussian processes assumed well-calibrated predictive probabilities, yet such combinations are miscalibrated.",
+      "id": "sota:S31",
+      "label": "Calibrating Deep Convolutional Gaussian Processes (2018)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S31]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "choromanski2021performer"
+      ],
+      "detail": "The random-feature count m trades computational cost against the variance of the attention estimate; The number of random features m trades computational cost against approximation quality: larger m costs more but lowers the variance of the attention estimate.; The softmax kernel admits an unbiased approximation by a positive random feature map.; The regular Transformer scales quadratically with the number of tokens, which precludes its use with limited computational resources; The softmax kernel admits an unbiased positive random feature approximation.; The Performer estimate of the attention matrix is unbiased or nearly unbiased with a low, nonzero estimation variance; The random-feature count m trades computational cost against the variance of the attention estimate; Performers estimate softmax full-rank attention with linear space and time complexity.; The random-feature mechanism also models kernelizable attention beyond softmax.; The softmax kernel admits an unbiased positive random feature approximation.; Performers estimate softmax full-rank attention with linear space and time complexity.; The softmax kernel admits an unbiased positive random feature approximation.; Performers estimate regular softmax full-rank-attention Transformers with provable accuracy using linear instead of quadratic space and time complexity, without priors such as sparsity or low-rankness.",
+      "id": "sota:S32",
+      "label": "Rethinking Attention with Performers (2020)",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "introduction.block-4a",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S32]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "xiong2021nystromformer"
+      ],
+      "detail": "The quadratic complexity of self-attention in the input sequence length has limited its application to longer sequences.",
+      "id": "sota:S33",
+      "label": "Nyströmformer: A Nystöm-based Algorithm for Approximating Self-Attention (2021)",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S33]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "jeevan2021visionxformers"
+      ],
+      "detail": "Vision X-formers alleviate the quadratic bottleneck of vision transformers with linear attention mechanisms such as Performer, Linformer and Nyströmformer.",
+      "id": "sota:S34",
+      "label": "Vision Xformers: Efficient Attention for Image Classification (2021)",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S34]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "mehta2022mobilevit"
+      ],
+      "detail": "Even when ViT models are reduced in size to match the resource constraints of mobile devices, their performance is significantly worse than that of light-weight CNNs.; MobileViT is a light-weight and general-purpose vision transformer for mobile devices.; Self-attention-based vision transformers have been adopted to learn global representations, but unlike CNNs they are heavyweight.",
+      "id": "sota:S35",
+      "label": "MobileViT: Light-weight, General-purpose, and Mobile-friendly Vision Transformer (2021)",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S35]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "liu2022sngp"
+      ],
+      "detail": "SNGP computes a class-specific covariance and resorts to a single bound on the covariance matrices only when the class-specific one is infeasible or not of interest; A summary statistic of the predictive distribution such as predictive variance quantifies model uncertainty.; AUROC measures the separation between the in-distribution and OOD test sets based on the OOD uncertainty score.; In Liu et al.'s experiments each of the two SNGP components, SN and GP, reduces ECE and NLL and improves OOD detection over the baseline network.; Liu et al. evaluate OOD detection on a standard far-OOD task and a difficult near-OOD task.; Liu et al. evaluate predictive accuracy, NLL and ECE.; Liu et al. recommend estimating the amplitude on a small amount of in-distribution validation data by minimizing a proper scoring rule.; Liu et al. use the maximum softmax probability as the uncertainty score in OOD evaluation and report AUROC.; SNGP adds spectral normalization to the model.; SNGP replaces the dense output layer with a distance-aware Gaussian process.; The SNGP kernel amplitude re-scales the logits and functions similarly to the temperature parameter of temperature scaling.; The empirical ECE estimates the difference between accuracy and confidence by partitioning predictions into M bins, with M = 15.; A dense output layer computes confidence from the distance to the decision boundaries rather than to the training data, so its uncertainty is not distance aware; Deep neural networks can be poorly calibrated and assign high confidence to out-of-domain inputs; SNGP replaces the dense output layer with a distance-aware Gaussian process.; SNGP computes a class-specific covariance and resorts to a single bound on the covariance matrices only when the class-specific one is infeasible or not of interest; SNGP adds spectral normalization to the hidden layers.; SNGP performs Laplace-approximation inference on the random Fourier feature expansion of the GP.; SNGP replaces the dense output ",
+      "id": "sota:S36",
+      "label": "A Simple Approach to Improve Single-Model Deep Uncertainty via Distance-Awareness (2022)",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "introduction.block-4a",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S36]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "cai2023efficientvit"
+      ],
+      "detail": "Cai et al. visualize the attention maps of softmax attention and ReLU linear attention.; EfficientViT replaces heavy softmax attention with multi-scale linear attention built from lightweight, hardware-efficient operations.; Lacking a non-linear similarity function, ReLU linear attention cannot generate concentrated attention maps, which makes it weak at capturing local information.",
+      "id": "sota:S37",
+      "label": "EfficientViT: Multi-Scale Linear Attention for High-Resolution Dense Prediction (2022)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S37]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "li2022efficientformer"
+      ],
+      "detail": "EfficientFormer inference speed on iPhone 12 is averaged over 1,000 runs.; Architecture search and hybrid designs with MobileNet blocks have reduced the computation of ViTs, yet their inference speed remains unsatisfactory.; Efforts to reduce the computation complexity of ViT through network architecture search or hybrid designs with MobileNet blocks still leave inference speed unsatisfactory.",
+      "id": "sota:S38",
+      "label": "EfficientFormer: Vision Transformers at MobileNet Speed (2022)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S38]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wu2022tinyvit"
+      ],
+      "detail": "TinyViT is a hierarchical architecture with 4 stages.; TinyViT-11M uses the stage embedding dimensions 64, 128, 256 and 448, and TinyViT-5M uses 64, 128, 160 and 320.; Wu et al. compare the predictions of TinyViT-21M trained without and with distillation.; Most vision transformer models have a huge number of parameters that restricts their use on devices with limited resources; Large pretrained models often achieve better results, while small models easily saturate or underfit as data grow; Vision transformers keep growing in model size while improving performance on standard benchmarks; TinyViT transfers knowledge from large pretrained models to small vision transformers so that small models benefit from massive pretraining data.",
+      "id": "sota:S39",
+      "label": "TinyViT: Fast Pretraining Distillation for Small Vision Transformers (2022)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S39]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "chen2023sgpa"
+      ],
+      "detail": "Chen et al. report each method's average ranks in AUROC and AUPR over 6 OOD detection tasks.; Calibrated uncertainty estimation for transformers remains under-explored, and Sparse Gaussian Process attention (SGPA) performs Bayesian inference in the output space of multi-head attention to calibrate it.; Standard SGPA is both memory and run-time inefficient, especially for long input sequences.; Calibrated uncertainty estimation for Transformers remains under-explored, and SGPA performs Bayesian inference directly in the output space of multi-head attention blocks to calibrate it.",
+      "id": "sota:S40",
+      "label": "Calibrating Transformers via Sparse Gaussian Processes (2023)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[S40]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{A}=\\operatorname{softmax}\\left(\\frac{\\mathbf{Q}\\mathbf{K}^{\\top}}{\\sqrt{d_h}}\\right)\\mathbf{V},",
+      "id": "base_concept:eq:softmax-attention",
+      "label": "eq:softmax-attention",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 1",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
       },
       "type": "base_concept"
     },
     {
       "concept_kind": "equation",
-      "detail": "A = \\operatorname{softmax}\\left( \\frac{Q K^\\top}{\\sqrt{d_h}} \\right) V",
-      "id": "novelty_concept:proposal-1",
-      "label": "(1) 1.1 Kernel attention (C1)",
-      "paper_blocks": [],
+      "detail": "\\mathbf{A}_{i,:}=\\frac{\\sum_{j=1}^{L}\\kappa(\\mathbf{q}_i,\\mathbf{k}_j)\\,\\mathbf{v}_j^{\\top}}{\\sum_{j=1}^{L}\\kappa(\\mathbf{q}_i,\\mathbf{k}_j)},\\qquad\\kappa(\\mathbf{q},\\mathbf{k})=\\exp\\left(\\frac{\\mathbf{q}^{\\top}\\mathbf{k}}{\\sqrt{d_h}}\\right),",
+      "id": "base_concept:eq:kernel-smoother",
+      "label": "eq:kernel-smoother",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
       "source": {
-        "locator": "\\tag{1}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 2",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\phi(\\mathbf{u})=\\frac{1}{\\sqrt{m}}\\left[\\exp\\left(\\boldsymbol{\\omega}_{\\ell}^{\\top}\\mathbf{u}-\\frac{\\lVert\\mathbf{u}\\rVert_2^{2}}{2}\\right)\\right]_{\\ell=1}^{m},\\qquad\\mathbb{E}\\left[\\phi\\left(\\frac{\\mathbf{q}}{d_h^{1/4}}\\right)^{\\top}\\phi\\left(\\frac{\\mathbf{k}}{d_h^{1/4}}\\right)\\right]=\\kappa(\\mathbf{q},\\mathbf{k}),",
+      "id": "base_concept:eq:prf",
+      "label": "eq:prf",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 3",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{\\mathbf{A}}=\\boldsymbol{\\Gamma}^{-1}\\phi(\\mathbf{Q})\\left(\\phi(\\mathbf{K})^{\\top}\\mathbf{V}\\right),\\qquad\\boldsymbol{\\Gamma}=\\operatorname{diag}\\left(\\phi(\\mathbf{Q})\\left(\\phi(\\mathbf{K})^{\\top}\\mathbf{1}_L\\right)\\right),",
+      "id": "base_concept:eq:linear-attention",
+      "label": "eq:linear-attention",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 4",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{S}\\approx\\mathbf{S}_{:,\\mathcal{M}}\\left(\\mathbf{S}_{\\mathcal{M},\\mathcal{M}}\\right)^{+}\\mathbf{S}_{\\mathcal{M},:},\\qquad S_{ij}=\\exp\\left(-\\frac{\\lVert\\mathbf{q}_i-\\mathbf{k}_j\\rVert_2^{2}}{2\\sqrt{d_h}}\\right),",
+      "id": "base_concept:eq:nystrom",
+      "label": "eq:nystrom",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 5",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\boldsymbol{\\Theta}\\leftarrow\\frac{\\boldsymbol{\\Theta}}{\\max\\left(1,\\lVert\\boldsymbol{\\Theta}\\rVert_2/c\\right)},",
+      "id": "base_concept:eq:spectral-norm",
+      "label": "eq:spectral-norm",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 6",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\boldsymbol{\\Phi}(\\mathbf{h})=\\sqrt{\\frac{2}{D_{\\mathrm{gp}}}}\\cos\\left(\\boldsymbol{\\Theta}_{\\mathrm{gp}}\\mathbf{h}+\\mathbf{b}_{\\mathrm{gp}}\\right),\\qquad f_y(\\mathbf{h})=\\boldsymbol{\\Phi}(\\mathbf{h})^{\\top}\\boldsymbol{\\beta}_y,",
+      "id": "base_concept:eq:rff-gp",
+      "label": "eq:rff-gp",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 7",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\boldsymbol{\\Sigma}_y^{-1}=\\mathbf{I}_{D_{\\mathrm{gp}}}+\\sum_{n\\in\\mathcal{I}}\\hat{p}_{ny}\\left(1-\\hat{p}_{ny}\\right)\\boldsymbol{\\Phi}_n\\boldsymbol{\\Phi}_n^{\\top},\\qquad\\sigma_y^{2}(\\mathbf{x})=\\boldsymbol{\\Phi}(\\mathbf{h})^{\\top}\\boldsymbol{\\Sigma}_y\\,\\boldsymbol{\\Phi}(\\mathbf{h}),",
+      "id": "base_concept:eq:laplace",
+      "label": "eq:laplace",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 8",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "p(y\\mid\\mathbf{x})\\approx\\operatorname{softmax}_y\\left(\\frac{f_y(\\mathbf{h})}{\\sqrt{1+\\lambda\\,\\sigma_y^{2}(\\mathbf{x})}}\\right),\\qquad\\lambda=\\frac{\\pi}{8},",
+      "id": "base_concept:eq:mean-field",
+      "label": "eq:mean-field",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 9",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathcal{L}_{\\mathrm{KD}}=(1-\\alpha)\\,\\operatorname{CE}\\left(y,\\operatorname{softmax}(\\mathbf{s})\\right)+\\alpha\\,\\tau^{2}\\,\\mathbb{D}_{\\mathrm{KL}}\\left(\\operatorname{softmax}(\\mathbf{t}/\\tau)\\,\\middle\\|\\,\\operatorname{softmax}(\\mathbf{s}/\\tau)\\right),",
+      "id": "base_concept:eq:kd-loss",
+      "label": "eq:kd-loss",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 10",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\tilde{r}=\\operatorname{clamp}\\left(\\operatorname{round}(r/a)+z,\\,-128,\\,127\\right),\\qquad r\\approx a\\,(\\tilde{r}-z),",
+      "id": "base_concept:eq:affine-quant",
+      "label": "eq:affine-quant",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{h}=\\left(\\left(\\psi_{\\gamma}\\circ\\cdots\\circ\\psi_1\\right)(\\mathbf{E})_{\\mathrm{cls},:}\\right)^{\\top},",
+      "id": "novelty_concept:eq:student-blocks",
+      "label": "eq:student-blocks",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 1",
+        "path": "paper/main.tex"
       },
       "status": {
         "state": "present"
@@ -216,13 +1183,15 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\operatorname{Att}(X)_i = \\frac{\\sum_{j=1}^{N} \\kappa(q_i, k_j)\\, v_j}{\\sum_{j=1}^{N} \\kappa(q_i, k_j)}, \\qquad \\kappa(q, k) = \\exp\\left( \\frac{q^\\top k}{\\sqrt{d_h}} \\right)",
-      "id": "novelty_concept:proposal-2",
-      "label": "(2) 1.1 Kernel attention (C1)",
-      "paper_blocks": [],
+      "detail": "\\bar{\\boldsymbol{\\Sigma}}^{-1}=\\mathbf{I}_{D_{\\mathrm{gp}}}+\\sum_{n\\in\\mathcal{I}}\\mu_n\\left(1-\\mu_n\\right)\\boldsymbol{\\Phi}_n\\boldsymbol{\\Phi}_n^{\\top},\\qquad\\bar{\\sigma}^{2}(\\mathbf{x})=\\boldsymbol{\\Phi}(\\mathbf{h})^{\\top}\\bar{\\boldsymbol{\\Sigma}}\\,\\boldsymbol{\\Phi}(\\mathbf{h}),",
+      "id": "novelty_concept:eq:shared-covariance",
+      "label": "eq:shared-covariance",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
       "source": {
-        "locator": "\\tag{2}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "materials-and-methods.mm-proposal equation 2",
+        "path": "paper/main.tex"
       },
       "status": {
         "state": "present"
@@ -231,13 +1200,15 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\phi(u) = \\frac{1}{\\sqrt{m}} \\left[ \\exp\\left( \\omega_r^\\top u - \\frac{\\lVert u \\rVert^2}{2} \\right) \\right]_{r=1}^{m}, \\qquad \\omega_r \\sim \\mathcal{N}(0, I_{d_h}), \\qquad \\mathbb{E}\\left[ \\phi(q)^\\top \\phi(k) \\right] = \\exp(q^\\top k)",
-      "id": "novelty_concept:proposal-3",
-      "label": "(3) 1.1 Kernel attention (C1)",
-      "paper_blocks": [],
+      "detail": "\\tilde{\\boldsymbol{\\Theta}}=\\operatorname{clamp}\\left(\\operatorname{round}\\left(\\boldsymbol{\\Theta}/a\\right)+z,\\,-128,\\,127\\right),\\qquad\\boldsymbol{\\Theta}\\approx a\\left(\\tilde{\\boldsymbol{\\Theta}}-z\\right),",
+      "id": "novelty_concept:eq:int8-layers",
+      "label": "eq:int8-layers",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
       "source": {
-        "locator": "\\tag{3}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "materials-and-methods.mm-proposal equation 3",
+        "path": "paper/main.tex"
       },
       "status": {
         "state": "present"
@@ -246,13 +1217,15 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{A} = D^{-1} \\phi(Q) \\left( \\phi(K)^\\top V \\right), \\qquad D = \\operatorname{diag}\\left( \\phi(Q)\\, \\phi(K)^\\top \\mathbf{1}_N \\right)",
-      "id": "novelty_concept:proposal-4",
-      "label": "(4) 1.1 Kernel attention (C1)",
-      "paper_blocks": [],
+      "detail": "\\boldsymbol{\\xi}^{\\star}=\\arg\\min_{\\boldsymbol{\\xi}}\\sum_{n\\in\\mathcal{I}}\\mathcal{L}_{\\mathrm{KD}}\\left(y_n,\\mathbf{s}_n,\\mathbf{t}_n\\right)\\quad\\text{subject to}\\quad\\lVert\\boldsymbol{\\Theta}\\rVert_2\\leq c\\ \\text{for every hidden weight matrix}\\ \\boldsymbol{\\Theta},",
+      "id": "novelty_concept:eq:kvit-objective",
+      "label": "eq:kvit-objective",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
       "source": {
-        "locator": "\\tag{4}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "materials-and-methods.mm-proposal equation 4",
+        "path": "paper/main.tex"
       },
       "status": {
         "state": "present"
@@ -261,13 +1234,15 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "S \\approx S_{:,\\mathcal{L}} \\left( S_{\\mathcal{L},\\mathcal{L}} \\right)^{+} S_{\\mathcal{L},:}, \\qquad S_{ij} = \\exp\\left( -\\frac{\\lVert q_i - k_j \\rVert^2}{2h} \\right)",
-      "id": "novelty_concept:proposal-5",
-      "label": "(5) 1.1 Kernel attention (C1)",
-      "paper_blocks": [],
+      "detail": "\\bar{p}(y\\mid\\mathbf{x})\\approx\\operatorname{softmax}_y\\left(\\frac{f_y(\\mathbf{h})}{\\sqrt{1+\\lambda\\,\\bar{\\sigma}^{2}(\\mathbf{x})}}\\right),\\qquad y\\in\\mathcal{Y},",
+      "id": "novelty_concept:eq:predictive",
+      "label": "eq:predictive",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
       "source": {
-        "locator": "\\tag{5}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "materials-and-methods.mm-proposal equation 5",
+        "path": "paper/main.tex"
       },
       "status": {
         "state": "present"
@@ -275,14 +1250,14 @@
       "type": "novelty_concept"
     },
     {
-      "concept_kind": "equation",
-      "detail": "W \\leftarrow \\frac{W}{\\max\\left( 1, \\lVert W \\rVert_2 / c \\right)}",
-      "id": "novelty_concept:proposal-6",
-      "label": "(6) 1.2 Kernel head (C2)",
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Accuracy per parameter",
+      "label": "Accuracy per parameter",
       "paper_blocks": [],
       "source": {
-        "locator": "\\tag{6}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
       },
       "status": {
         "state": "present"
@@ -290,14 +1265,14 @@
       "type": "novelty_concept"
     },
     {
-      "concept_kind": "equation",
-      "detail": "\\Phi(z) = \\sqrt{\\frac{2}{D_L}} \\cos\\left( W_L z + b_L \\right), \\qquad (W_L)_{ij} \\sim \\mathcal{N}(0, 1), \\qquad (b_L)_i \\sim \\mathcal{U}(0, 2\\pi), \\qquad g_k(z) = \\Phi(z)^\\top \\beta_k",
-      "id": "novelty_concept:proposal-7",
-      "label": "(7) 1.2 Kernel head (C2)",
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Calibrated confidence",
+      "label": "Calibrated confidence",
       "paper_blocks": [],
       "source": {
-        "locator": "\\tag{7}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
       },
       "status": {
         "state": "present"
@@ -305,134 +1280,14 @@
       "type": "novelty_concept"
     },
     {
-      "concept_kind": "equation",
-      "detail": "\\Sigma^{-1} = I + \\sum_{i=1}^{n} \\hat{p}_i \\left( 1 - \\hat{p}_i \\right) \\Phi_i \\Phi_i^\\top, \\qquad \\sigma^2(x) = \\Phi(x)^\\top \\Sigma\\, \\Phi(x)",
-      "id": "novelty_concept:proposal-8",
-      "label": "(8) 1.2 Kernel head (C2)",
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Offline integer deployment",
+      "label": "Offline integer deployment",
       "paper_blocks": [],
       "source": {
-        "locator": "\\tag{8}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "p(y = k \\mid x) \\approx \\operatorname{softmax}_k\\left( \\frac{g_k(z)}{\\sqrt{1 + \\lambda\\, \\sigma^2(x)}} \\right), \\qquad \\lambda = \\frac{\\pi}{8}",
-      "id": "novelty_concept:proposal-9",
-      "label": "(9) 1.2 Kernel head (C2)",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{9}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "\\mathcal{L} = (1 - \\alpha)\\, \\operatorname{CE}\\left( y, \\operatorname{softmax}(s) \\right) + \\alpha\\, \\tau^2\\, \\operatorname{KL}\\left( \\operatorname{softmax}(t / \\tau) \\,\\middle\\|\\, \\operatorname{softmax}(s / \\tau) \\right)",
-      "id": "novelty_concept:proposal-10",
-      "label": "(10) 1.3 Distillation, quantization and metrics (C3)",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{10}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "q = \\operatorname{clamp}\\left( \\operatorname{round}(r / S) + Z,\\, -128,\\, 127 \\right), \\qquad r \\approx S \\left( q - Z \\right)",
-      "id": "novelty_concept:proposal-11",
-      "label": "(11) 1.3 Distillation, quantization and metrics (C3)",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{11}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "F_1^{\\mathrm{macro}} = \\frac{1}{K} \\sum_{k=1}^{K} \\frac{2 P_k R_k}{P_k + R_k}",
-      "id": "novelty_concept:proposal-12",
-      "label": "(12) 1.3 Distillation, quantization and metrics (C3)",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{12}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "\\operatorname{ECE} = \\sum_{b=1}^{M} \\frac{\\lvert B_b \\rvert}{n} \\left\\lvert \\operatorname{acc}(B_b) - \\operatorname{conf}(B_b) \\right\\rvert",
-      "id": "novelty_concept:proposal-13",
-      "label": "(13) 1.3 Distillation, quantization and metrics (C3)",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{13}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "\\mathrm{H1}: \\quad F_1^{\\mathrm{macro}}(\\theta) \\geq 0.90, \\qquad F_1^{\\mathrm{macro}}(T) - F_1^{\\mathrm{macro}}(\\theta) \\leq 0.03, \\qquad \\lvert \\theta \\rvert \\leq 5 \\times 10^{6}",
-      "id": "novelty_concept:proposal-14",
-      "label": "(14) 1.4 Formal hypotheses",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{14}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "\\mathrm{H2}: \\quad \\operatorname{ECE}_{\\mathrm{GP}} < \\operatorname{ECE}_{\\mathrm{softmax}}, \\qquad F_1^{\\mathrm{softmax}} - F_1^{\\mathrm{GP}} \\leq 0.01, \\qquad \\operatorname{AUROC}_{\\mathrm{GP}} > \\operatorname{AUROC}_{\\mathrm{softmax}}",
-      "id": "novelty_concept:proposal-15",
-      "label": "(15) 1.4 Formal hypotheses",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{15}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "novelty_concept"
-    },
-    {
-      "concept_kind": "equation",
-      "detail": "\\mathrm{H3}: \\quad F_1^{\\mathrm{FP32}} - F_1^{\\mathrm{INT8}} \\leq 0.01",
-      "id": "novelty_concept:proposal-16",
-      "label": "(16) 1.4 Formal hypotheses",
-      "paper_blocks": [],
-      "source": {
-        "locator": "\\tag{16}",
-        "path": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md"
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
       },
       "status": {
         "state": "present"
@@ -446,7 +1301,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E1]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -460,7 +1315,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E2]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -474,7 +1329,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E3]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -482,13 +1337,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: under Friedman with Holm post-hoc on ECE over the 15 units, SNGP ranks below the softmax arm with an adjusted p below 0.05 and no other arm ranks below SNGP with an adjusted p below 0.05; the corrected t-test interval of the softmax-minus-SNGP macro F1 difference has its upper bound at or below 0.01; and the DeLong test shows a higher AUROC for SNGP than for softmax on both out-of-distribution sets with a Holm-adjusted p below 0.05.",
+      "detail": "Success criterion: under Friedman with Holm post-hoc on ECE over the 15 units and the three primary heads, SNGP ranks below the softmax arm with an adjusted p below 0.05 and the temperature-scaling arm does not rank below SNGP with an adjusted p below 0.05; the corrected t-test interval of the softmax-minus-SNGP macro F1 difference has its upper bound at or below 0.01; and the DeLong test shows a higher AUROC for SNGP than for softmax on both out-of-distribution sets with a Holm-adjusted p below 0.05.",
       "id": "experiment:E4",
       "label": "Calibration and out-of-distribution arms (H2)",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E4]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -502,7 +1357,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E5]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -510,13 +1365,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: the corrected t-test interval of the softmax-minus-kernel macro F1 difference at m = 64 has its upper bound at or below 0.01, and Page's trend test over m in increasing order rejects no trend with p below 0.05.",
+      "detail": "Success criterion: the corrected t-test interval of the softmax-minus-kernel macro F1 difference at m = 64 over the 15 units has its upper bound at or below 0.01.",
       "id": "experiment:E6",
       "label": "Kernel attention ablation and random-feature count",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E6]",
-        "path": "experiments/experiments-kernel-vit-ash-protocol-v01.md"
+        "path": "experiments/experiments-kernel-vit-ash-protocol-v02.md"
       },
       "status": {
         "state": "present"
@@ -540,43 +1395,56 @@
       "type": "finding"
     },
     {
-      "detail": "",
-      "id": "conclusion:missing",
-      "label": "",
-      "paper_blocks": [],
+      "detail": "For the classification of volcanic ash components that eruption monitoring relies on, this work introduced the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a shallow vision-transformer student distilled from a vision-transformer teacher. Its design rested on three components, in this order: accuracy per parameter, calibrated confidence and offline integer deployment. Accuracy per parameter came from kernel attention, as every head of the student replaced softmax attention with a linear-attention estimate built on positive random features. For calibrated confidence, a distance-aware Gaussian process took the place of the dense output layer, with a single precision matrix shared by all classes and every hidden weight matrix held under a norm bound. Offline integer deployment trained the student on the soft targets of the teacher, then stored its linear layers as integer codes and kept the feature map of kernel attention in half precision. What distinguished the proposed Kernel-Vit-Ash was that one distilled student held all three properties at once, its attention cost growing linearly with the token count and its uncertainty head storing one matrix whatever the number of classes.",
+      "id": "conclusion:conclusions.concl-block-1",
+      "label": "For the classification of volcanic ash components that eruption monitoring relies on, this work introduced the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a shallow vision-transformer student distilled from a vision-transformer teacher.",
+      "paper_blocks": [
+        "conclusions.concl-block-1"
+      ],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "conclusions.concl-block-1",
+        "path": "paper/main.tex"
       },
       "status": {
-        "phase": "paper-writing (conclusions.concl-block-*)",
-        "reason": "no conclusions.concl-block-* written and no discussion summary (paper/main.tex does not exist yet)",
-        "state": "missing"
+        "state": "present"
+      },
+      "type": "conclusion"
+    },
+    {
+      "detail": "The stated limitations point to extensions that could each stand as a study of its own. Replacing the precision matrix that the Gaussian-process head shares among the classes with the class-specific covariance of , keeping their upper bound for when that covariance is infeasible, would let the predictive variance depend on the class. The kernel-attention feature map, kept in half precision, could instead follow the quantization scheme of , whose inference runs on integer-only arithmetic, and so bring the student to integer-only hardware. Timing the student on smartphones and across diverse hardware platforms, including CPUs, DSPs, GPUs and accelerators, as in the evaluation of , would test whether its latency comparisons hold beyond the board on which they were measured. Pursued together, these directions would widen where the student applies: to smartphones, to processors without floating-point support, and to decisions that need to know between which classes an image is uncertain.",
+      "id": "conclusion:conclusions.concl-block-4",
+      "label": "The stated limitations point to extensions that could each stand as a study of its own.",
+      "paper_blocks": [
+        "conclusions.concl-block-4"
+      ],
+      "source": {
+        "locator": "conclusions.concl-block-4",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
       },
       "type": "conclusion"
     }
   ],
-  "protocol": "experiments/experiments-kernel-vit-ash-protocol-v01.md",
+  "protocol": "experiments/experiments-kernel-vit-ash-protocol-v02.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
-      "base_concept": 0,
-      "conclusion": 0,
+      "base_concept": 11,
+      "conclusion": 2,
       "experiment": 6,
       "finding": 0,
       "hypothesis": 3,
-      "novelty_concept": 16,
+      "novelty_concept": 8,
       "pillar": 3,
       "problem": 1,
-      "sota": 0,
+      "sota": 31,
       "topic": 1
     },
-    "edges": 7,
+    "edges": 38,
     "missing": [
-      "sota",
-      "base_concept",
-      "finding",
-      "conclusion"
+      "finding"
     ]
   },
   "superseded": []

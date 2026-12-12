@@ -1734,11 +1734,30 @@
   "retrieved": "2026-12-07",
   "systems": [
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-1",
+        "materials-and-methods.mm-dataset"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2024volcashdb",
+          "claim": "Different observers may infer different interpretations of ash particles",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2024volcashdb",
+          "claim": "VolcAshDB was created as a web-based platform of classified ash particle images",
+          "verdict": "holds"
+        }
+      ],
       "family": "F1",
       "id": "S01",
       "planets": [
         {
-          "detail": "Web-based public database of petrographically classified ash particle images (Bulletin of Volcanology, 2024).",
+          "detail": "Web-based public database of petrographically classified ash particle images (Bulletin of Volcanology, 2024). [📚 Cited in: introduction.block-1, materials-and-methods.mm-dataset]",
           "evidence": {
             "origin": "https://doi.org/10.1007/s00445-023-01695-4",
             "quote": "we created the web-based platform Volcanic Ash DataBase (VolcAshDB)",
@@ -1871,11 +1890,116 @@
       "title": "VolcAshDB: a Volcanic Ash DataBase of classified particle images and features (2024)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-1",
+        "introduction.block-2",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-dataset"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Ash composition and properties matter for climate, aviation, health and eruption monitoring",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Associating microscope observations to a particle type is often difficult",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Monitoring with ash requires identifying its particle components",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Volcanic ash is made of particles smaller than 2 mm produced during explosive eruptions",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "benet2025volcashdb",
+          "claim": "VolcAshDB has been used to develop machine learning models that automatically classify volcanic ash particles",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-validation-items",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Feature values only shift when image resolution falls below a threshold that the average VolcAshDB image exceeds",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-validation-items",
+          "cite_key": "benet2025volcashdb",
+          "claim": "VolcAshDB 2025 covers particles from 53 samples across 13 volcanoes",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Images were acquired on a white stage plate with two binocular scanning setups",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Monitoring with ash requires identifying its particle components",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Particles were labelled by visual inspection into four main types",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Particles were segmented with FastSAM, which segmented about 95% of the particle images; the rest was discarded",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Samples were cleaned, dried and sieved, and the coarsest available grain size was imaged",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Segmented images were colour-normalized by shifting the background to an average of 200",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "Some samples were generated experimentally by crushing pyroclastic material",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "The dataset is downloadable from the figshare repository",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-dataset",
+          "cite_key": "benet2025volcashdb",
+          "claim": "VolcAshDB 2025 holds classified images and features of 11,808 ash particles from 53 samples of 13 volcanoes",
+          "verdict": "holds"
+        }
+      ],
       "family": "F1",
       "id": "S02",
       "planets": [
         {
-          "detail": "Open access dataset of classified ash particles (Scientific Data, 2025).",
+          "detail": "Open access dataset of classified ash particles (Scientific Data, 2025). [📚 Cited in: introduction.block-1, introduction.block-2, limitations.lim-validation-items, materials-and-methods.mm-dataset]",
           "evidence": {
             "origin": "https://doi.org/10.1038/s41597-025-04942-9",
             "quote": "Here, we present an open access repository-hosted dataset of 11,808 particles from 53 samples across 13 volcanoes.",
@@ -2008,11 +2132,49 @@
       "title": "A repository-hosted dataset of volcanic ash particle images and features (2025)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-1",
+        "introduction.block-2",
+        "introduction.block-3"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-1",
+          "cite_key": "shoji2018ashcnn",
+          "claim": "Ash shape depends on eruption type and helps understand eruption mechanisms and mitigate hazards",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "shoji2018ashcnn",
+          "claim": "Visual classification of ash is traditional and often subjective",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "shoji2018ashcnn",
+          "claim": "A convolutional neural network has been applied to the classification of volcanic ash particles",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "shoji2018ashcnn",
+          "claim": "The CNN of Shoji et al. recognized basal ash particle shapes with over 90% accuracy",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "shoji2018ashcnn",
+          "claim": "Qualitative visual classification of ash particles gives subjective results, while quantitative shape analysis requires selecting shape parameters.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F2",
       "id": "S03",
       "planets": [
         {
-          "detail": "CNN classification of ash particle shapes (Scientific Reports, 2018).",
+          "detail": "CNN classification of ash particle shapes (Scientific Reports, 2018). [📚 Cited in: introduction.block-1, introduction.block-2, introduction.block-3]",
           "evidence": {
             "origin": "https://doi.org/10.1038/s41598-018-26200-2",
             "quote": "Here, we applied a convolutional neural network (CNN) for the classification of volcanic ash.",
@@ -2269,11 +2431,112 @@
       "title": "Shape recognition of volcanic ash by simple convolutional neural network (2017)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-1",
+        "introduction.block-2",
+        "introduction.block-3",
+        "limitations.lim-validation-items"
+      ],
+      "claims": [
+        {
+          "block": "conclusions.concl-block-4",
+          "cite_key": "benet2024ashml",
+          "claim": "Benet et al. 2024 split VolcAshDB at random into 80% training and 20% test particles, and the random split affects the measured F1-scores",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "Among the image models Benet et al. compared, the ViT yielded the highest classification score.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "Because the split is random, it may affect the precision and accuracy of the measured F1-scores.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "Benet et al. evaluate overall performance with the unweighted average of the per-type F1-scores of the four particle types.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "Benet et al. split VolcAshDB into a training set of 80% of the images and a test set.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "For the fine-tuned ViT, Benet et al. obtained precision, recall, accuracy, F1-score, confusion matrix and confidence scores.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "The F1-score is recommended for imbalanced datasets when false negatives and false positives are equally important.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "benet2024ashml",
+          "claim": "To estimate that error, Benet et al. re-trained and evaluated the XGBoost at 1,000 different random states.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2024ashml",
+          "claim": "Ash informs the evolution of volcanic activity early in a crisis and transitions between eruptive styles",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-1",
+          "cite_key": "benet2024ashml",
+          "claim": "Classifying ash particles is not straightforward and diagnostic observations are not standardized",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "benet2024ashml",
+          "claim": "Benet et al. trained an XGBoost model on particle attributes and a vision transformer on particle images from VolcAshDB",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "benet2024ashml",
+          "claim": "Image-based classification with the vision transformer reached a macro F1-score of 0.93",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "benet2024ashml",
+          "claim": "In the ash ML study, each fine-tuning run of the candidate image classifiers was time consuming, lasting about 14-18 hr.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "benet2024ashml",
+          "claim": "The ash ViT confidently classifies as lithic some particles labeled as juvenile.",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-validation-items",
+          "cite_key": "benet2024ashml",
+          "claim": "Benet et al. 2024 split VolcAshDB at random into 80% training and 20% test particles, and the random split affects the measured F1-scores",
+          "verdict": "holds"
+        }
+      ],
       "family": "F2",
       "id": "S05",
       "planets": [
         {
-          "detail": "XGBoost and a Vision Transformer trained on VolcAshDB (G-cubed, 2024).",
+          "detail": "XGBoost and a Vision Transformer trained on VolcAshDB (G-cubed, 2024). [📚 Cited in: conclusions.concl-block-4, experimental-setup.es-assessment, introduction.block-1, introduction.block-2, introduction.block-3, limitations.lim-validation-items]",
           "evidence": {
             "origin": "https://doi.org/10.1029/2023GC011224",
             "quote": "Here we explore the use of machine learning (ML) to improve the classification accuracy and reproducibility.",
@@ -2817,11 +3080,23 @@
       "title": "DendroScan: an open source tool to conduct comparative statistical tests and dendrogrammatic analyses on particle morphometry (2020)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "howard2019mobilenetv3",
+          "claim": "MobileNetV3 is tuned to mobile phone CPUs through hardware-aware network architecture search complemented by the NetAdapt algorithm.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S09",
       "planets": [
         {
-          "detail": "Next-generation MobileNets from hardware-aware search (arXiv, 2019).",
+          "detail": "Next-generation MobileNets from hardware-aware search (arXiv, 2019). [📚 Cited in: related-work.rw-panorama]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1905.02244",
             "quote": "We present the next generation of MobileNets",
@@ -2954,11 +3229,44 @@
       "title": "Searching for MobileNetV3 (2019)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-validation-items"
+      ],
+      "claims": [
+        {
+          "block": "conclusions.concl-block-4",
+          "cite_key": "qin2024mobilenetv4",
+          "claim": "MobileNetV4 is evaluated for Pareto efficiency across diverse hardware platforms",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "qin2024mobilenetv4",
+          "claim": "MNv4-Conv-S reaches 73.8% top-1 ImageNet-1K accuracy with 3.8M parameters, 0.2G MACs and 2.4 ms of Pixel 6 CPU latency.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "qin2024mobilenetv4",
+          "claim": "The computational constraints of mobile devices force a balance between accuracy and efficiency",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-validation-items",
+          "cite_key": "qin2024mobilenetv4",
+          "claim": "MobileNetV4 is evaluated for Pareto efficiency across diverse hardware platforms",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S10",
       "planets": [
         {
-          "detail": "Latest MobileNet generation (arXiv, 2024).",
+          "detail": "Latest MobileNet generation (arXiv, 2024). [📚 Cited in: conclusions.concl-block-4, experimental-setup.es-assessment, introduction.block-2, limitations.lim-validation-items]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2404.10518",
             "quote": "We present the latest generation of MobileNets, known as MobileNetV4 (MNv4)",
@@ -3241,11 +3549,49 @@
       "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks (2019)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2024lightweightsurvey",
+          "claim": "Comparing lightweight architectures is often a trade-off between accuracy and efficiency.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2024lightweightsurvey",
+          "claim": "FLOPs, MACs and memory access cost are the three most commonly used metrics for model compression.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "liu2024lightweightsurvey",
+          "claim": "Despite improvements in model accuracy, deploying deep models on lightweight devices such as mobile phones and microcontrollers is constrained by limited resources.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "liu2024lightweightsurvey",
+          "claim": "Deploying deep learning models on lightweight devices such as mobile phones and microcontrollers is constrained by limited resources.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "liu2024lightweightsurvey",
+          "claim": "Lightweight deep learning seeks methods to get around hardware constraints without compromising model accuracy.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S12",
       "planets": [
         {
-          "detail": "Survey of lightweight models, compression and acceleration (arXiv, 2024).",
+          "detail": "Survey of lightweight models, compression and acceleration (arXiv, 2024). [📚 Cited in: experimental-setup.es-assessment, introduction.block-3, related-work.rw-panorama]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2404.07236",
             "quote": "In this survey, we provide comprehensive design guidance tailored for these devices",
@@ -3365,11 +3711,23 @@
       "title": "Lightweight Deep Learning for Resource-Constrained Environments: A Survey (2024)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "sandler2018mobilenetv2",
+          "claim": "MobileNetV2 is a mobile architecture that improved the state-of-the-art performance of mobile models on multiple tasks and benchmarks and across a spectrum of model sizes.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S13",
       "planets": [
         {
-          "detail": "Mobile architecture with inverted residuals (arXiv, 2018).",
+          "detail": "Mobile architecture with inverted residuals (arXiv, 2018). [📚 Cited in: related-work.rw-panorama]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1801.04381",
             "quote": "we describe a new mobile architecture, MobileNetV2",
@@ -3626,11 +3984,56 @@
       "title": "MS-YOLO: Infrared Object Detection for Edge Deployment via MobileNetV4 and SlideLoss (2025)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "hinton2015distilling",
+          "claim": "Distillation trains the small model on the class probabilities of the cumbersome model as soft targets.",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "hinton2015distilling",
+          "claim": "Distillation trains the small model to generalize in the same way as the large model it learns from",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "hinton2015distilling",
+          "claim": "A higher softmax temperature produces a softer distribution over classes.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "hinton2015distilling",
+          "claim": "Distillation improves when the student is also trained on the correct labels.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "hinton2015distilling",
+          "claim": "Distillation trains a small model on the class probabilities of a cumbersome model used as soft targets.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "hinton2015distilling",
+          "claim": "Distillation trains a small model on the class probabilities of a cumbersome model used as soft targets.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S15",
       "planets": [
         {
-          "detail": "Knowledge distillation from ensembles into one model (arXiv, 2015).",
+          "detail": "Knowledge distillation from ensembles into one model (arXiv, 2015). [📚 Cited in: experimental-setup.es-assessment, limitations.lim-proposal-items, materials-and-methods.mm-borrowed-machinery, materials-and-methods.mm-proposal]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1503.02531",
             "quote": "distilling the knowledge in an ensemble of models into a single model",
@@ -3763,11 +4166,75 @@
       "title": "Distilling the Knowledge in a Neural Network (2015)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "touvron2021deit",
+          "claim": "DeiT-B has the same architecture as ViT-B.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "touvron2021deit",
+          "claim": "DeiT-S and DeiT-Ti are DeiT models with fewer parameters that can be seen as the counterparts of ResNet-50 and ResNet-18.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "touvron2021deit",
+          "claim": "DeiT-Ti has embedding dimension 192, 3 heads, 12 layers, 5M parameters and training resolution 224.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "touvron2021deit",
+          "claim": "In softmax attention, the query-key products are normalized with a softmax to obtain the weights of the value vectors.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "touvron2021deit",
+          "claim": "High-performing vision transformers are pre-trained on hundreds of millions of images with a large infrastructure, which limits their adoption",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "touvron2021deit",
+          "claim": "The smallest DeiT model, DeiT-Ti, keeps 12 layers at 5M parameters",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-validation-items",
+          "cite_key": "touvron2021deit",
+          "claim": "Transformers are sensitive to initialization and optimization hyper-parameters",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "touvron2021deit",
+          "claim": "Queries, keys and values are linear projections of the input token sequence.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "touvron2021deit",
+          "claim": "Self-attention matches each query against the keys by inner products normalized with a softmax and returns the weighted sum of the values.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S16",
       "planets": [
         {
-          "detail": "DeiT: ImageNet-only vision transformers with token distillation (arXiv, 2020).",
+          "detail": "DeiT: ImageNet-only vision transformers with token distillation (arXiv, 2020). [📚 Cited in: experimental-setup.es-assessment, introduction.block-2, limitations.lim-proposal-items, limitations.lim-validation-items, materials-and-methods.mm-borrowed-machinery]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2012.12877",
             "quote": "we produce a competitive convolution-free transformer by training on Imagenet only",
@@ -3900,11 +4367,83 @@
       "title": "Training data-efficient image transformers & distillation through attention (2020)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "conclusions.concl-block-4",
+          "cite_key": "jacob2018quantization",
+          "claim": "The quantization scheme of Jacob et al. carries out inference with integer-only arithmetic, more efficient than floating-point inference on integer-only hardware",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "jacob2018quantization",
+          "claim": "Integer-only quantized MobileNets achieve higher accuracy than floating-point MobileNets at the same runtime budget.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "jacob2018quantization",
+          "claim": "The quantization scheme of Jacob et al. quantizes both weights and activations as 8-bit integers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "jacob2018quantization",
+          "claim": "Integer-only inference can be implemented more efficiently than floating-point inference on integer-only hardware",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "jacob2018quantization",
+          "claim": "The quantization scheme of Jacob et al. carries out inference with integer-only arithmetic, more efficient than floating-point inference on integer-only hardware",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "jacob2018quantization",
+          "claim": "The scale S is an arbitrary positive real number.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "jacob2018quantization",
+          "claim": "The scheme quantizes weights and activations as 8-bit integers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "jacob2018quantization",
+          "claim": "The zero-point Z is the quantized value corresponding to the real value 0.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "jacob2018quantization",
+          "claim": "The scheme quantizes weights and activations as 8-bit integers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "jacob2018quantization",
+          "claim": "A quantization scheme carries out inference with integer-only arithmetic, and a co-designed training procedure aims to preserve end-to-end model accuracy after quantization.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S17",
       "planets": [
         {
-          "detail": "Integer-only inference with quantization-aware training (arXiv, 2017).",
+          "detail": "Integer-only inference with quantization-aware training (arXiv, 2017). [📚 Cited in: conclusions.concl-block-4, experimental-setup.es-assessment, introduction.block-2, limitations.lim-proposal-items, materials-and-methods.mm-borrowed-machinery, materials-and-methods.mm-proposal, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1712.05877",
             "quote": "We propose a quantization scheme that allows inference to be carried out using integer-only arithmetic",
@@ -4024,11 +4563,49 @@
       "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference (2017)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "wu2020intquant",
+          "claim": "At per-tensor granularity the same quantization parameters are shared by all elements of a tensor.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "wu2020intquant",
+          "claim": "Max calibration uses the maximum absolute value seen during calibration.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "wu2020intquant",
+          "claim": "Quantization reduces the size of deep neural networks and improves inference latency and throughput by taking advantage of high-throughput integer instructions.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "wu2020intquant",
+          "claim": "An 8-bit quantization workflow maintains accuracy within 1% of the floating-point baseline on all networks studied, including models that are more difficult to quantize such as MobileNets and BERT-large.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "wu2020intquant",
+          "claim": "Quantization can reduce the size of deep neural networks and improve inference latency and throughput by exploiting high-throughput integer instructions.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S18",
       "planets": [
         {
-          "detail": "Review and evaluation of quantization parameters (arXiv, 2020).",
+          "detail": "Review and evaluation of quantization parameters (arXiv, 2020). [📚 Cited in: experimental-setup.es-assessment, introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2004.09602",
             "quote": "In this paper we review the mathematical aspects of quantization parameters",
@@ -4148,11 +4725,42 @@
       "title": "Integer Quantization for Deep Learning Inference: Principles and Empirical Evaluation (2020)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "zhang2022mobilelibs",
+          "claim": "Following prior work, MDLBench runs the libraries on 4 big cores, often the best-performing setting.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "zhang2022mobilelibs",
+          "claim": "On average the first inference of a session is about 10.8 times slower on CPU and 25.7 times slower on GPU than the following ones.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "zhang2022mobilelibs",
+          "claim": "The MDLBench benchmark loads the library and model to warm up and then executes inference N times, 50 by default.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "zhang2022mobilelibs",
+          "claim": "The best-performing mobile deep learning library is severely fragmented across models and hardware, and library impacts can overwhelm optimizations such as model quantization.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S19",
       "planets": [
         {
-          "detail": "Benchmark of mobile DL libraries (arXiv, 2022).",
+          "detail": "Benchmark of mobile DL libraries (arXiv, 2022). [📚 Cited in: experimental-setup.es-assessment, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2202.06512",
             "quote": "we first build a comprehensive benchmark that includes 6 representative DL libs and 15 diversified DL models",
@@ -4285,11 +4893,42 @@
       "title": "A Comprehensive Benchmark of Deep Learning Libraries on Mobile Devices (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-3",
+          "cite_key": "lin2020mcunet",
+          "claim": "MCUNet jointly designs an efficient neural architecture and a lightweight inference engine, enabling ImageNet-scale inference on microcontrollers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "lin2020mcunet",
+          "claim": "Machine learning on microcontrollers is challenging because their memory is 2-3 orders of magnitude smaller than that of mobile phones.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "lin2020mcunet",
+          "claim": "MCUNet jointly designs an efficient neural architecture (TinyNAS) and a lightweight inference engine (TinyEngine), enabling ImageNet-scale inference on microcontrollers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "lin2020mcunet",
+          "claim": "Machine learning on microcontroller-based IoT devices is challenging because microcontroller memory is 2-3 orders of magnitude smaller than that of mobile phones.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F6",
       "id": "S20",
       "planets": [
         {
-          "detail": "TinyNAS + TinyEngine for microcontrollers (arXiv, 2020).",
+          "detail": "TinyNAS + TinyEngine for microcontrollers (arXiv, 2020). [📚 Cited in: introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2007.10319",
             "quote": "We propose MCUNet, a framework that jointly designs the efficient neural architecture (TinyNAS) and the lightweight inference engine (TinyEngine)",
@@ -4422,11 +5061,23 @@
       "title": "MCUNet: Tiny Deep Learning on IoT Devices (2020)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "lin2021mcunetv2",
+          "claim": "Patch-by-patch inference scheduling cuts the peak memory of tiny deep learning on microcontrollers, but a naive implementation brings overlapping patches and computation overhead.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F6",
       "id": "S21",
       "planets": [
         {
-          "detail": "Patch-based inference co-designed by NAS (arXiv, 2021).",
+          "detail": "Patch-based inference co-designed by NAS (arXiv, 2021). [📚 Cited in: related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2110.15352",
             "quote": "leading to MCUNetV2",
@@ -4572,11 +5223,29 @@
       "title": "MCUNetV2: Memory-Efficient Patch-based Inference for Tiny Deep Learning (2021)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "rivenson2017phonemicroscopy",
+          "claim": "Mobile phones have enabled field-portable, cost-effective imaging and sensing technologies that approach laboratory-grade instrument performance.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "rivenson2017phonemicroscopy",
+          "claim": "The optical imaging interfaces of mobile phones are not designed for microscopy and produce spatial and spectral distortions when imaging microscopic specimens.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F7",
       "id": "S22",
       "planets": [
         {
-          "detail": "CNN correction of mobile-phone microscope images (arXiv, 2017).",
+          "detail": "CNN correction of mobile-phone microscope images (arXiv, 2017). [📚 Cited in: related-work.rw-panorama]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1712.04139",
             "quote": "we report on the use of deep learning to correct such distortions introduced by mobile-phone-based microscopes",
@@ -4833,11 +5502,30 @@
       "title": "Automated screening of sickle cells using a smartphone-based microscope and deep learning (2019)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-3",
+          "cite_key": "yang2019malaria",
+          "claim": "A deep learning method has been developed that detects malaria parasites in thick blood smear images and runs on smartphones.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "yang2019malaria",
+          "claim": "A deep learning method detects malaria parasites in thick blood smear images and runs on smartphones.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F7",
       "id": "S24",
       "planets": [
         {
-          "detail": "On-smartphone malaria parasite detection (IEEE JBHI, 2019).",
+          "detail": "On-smartphone malaria parasite detection (IEEE JBHI, 2019). [📚 Cited in: introduction.block-3, related-work.rw-panorama]",
           "evidence": {
             "origin": "https://doi.org/10.1109/JBHI.2019.2939121",
             "quote": "We have developed the first deep learning method that can detect malaria parasites in thick blood smear images and can run on smartphones.",
@@ -4970,11 +5658,36 @@
       "title": "Deep Learning for Smartphone-Based Malaria Parasite Detection in Thick Blood Smears (2019)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-3",
+        "related-work.rw-panorama"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-3",
+          "cite_key": "quinn2016pointofcare",
+          "claim": "Point-of-care diagnostics using microscopy and computer vision are subject to the sensitivity and specificity limits of the computer vision methods used.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "quinn2016pointofcare",
+          "claim": "Deep convolutional neural networks have been evaluated on three microscopy tasks: malaria in thick blood smears, tuberculosis in sputum samples and intestinal parasite eggs in stool samples.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-panorama",
+          "cite_key": "quinn2016pointofcare",
+          "claim": "Point-of-care diagnostics that use microscopy and computer vision are subject to the limitations in sensitivity and specificity of the computer vision methods used.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F7",
       "id": "S25",
       "planets": [
         {
-          "detail": "Deep CNNs on three point-of-care microscopy tasks (arXiv, 2016).",
+          "detail": "Deep CNNs on three point-of-care microscopy tasks (arXiv, 2016). [📚 Cited in: introduction.block-3, related-work.rw-panorama]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1608.02989",
             "quote": "we evaluate the performance of deep convolutional neural networks on three different microscopy tasks",
@@ -5094,11 +5807,36 @@
       "title": "Deep Convolutional Neural Networks for Microscopy-Based Point of Care Diagnostics (2016)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "lu2024soft",
+          "claim": "Lu et al. show attention masks to see how attention is learned by SOFT and its alternatives.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "lu2024soft",
+          "claim": "SOFT approximates the softmax-free attention matrix by a low-rank matrix decomposition.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "lu2024soft",
+          "claim": "SOFT replaces the dot product of self-attention with a Gaussian kernel, without softmax normalization.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S26",
       "planets": [
         {
-          "detail": "A family of softmax-free vision transformers with linear complexity (IJCV).",
+          "detail": "A family of softmax-free vision transformers with linear complexity (IJCV). [📚 Cited in: experimental-setup.es-assessment, materials-and-methods.mm-borrowed-machinery]",
           "evidence": {
             "origin": "https://doi.org/10.1007/s11263-024-02035-5",
             "quote": "a family of SOftmax-Free Transformers (SOFT) are proposed",
@@ -5231,11 +5969,30 @@
       "title": "Softmax-Free Linear Transformers (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-3",
+          "cite_key": "liu2021randomfeatures",
+          "claim": "Random features is one of the most popular techniques to speed up kernel methods in large-scale problems.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "liu2021randomfeatures",
+          "claim": "Random features are one of the most popular techniques to speed up kernel methods in large-scale problems.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S27",
       "planets": [
         {
-          "detail": "Ten-year survey of random features (TPAMI).",
+          "detail": "Ten-year survey of random features (TPAMI). [📚 Cited in: introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://doi.org/10.1109/TPAMI.2021.3097011",
             "quote": "In this survey, we systematically review the work on random features from the past ten years.",
@@ -5655,11 +6412,23 @@
       "title": "An Optimized Hybrid Transformer for Enhanced Ultra-Fine-Grained Thin Sections Categorization via Integrated Region-to-Region and Token-to-Token Approaches (2023)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "wilson2016dkl",
+          "claim": "Deep kernel learning combines the structural properties of deep learning architectures with the non-parametric flexibility of kernel methods.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S30",
       "planets": [
         {
-          "detail": "Scalable deep kernels for Gaussian processes (AISTATS).",
+          "detail": "Scalable deep kernels for Gaussian processes (AISTATS). [📚 Cited in: related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1511.02222",
             "quote": "We introduce scalable deep kernels",
@@ -5792,11 +6561,48 @@
       "title": "Deep Kernel Learning (2015)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "tran2019convgp",
+          "claim": "Calibration techniques learn a transformation of the output on a validation set so that the transformed output reliably reflects class probabilities.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "tran2019convgp",
+          "claim": "ECE is a summary statistic of reliability diagrams: the average absolute difference between accuracy and confidence weighted by bin size.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "tran2019convgp",
+          "claim": "Reliability diagrams assess calibration by plotting accuracy as a function of confidence over subsets of predictions.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "tran2019convgp",
+          "claim": "The Brier score measures the accuracy of predicted class probabilities as the squared distance between labels and outputs averaged across classes and test points.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "tran2019convgp",
+          "claim": "Earlier combinations of CNNs with Gaussian processes assumed well-calibrated predictive probabilities, yet such combinations are miscalibrated.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S31",
       "planets": [
         {
-          "detail": "A calibrated combination of CNNs and GPs (AISTATS).",
+          "detail": "A calibrated combination of CNNs and GPs (AISTATS). [📚 Cited in: experimental-setup.es-assessment, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/1805.10522",
             "quote": "We proposes a novel combination",
@@ -5929,11 +6735,102 @@
       "title": "Calibrating Deep Convolutional Gaussian Processes (2018)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "introduction.block-4a",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "conclusions.concl-block-4",
+          "cite_key": "choromanski2021performer",
+          "claim": "The random-feature count m trades computational cost against the variance of the attention estimate",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "choromanski2021performer",
+          "claim": "The number of random features m trades computational cost against approximation quality: larger m costs more but lowers the variance of the attention estimate.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "choromanski2021performer",
+          "claim": "The softmax kernel admits an unbiased approximation by a positive random feature map.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "choromanski2021performer",
+          "claim": "The regular Transformer scales quadratically with the number of tokens, which precludes its use with limited computational resources",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-4a",
+          "cite_key": "choromanski2021performer",
+          "claim": "The softmax kernel admits an unbiased positive random feature approximation.",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "choromanski2021performer",
+          "claim": "The Performer estimate of the attention matrix is unbiased or nearly unbiased with a low, nonzero estimation variance",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "choromanski2021performer",
+          "claim": "The random-feature count m trades computational cost against the variance of the attention estimate",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "choromanski2021performer",
+          "claim": "Performers estimate softmax full-rank attention with linear space and time complexity.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "choromanski2021performer",
+          "claim": "The random-feature mechanism also models kernelizable attention beyond softmax.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "choromanski2021performer",
+          "claim": "The softmax kernel admits an unbiased positive random feature approximation.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "choromanski2021performer",
+          "claim": "Performers estimate softmax full-rank attention with linear space and time complexity.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "choromanski2021performer",
+          "claim": "The softmax kernel admits an unbiased positive random feature approximation.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "choromanski2021performer",
+          "claim": "Performers estimate regular softmax full-rank-attention Transformers with provable accuracy using linear instead of quadratic space and time complexity, without priors such as sparsity or low-rankness.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S32",
       "planets": [
         {
-          "detail": "Linear-complexity Transformers estimating softmax attention.",
+          "detail": "Linear-complexity Transformers estimating softmax attention. [📚 Cited in: conclusions.concl-block-4, experimental-setup.es-assessment, introduction.block-2, introduction.block-4a, limitations.lim-proposal-items, materials-and-methods.mm-borrowed-machinery, materials-and-methods.mm-proposal, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2009.14794",
             "quote": "We introduce Performers, Transformer architectures which can estimate regular (softmax) full-rank-attention Transformers with provable accuracy",
@@ -6079,11 +6976,23 @@
       "title": "Rethinking Attention with Performers (2020)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "xiong2021nystromformer",
+          "claim": "The quadratic complexity of self-attention in the input sequence length has limited its application to longer sequences.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S33",
       "planets": [
         {
-          "detail": "Nyström approximation of self-attention (AAAI).",
+          "detail": "Nyström approximation of self-attention (AAAI). [📚 Cited in: related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2102.03902",
             "quote": "we propose Nyströmformer",
@@ -6216,11 +7125,23 @@
       "title": "Nyströmformer: A Nystöm-based Algorithm for Approximating Self-Attention (2021)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "jeevan2021visionxformers",
+          "claim": "Vision X-formers alleviate the quadratic bottleneck of vision transformers with linear attention mechanisms such as Performer, Linformer and Nyströmformer.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S34",
       "planets": [
         {
-          "detail": "Linear-attention ViTs for image classification.",
+          "detail": "Linear-attention ViTs for image classification. [📚 Cited in: related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2107.02239",
             "quote": "thereby creating Vision X-formers (ViXs)",
@@ -6366,11 +7287,36 @@
       "title": "Vision Xformers: Efficient Attention for Image Classification (2021)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "introduction.block-3",
+          "cite_key": "mehta2022mobilevit",
+          "claim": "Even when ViT models are reduced in size to match the resource constraints of mobile devices, their performance is significantly worse than that of light-weight CNNs.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "mehta2022mobilevit",
+          "claim": "MobileViT is a light-weight and general-purpose vision transformer for mobile devices.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "mehta2022mobilevit",
+          "claim": "Self-attention-based vision transformers have been adopted to learn global representations, but unlike CNNs they are heavyweight.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S35",
       "planets": [
         {
-          "detail": "Hybrid CNN-ViT for mobile devices.",
+          "detail": "Hybrid CNN-ViT for mobile devices. [📚 Cited in: introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2110.02178",
             "quote": "we introduce MobileViT, a light-weight and general-purpose vision transformer for mobile devices",
@@ -6503,11 +7449,174 @@
       "title": "MobileViT: Light-weight, General-purpose, and Mobile-friendly Vision Transformer (2021)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "introduction.block-4a",
+        "limitations.lim-proposal-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "conclusions.concl-block-4",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP computes a class-specific covariance and resorts to a single bound on the covariance matrices only when the class-specific one is infeasible or not of interest",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "A summary statistic of the predictive distribution such as predictive variance quantifies model uncertainty.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "AUROC measures the separation between the in-distribution and OOD test sets based on the OOD uncertainty score.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "In Liu et al.'s experiments each of the two SNGP components, SN and GP, reduces ECE and NLL and improves OOD detection over the baseline network.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "Liu et al. evaluate OOD detection on a standard far-OOD task and a difficult near-OOD task.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "Liu et al. evaluate predictive accuracy, NLL and ECE.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "Liu et al. recommend estimating the amplitude on a small amount of in-distribution validation data by minimizing a proper scoring rule.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "Liu et al. use the maximum softmax probability as the uncertainty score in OOD evaluation and report AUROC.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP adds spectral normalization to the model.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP replaces the dense output layer with a distance-aware Gaussian process.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "The SNGP kernel amplitude re-scales the logits and functions similarly to the temperature parameter of temperature scaling.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "liu2022sngp",
+          "claim": "The empirical ECE estimates the difference between accuracy and confidence by partitioning predictions into M bins, with M = 15.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "liu2022sngp",
+          "claim": "A dense output layer computes confidence from the distance to the decision boundaries rather than to the training data, so its uncertainty is not distance aware",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "liu2022sngp",
+          "claim": "Deep neural networks can be poorly calibrated and assign high confidence to out-of-domain inputs",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-4a",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP replaces the dense output layer with a distance-aware Gaussian process.",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP computes a class-specific covariance and resorts to a single bound on the covariance matrices only when the class-specific one is infeasible or not of interest",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP adds spectral normalization to the hidden layers.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP performs Laplace-approximation inference on the random Fourier feature expansion of the GP.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP replaces the dense output layer with a distance-aware Gaussian process.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-borrowed-machinery",
+          "cite_key": "liu2022sngp",
+          "claim": "The mean-field approximation of the predictive distribution uses a scaling factor commonly set to pi/8.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP performs Laplace-approximation inference on the random Fourier feature expansion of the GP.",
+          "verdict": "holds"
+        },
+        {
+          "block": "materials-and-methods.mm-proposal",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP replaces the dense output layer with a distance-aware Gaussian process.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "liu2022sngp",
+          "claim": "Bayesian neural networks and deep ensembles, the most popular approaches to predictive uncertainty in deep learning, have limited practicality in real-time applications due to their high memory and computational cost.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "liu2022sngp",
+          "claim": "Naively combining a DNN with a GP layer does not guarantee distance awareness, even with end-to-end training, because the hidden representation can still suffer from feature collapse.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "liu2022sngp",
+          "claim": "SNGP improves the distance awareness of modern DNNs by applying spectral normalization to hidden weights and replacing the last output layer with a Gaussian process layer.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S36",
       "planets": [
         {
-          "detail": "SNGP: spectral normalization plus a GP output layer.",
+          "detail": "SNGP: spectral normalization plus a GP output layer. [📚 Cited in: conclusions.concl-block-4, experimental-setup.es-assessment, introduction.block-2, introduction.block-4a, limitations.lim-proposal-items, materials-and-methods.mm-borrowed-machinery, materials-and-methods.mm-proposal, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2205.00403",
             "quote": "We then propose Spectral-normalized Neural Gaussian Process (SNGP)",
@@ -6653,11 +7762,37 @@
       "title": "A Simple Approach to Improve Single-Model Deep Uncertainty via Distance-Awareness (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "cai2023efficientvit",
+          "claim": "Cai et al. visualize the attention maps of softmax attention and ReLU linear attention.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "cai2023efficientvit",
+          "claim": "EfficientViT replaces heavy softmax attention with multi-scale linear attention built from lightweight, hardware-efficient operations.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "cai2023efficientvit",
+          "claim": "Lacking a non-linear similarity function, ReLU linear attention cannot generate concentrated attention maps, which makes it weak at capturing local information.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S37",
       "planets": [
         {
-          "detail": "High-resolution vision models with linear attention.",
+          "detail": "High-resolution vision models with linear attention. [📚 Cited in: experimental-setup.es-assessment, introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2205.14756",
             "quote": "This work presents EfficientViT, a new family of high-resolution vision models with novel multi-scale linear attention.",
@@ -6803,11 +7938,37 @@
       "title": "EfficientViT: Multi-Scale Linear Attention for High-Resolution Dense Prediction (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "li2022efficientformer",
+          "claim": "EfficientFormer inference speed on iPhone 12 is averaged over 1,000 runs.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "li2022efficientformer",
+          "claim": "Architecture search and hybrid designs with MobileNet blocks have reduced the computation of ViTs, yet their inference speed remains unsatisfactory.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "li2022efficientformer",
+          "claim": "Efforts to reduce the computation complexity of ViT through network architecture search or hybrid designs with MobileNet blocks still leave inference speed unsatisfactory.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S38",
       "planets": [
         {
-          "detail": "Pure transformers slimmed for mobile latency.",
+          "detail": "Pure transformers slimmed for mobile latency. [📚 Cited in: experimental-setup.es-assessment, introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2206.01191",
             "quote": "a series of final models dubbed EfficientFormer",
@@ -6940,11 +8101,62 @@
       "title": "EfficientFormer: Vision Transformers at MobileNet Speed (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "limitations.lim-proposal-items",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "wu2022tinyvit",
+          "claim": "TinyViT is a hierarchical architecture with 4 stages.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "wu2022tinyvit",
+          "claim": "TinyViT-11M uses the stage embedding dimensions 64, 128, 256 and 448, and TinyViT-5M uses 64, 128, 160 and 320.",
+          "verdict": "holds"
+        },
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "wu2022tinyvit",
+          "claim": "Wu et al. compare the predictions of TinyViT-21M trained without and with distillation.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-2",
+          "cite_key": "wu2022tinyvit",
+          "claim": "Most vision transformer models have a huge number of parameters that restricts their use on devices with limited resources",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "wu2022tinyvit",
+          "claim": "Large pretrained models often achieve better results, while small models easily saturate or underfit as data grow",
+          "verdict": "holds"
+        },
+        {
+          "block": "limitations.lim-proposal-items",
+          "cite_key": "wu2022tinyvit",
+          "claim": "Vision transformers keep growing in model size while improving performance on standard benchmarks",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "wu2022tinyvit",
+          "claim": "TinyViT transfers knowledge from large pretrained models to small vision transformers so that small models benefit from massive pretraining data.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F5",
       "id": "S39",
       "planets": [
         {
-          "detail": "Small ViTs pretrained with fast distillation.",
+          "detail": "Small ViTs pretrained with fast distillation. [📚 Cited in: experimental-setup.es-assessment, introduction.block-2, limitations.lim-proposal-items, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2207.10666",
             "quote": "we propose TinyViT, a new family of tiny and efficient small vision transformers pretrained on large-scale datasets with our proposed fast distillation framework",
@@ -7077,11 +8289,43 @@
       "title": "TinyViT: Fast Pretraining Distillation for Small Vision Transformers (2022)"
     },
     {
+      "cited": true,
+      "citing_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "claims": [
+        {
+          "block": "experimental-setup.es-assessment",
+          "cite_key": "chen2023sgpa",
+          "claim": "Chen et al. report each method's average ranks in AUROC and AUPR over 6 OOD detection tasks.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "chen2023sgpa",
+          "claim": "Calibrated uncertainty estimation for transformers remains under-explored, and Sparse Gaussian Process attention (SGPA) performs Bayesian inference in the output space of multi-head attention to calibrate it.",
+          "verdict": "holds"
+        },
+        {
+          "block": "introduction.block-3",
+          "cite_key": "chen2023sgpa",
+          "claim": "Standard SGPA is both memory and run-time inefficient, especially for long input sequences.",
+          "verdict": "holds"
+        },
+        {
+          "block": "related-work.rw-problem-blocks",
+          "cite_key": "chen2023sgpa",
+          "claim": "Calibrated uncertainty estimation for Transformers remains under-explored, and SGPA performs Bayesian inference directly in the output space of multi-head attention blocks to calibrate it.",
+          "verdict": "holds"
+        }
+      ],
       "family": "F4",
       "id": "S40",
       "planets": [
         {
-          "detail": "Sparse GP attention for calibrated transformers.",
+          "detail": "Sparse GP attention for calibrated transformers. [📚 Cited in: experimental-setup.es-assessment, introduction.block-3, related-work.rw-problem-blocks]",
           "evidence": {
             "origin": "https://arxiv.org/abs/2303.02444",
             "quote": "we propose Sparse Gaussian Process attention (SGPA)",

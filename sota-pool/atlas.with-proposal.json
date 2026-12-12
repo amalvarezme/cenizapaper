@@ -5521,8 +5521,8 @@
    ]
   },
   {
-   "id": "PROPOSAL-R02",
-   "title": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash (proposal r02)",
+   "id": "PROPOSAL-R04",
+   "title": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash (proposal r04)",
    "family": "F4",
    "planets": [
     {
@@ -5530,7 +5530,7 @@
      "slot": "sun",
      "orbit": 0,
      "label": "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash",
-     "detail": "Proposal r02: a shallow kernel-attention ViT student with a kernel head, distilled and quantized for offline ash componentry on edge devices.",
+     "detail": "Proposal r04: a shallow kernel-attention ViT student with a kernel head, distilled and quantized for offline ash componentry on edge devices.",
      "provenance": "grouped",
      "evidence": {
       "origin": "10.1029/2023GC011224",
@@ -7441,56 +7441,56 @@
    "rel": "about"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "c1",
    "to_system": "S26",
    "to": "nov",
    "rel": "extends"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "tai",
    "to_system": "S27",
    "to": "tai",
    "rel": "about"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "c2",
    "to_system": "S36",
    "to": "nov",
    "rel": "extends"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "c3",
    "to_system": "S39",
    "to": "nov",
    "rel": "extends"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "nov",
    "to_system": "S05",
    "to": "nov",
    "rel": "extends"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "pr",
    "to_system": "S05",
    "to": "pr",
    "rel": "addresses"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "app",
    "to_system": "S02",
    "to": "app",
    "rel": "about"
   },
   {
-   "from_system": "PROPOSAL-R02",
+   "from_system": "PROPOSAL-R04",
    "from": "fam",
    "to_system": "S26",
    "to": "fam",

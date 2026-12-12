@@ -84,3 +84,7 @@ datasets/volcash-toy/images/
 !.experimental-deliberation/
 # Raw VolcAshDB download (5.8 GB, CC-BY-4.0, figshare c.7644656): re-fetch, never commit.
 datasets/volcashdb-2025/raw/
+# Deterministic archive of the 9,087 labelled VolcAshDB images (2.9 GB), rebuilt
+# byte-for-byte by datasets/volcashdb-2025/build_images_zip.py; its staged copy too.
+datasets/volcashdb-2025/images-labelled.zip
+datasets/volcashdb-2025/remote/images-labelled.zip
