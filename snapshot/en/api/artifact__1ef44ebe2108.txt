@@ -1,0 +1,922 @@
+\documentclass[11pt,onecolumn,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\onehalfspacing
+\title{}
+\author{}
+\date{}
+\begin{document}
+%% paper-writing block title-and-keywords.title begin sha256=013355d9491e1ceb86bac9a947ca77e6626b83de797aa2f5f65a44b126db3835
+\title{Calibrated, Lightweight Kernel-Attention Vision Transformer with Gaussian-Process Head for Volcanic Ash Component Classification}
+\author{Author names withheld \\ \textit{Affiliations and contact e-mails to be provided}}
+%% paper-writing block title-and-keywords.title end
+\maketitle
+\begin{abstract}
+%% paper-writing block abstract.slot-1 begin sha256=fa8a0f84131902beefedb4558213e97adb41596b85e4159ec9ee6874c9b150de
+Classifying volcanic ash by component underpins eruption monitoring, since each deposit records the processes that produced it and a misread particle distorts that record. Grain by grain, experts inspect optical microscope images of ash particles and label each as free crystal, altered material, juvenile or lithic.
+%% paper-writing block abstract.slot-1 end
+%% paper-writing block abstract.slot-2 begin sha256=4c8f8335b559f94267f6b5c3dd898f91cf1a3056e31673b411b048b421686ddc
+Yet existing classifiers struggle to combine accuracy per parameter with calibrated confidence, since they rely on large, costly networks whose softmax outputs are uncalibrated. Their floating-point weights also hinder offline integer deployment on edge devices, and a monitoring classifier must satisfy all of these demands simultaneously.
+%% paper-writing block abstract.slot-2 end
+%% paper-writing block abstract.slot-3 begin sha256=96ee5269d085a229588206a2d55ec2f3b95442d39d251bd7feb74e34eac6f2f0
+This work introduces the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a distilled shallow student whose random-feature attention, shared-covariance Gaussian-process head and integer weights serve accuracy per parameter, calibrated confidence and offline integer deployment.
+%% paper-writing block abstract.slot-3 end
+%% paper-writing block abstract.slot-4 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block abstract.slot-4 end
+%% paper-writing block abstract.slot-5 begin sha256=452baf62c10ea7bc049d39087c933d8eadaa6973a99f09f548c13735b1accf03
+The proposed model was evaluated on VolcAshDB particle images under sample-grouped cross-validation against a vision transformer teacher and the DeiT-Tiny, TinyViT-5M, MobileNetV4-Conv-Small and MobileViTv2-0.5 baselines. Macro F1 with parameter count, expected calibration error, and median latency and file size on a Raspberry Pi 5 after 8-bit integer quantization were the criteria.
+%% paper-writing block abstract.slot-5 end
+%% paper-writing block abstract.slot-6 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block abstract.slot-6 end
+%% paper-writing block abstract.slot-7 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block abstract.slot-7 end
+\end{abstract}
+%% paper-writing block title-and-keywords.keywords begin sha256=e53fb4846a2d0229512ea3e4dda572ae2ecb0c3404a00af4666e6181dc0bf5d9
+\noindent\textbf{Keywords:} volcanic ash; particle classification; calibrated confidence; knowledge distillation; integer quantization.
+
+\noindent\textbf{Classification:} ACM CCS 2012: Computing methodologies → Artificial intelligence → Computer vision → Computer vision problems → Object recognition; Applied computing → Physical sciences and engineering → Earth and atmospheric sciences.
+%% paper-writing block title-and-keywords.keywords end
+
+\section{Introduction}\label{sec:introduction}
+%% paper-writing block introduction.block-1 begin sha256=f298aa06738392bf22b1161de19baefb4455e82823ded7dbd7d562cb3e674cc2
+Explosive eruptions produce volcanic ash, a material made of particles smaller than 2~mm in diameter \citep{benet2025volcashdb}. Its chemical composition and physical properties matter for applications ranging from aviation and human health to eruption monitoring \citep{benet2025volcashdb}. Early in a crisis, ash informs how volcanic activity evolves and whether it may shift toward a different eruptive style \citep{benet2024ashml}. Particle shape also depends on the eruption type, so its analysis helps explain eruption mechanisms and mitigate hazards \citep{shoji2018ashcnn}. Monitoring with ash, however, requires characterizing its particles as distinct components: free crystals, altered material, lithic and juvenile particles \citep{benet2025volcashdb}. Each particle imaged under the optical microscope is assigned to one of these four main types, then to a finer sub-type. Classification of these particles has traditionally been performed visually \citep{shoji2018ashcnn}. Yet the features observed under optical and scanning electron microscopes are often difficult to assign to a single particle type \citep{benet2025volcashdb}. Diagnostic observations for particle classification are not standardized and vary across samples \citep{benet2024ashml}. As a result, different observers may infer different interpretations of the same particle \citep{benet2024volcashdb}. Those difficulties leave eruption monitoring in need of fast and reproducible classification of ash components.
+%% paper-writing block introduction.block-1 end
+%% paper-writing block introduction.block-2 begin sha256=37ff0f6959d6918a9282adb9ea0871a65b32ed83ca1209237c7a20b2423e068e
+
+Volcanic ash has been classified with a convolutional neural network (CNN) \citep{shoji2018ashcnn}. Extreme Gradient Boosting (XGBoost) has been trained on measured particle attributes and a vision transformer (ViT) on particle images \citep{benet2024ashml}. The image-based ViT was the more accurate, with a macro F1-score of 0.93 \citep{benet2024ashml}. Yet most ViT models carry a huge number of parameters that restricts their use on devices with limited resources \citep{wu2022tinyvit}. The regular Transformer scales quadratically with the number of tokens, which precludes its use with limited computational resources \citep{choromanski2021performer}. Deep networks can also be poorly calibrated or overconfident on out-of-domain inputs \citep{liu2022sngp}. With a dense output layer, their confidence rests on the distance of an input from the decision boundaries, so the model uncertainty is not distance aware \citep{liu2022sngp}. Inference with integer-only arithmetic can be implemented more efficiently than floating-point inference on commonly available integer-only hardware \citep{jacob2018quantization}. Offline classification of ash components on smartphones and embedded boards thus remains only partly resolved: quadratic softmax self-attention and large parameter counts make accurate ViTs too heavy and degrade accuracy per parameter. Networks with dense softmax output layers lack calibrated confidence, since their overconfident outputs are not distance aware, and floating-point inference hinders offline integer deployment. An adequate classifier for eruption monitoring must combine accuracy per parameter, calibrated confidence and offline integer deployment.
+%% paper-writing block introduction.block-2 end
+%% paper-writing block introduction.block-3 begin sha256=a211ee17bb23ab47c3b795796acecbfcf220a0bf8c9619649e7d60a9f61d30a8
+
+Efficient attention and compact vision transformers address the first problem, replacing heavy softmax attention with lightweight and hardware-efficient operations \citep{cai2023efficientvit}. Their savings in cost do not carry over to accuracy, since vision transformers reduced in size to fit the resource constraints of mobile devices perform significantly worse than light-weight CNNs \citep{mehta2022mobilevit}. Accurate ash classifiers carry the same burden, with each fine-tuning run of the candidate image classifiers lasting about 14--18~h \citep{benet2024ashml}. Even a compact transformer still reports its confidence through an output layer, and calibrated uncertainty estimation, which safety-critical domains require of transformers, remains under-explored \citep{chen2023sgpa}. Distance-aware uncertainty in the output layer addresses the second problem with kernel methods, and random features are one of the most popular techniques to speed up kernel methods in large-scale problems \citep{liu2021randomfeatures}. Calibrated confidence still eludes ash classification, where a ViT confidently classifies as lithics some particles that are labeled as juvenile \citep{benet2024ashml}.
+
+A classifier must also fit the device that runs it, and integer quantization addresses the third problem: it reduces the size of deep neural networks and improves inference latency and throughput through high-throughput integer instructions \citep{wu2020intquant}. Deep learning already runs on the handset in microscopy, as a method that detects malaria parasites in thick blood smear images operates on smartphones \citep{yang2019malaria}. Such point-of-care diagnostics remain subject, however, to the limits in sensitivity and specificity of the computer vision methods they use \citep{quinn2016pointofcare}. Embedded targets tighten the budget further, as the memory of microcontrollers is 2--3 orders of magnitude smaller than even that of mobile phones \citep{lin2020mcunet}. Deploying deep models on lightweight devices such as mobile phones and microcontrollers thus stays constrained by limited resources \citep{liu2024lightweightsurvey}. These families resolve the problems separately and not simultaneously, so offline ash classification on smartphones and embedded boards still lacks a model that unites accuracy per parameter, calibrated confidence and offline integer deployment.
+%% paper-writing block introduction.block-3 end
+%% paper-writing block introduction.block-4a begin sha256=5c6b2f35bf2b6bef1cb20a9c394ec506a6ae6b8fc4009787b0fbae6b2c48d4ec
+
+To address these limitations, this work introduces the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a shallow vision-transformer student, distilled from a vision-transformer teacher, that classifies ash components with accuracy per parameter, calibrated confidence and offline integer deployment. Its core idea is to pair random-feature kernel attention with a distance-aware Gaussian-process output layer whose precision matrix all classes share, inside a student whose linear layers hold integer weights. The three main contributions are as follows:
+%% paper-writing block introduction.block-4a end
+%% paper-writing block introduction.block-4b begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block introduction.block-4b end
+%% paper-writing block introduction.block-5 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block introduction.block-5 end
+%% paper-writing block introduction.block-6 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block introduction.block-6 end
+
+\section{Related Work}\label{sec:related-work}
+%% paper-writing block related-work.rw-preamble begin sha256=9ee8f6206c677c6b539419a175f075abf214f0bc623ec09b5b0f50bd0f52785f
+A panorama of lightweight vision models for on-device and microscopy classification precedes a block per specific problem and a closing on the open fronts. In order, the problem blocks treat quadratic softmax attention and large parameter counts degrading accuracy per parameter, dense softmax output layers lacking calibrated, distance-aware confidence, and floating-point inference hindering offline integer deployment.
+%% paper-writing block related-work.rw-preamble end
+%% paper-writing block related-work.rw-panorama begin sha256=6aa9601e63bd84943c96aa886e694032aae4ef78b04d618485519f6f64bd9745
+
+Offline classification of ash components on smartphones and embedded boards draws on compact vision models for on-device inference and on portable microscopy that recognizes particles and cells. Lightweight deep learning formed around the aim of circumventing the hardware constraints of resource-limited devices without compromising the accuracy of the model \citep{liu2024lightweightsurvey}. Dedicated mobile architectures advanced the state of the art of mobile models on multiple tasks and benchmarks and across a spectrum of model sizes \citep{sandler2018mobilenetv2}. Design effort then shifted to tuning networks for mobile phone CPUs through hardware-aware network architecture search complemented by the NetAdapt algorithm \citep{howard2019mobilenetv3}. On the imaging side, mobile phones enabled field-portable, cost-effective imaging and sensing approaching laboratory-grade instrument performance \citep{rivenson2017phonemicroscopy}. Recognition has since reached the handset itself, with deep learning that detects malaria parasites in thick blood smear images and runs on smartphones \citep{yang2019malaria}. Whichever line a model comes from, deploying it on lightweight devices such as mobile phones and microcontrollers remains constrained by limited resources \citep{liu2024lightweightsurvey}.
+%% paper-writing block related-work.rw-panorama end
+%% paper-writing block related-work.rw-problem-blocks begin sha256=fa2a7f481315ff86351250153234efb58bde985c28a02e8d0f7f913aa135e086
+\subsection{Efficient attention and compact vision transformers}
+That trade-off frames the first problem of this work: quadratic softmax attention and large parameter counts degrade accuracy per parameter. Its trajectory runs from kernel approximations of softmax attention to the distillation of compact students, while hybrid designs and linear attention for vision followed as variants. The root of the problem is self-attention, whose quadratic complexity in the input sequence length has limited its application to longer sequences \citep{xiong2021nystromformer}. Random-feature kernel attention anchors the main lineage, as Performers estimate regular full-rank softmax attention with provable accuracy in linear rather than quadratic space and time, without priors such as sparsity or low-rankness \citep{choromanski2021performer}. Distillation attacks the parameter count, transferring knowledge from large pretrained models to small vision transformers so that compact students still collect the dividends of massive pretraining data \citep{wu2022tinyvit}. The backbone itself remains the limitation, since self-attention vision transformers were adopted to learn global representations but, unlike convolutional networks, are heavyweight \citep{mehta2022mobilevit}.
+
+Variants attack that weight from other sides, mixing convolution and attention in hybrid designs or replacing the softmax kernel with linear attention inside the vision models themselves. Network architecture search and hybrid designs with MobileNet blocks both try to reduce the computational complexity of vision transformers, yet the inference speed they reach is still unsatisfactory \citep{li2022efficientformer}. Linear attention entered vision to alleviate the quadratic bottleneck of the transformer, as Performer, Linformer and Nystr\"{o}mformer mechanisms were used to build the Vision X-formers \citep{jeevan2021visionxformers}. That linearization has a price in its ReLU form: lacking a non-linear similarity function, ReLU linear attention cannot generate concentrated attention maps and stays weak at capturing local information \citep{cai2023efficientvit}. Accuracy per parameter is thus left unresolved by these families: compact hybrids still run at an unsatisfactory inference speed, and linearized kernels can lose the concentrated attention maps that local detail needs.
+
+\subsection{Distance-aware uncertainty in the output layer}
+Even a compact model that closed that gap would still report its confidence through a dense softmax output layer, and the second problem of this work is that such layers lack calibrated, distance-aware confidence. The field moved from kernels attached to deep features toward output layers that keep distance awareness within the network itself, and from there toward uncertainty placed inside attention. Deep kernel learning lays the foundation of this lineage, combining the structural properties of deep learning architectures with the non-parametric flexibility of kernel methods \citep{wilson2016dkl}. Such kernels scale to large data through random features, one of the most popular techniques to speed up kernel methods in large-scale problems \citep{liu2021randomfeatures}. The spectral-normalized neural Gaussian process improves the distance awareness of modern networks with two changes, spectral normalization of the hidden weights and a Gaussian process layer in place of the last output layer \citep{liu2022sngp}. A kernel output layer alone is not enough: a deep network naively combined with a Gaussian process layer is not guaranteed to be distance aware, even with end-to-end training, because its hidden representation can still suffer feature collapse \citep{liu2022sngp}.
+
+Around that lineage, multi-network estimators, hybrids of convolutional networks with kernel layers and probabilistic attention have offered partial answers to the same problem. The most popular estimators of predictive uncertainty in deep learning, Bayesian neural networks and deep ensembles, combine the predictions of multiple networks, although their high memory and computational cost limits real-time use \citep{liu2022sngp}. Combinations of convolutional networks with Gaussian processes were developed under the assumption that their predictive probabilities are well calibrated, yet current combinations of the two are miscalibrated \citep{tran2019convgp}. Within transformers, calibrated uncertainty estimation remains under-explored, and sparse Gaussian process attention calibrates their uncertainty by performing Bayesian inference directly in the output space of the multi-head attention blocks \citep{chen2023sgpa}. Calibrated, distance-aware confidence is not secured either, since pooled networks remain costly to run, while kernel layers on deep features can suffer feature collapse or prove miscalibrated.
+
+\subsection{Integer quantization for on-device inference}
+Memory and compute also limit the devices on which a calibrated classifier can run, and the third problem of this work is that floating-point inference hinders offline integer deployment. Work on this problem moved from integer-only arithmetic and its training toward the joint design of networks and inference engines for microcontrollers, and then to the libraries that run quantized models on phones. Quantization reduces the size of deep neural networks and improves inference latency and throughput by taking advantage of high-throughput integer instructions \citep{wu2020intquant}. The integer-only scheme at the root of this family carries out inference entirely with integer arithmetic and co-designs a training procedure that preserves end-to-end accuracy after quantization \citep{jacob2018quantization}. Integer quantization also reaches networks that are difficult to quantize, as an 8-bit workflow keeps accuracy within 1\% of the floating-point baseline on all networks studied, MobileNets and BERT-large included \citep{wu2020intquant}. On phones these gains are not guaranteed, since the best-performing deep learning library is severely fragmented across models and hardware, and library effects can overwhelm optimizations such as model quantization \citep{zhang2022mobilelibs}.
+
+A parallel strategy moves inference down to microcontrollers and adapts the whole stack, from the network to its runtime, to these devices. Machine learning on tiny microcontroller-based devices is appealing but challenging, as their memory is 2--3 orders of magnitude smaller than even that of mobile phones \citep{lin2020mcunet}. In the MCUNet framework, an efficient neural architecture, TinyNAS, is designed jointly with a lightweight inference engine, TinyEngine, so that ImageNet-scale inference runs on microcontrollers \citep{lin2020mcunet}. Patch-by-patch inference scheduling then cuts peak memory by operating only on a small spatial region of the feature map at a time, yet a naive implementation brings overlapping patches and computation overhead \citep{lin2021mcunetv2}. No family reviewed here secures offline integer deployment on its own: microcontroller memory stays scarce, naive patch scheduling adds computation overhead, and library fragmentation on phones can overwhelm what integer quantization gains.
+%% paper-writing block related-work.rw-problem-blocks end
+%% paper-writing block related-work.rw-closing begin sha256=909342dfcc432602b8e09f35549e705964eadca7422059a22e092c85e87640b0
+
+In sum, no reviewed line combines accuracy per parameter, calibrated confidence and offline integer deployment for offline ash classification on smartphones and embedded boards. For accuracy per parameter, the open front is linear attention that keeps concentrated maps for local detail in a compact, fast model. The front on calibrated confidence is a distance-aware output layer spared the cost of pooled networks and the feature collapse or miscalibration of kernel layers. As for offline integer deployment, its front is an integer model that fits scarce memory and keeps its quantization gains across fragmented phone libraries. The gap lies in combination and scope rather than in mechanism alone, so this work attacks every front with the kernel-attention vision transformer for volcanic ash.
+%% paper-writing block related-work.rw-closing end
+%% paper-writing block related-work.rw-synthesis-artefact begin sha256=9c6ddf4b43dee198a13daf15cc8345d006303228d63ebfc63589d653e871e301
+
+Table~\ref{tab:synthesis} sets the reviewed works against the properties this work declares, namely accuracy per parameter, calibrated confidence and offline integer deployment.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Representative works of each reviewed family set against the properties the proposal declares, with the proposal in the closing row.}
+\label{tab:synthesis}
+% synthesis table follows.
+\begin{tabularx}{\linewidth}{@{}ll>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Family & Work & Accuracy per parameter & Calibrated confidence & Offline integer deployment \\
+\midrule
+On-device vision & Howard et al.~\citep{howard2019mobilenetv3} & hardware-aware search & -- & mobile phone processor \\ % end of row.
+On-device vision & Yang et al.~\citep{yang2019malaria} & -- & -- & smartphone \\ % end of row.
+Efficient attention & Choromanski et al.~\citep{choromanski2021performer} & linear-cost softmax estimate & -- & -- \\ % end of row.
+Efficient attention & Wu et al.~\citep{wu2022tinyvit} & pretrained knowledge transfer & -- & -- \\ % end of row.
+Efficient attention & Cai et al.~\citep{cai2023efficientvit} & rectifier-kernel linear attention & -- & -- \\ % end of row.
+Distance-aware uncertainty & Tran et al.~\citep{tran2019convgp} & -- & convolutional Gaussian process & -- \\ % end of row.
+Distance-aware uncertainty & Liu et al.~\citep{liu2022sngp} & -- & spectral-normalized Gaussian-process layer & -- \\ % end of row.
+Integer quantization & Jacob et al.~\citep{jacob2018quantization} & -- & -- & integer-only arithmetic \\ % end of row.
+Integer quantization & Wu et al.~\citep{wu2020intquant} & -- & -- & 8-bit workflow \\ % end of row.
+Integer quantization & Lin et al.~\citep{lin2020mcunet} & co-designed efficient architecture & -- & microcontroller inference engine \\ % end of row.
+\midrule
+Proposal & This work & distilled kernel attention & shared-precision distance-aware layer & integer linear layers \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+{\raggedright A dash marks a property that the cited claim of a work does not address, and every other cell names the mechanism or target that this claim states for the property, not an attained result.\par}
+\end{table}
+%% paper-writing block related-work.rw-synthesis-artefact end
+
+\section{Materials and Methods}\label{sec:materials-and-methods}
+%% paper-writing block materials-and-methods.mm-preamble begin sha256=a8d696b141c84731ecb3ea25b5e4295a296bb939a850ab3ecb9f6c9516342129
+This section opens on the volcanic ash particle dataset and then sets out the borrowed machinery, beginning with kernel attention. Gaussian-process modeling of the output layer follows, and knowledge distillation and integer quantization close the borrowed part. The kernel-attention vision transformer for volcanic ash is then defined in consecutive subsections, each under the property it delivers: accuracy per parameter, calibrated confidence and offline integer deployment, in that order.
+%% paper-writing block materials-and-methods.mm-preamble end
+%% paper-writing block materials-and-methods.mm-dataset begin sha256=eb4222347970752a64d5734a089d83453af9a5e2fa4f512790dff60511fdf713
+\subsection{Volcanic ash particle dataset}
+
+\citet{benet2024volcashdb} created the web-based platform Volcanic ash DataBase (VolcashDB). The dataset released by \citet{benet2025volcashdb} contains the particle features and classified images of 11,808 volcanic ash particles from 53 samples across 13 volcanoes. The collection supports particle-level classification into four classes, and its particles can be grouped by sample and by volcano.
+
+Some of its samples were generated experimentally by crushing pyroclastic material \citep{benet2025volcashdb}. These experimentally modified samples form three families, from Etna, Stromboli and Vesuvius, obtained by crushing and laboratory alteration, whereas the remaining samples are natural eruption deposits. No Colombian volcano is represented. The data are stored in the figshare repository, which offers them for direct download \citep{benet2025volcashdb}. Their figshare collection, identified by the DOI 10.6084/m9.figshare.c.7644656, provides the particle images as a folder and the features as a spreadsheet for bulk download under a CC-BY-4.0 attribution license.
+
+Figure~\ref{fig:volcashdb-acquisition} traces the acquisition protocol in the order it happened. The grain size retained from each sample was its coarsest available sieve fraction, between the 0.125~mm and 1~mm meshes. The particles of that fraction were placed on adhesive-coated glass slides \citep{benet2025volcashdb}. Imaging took place on a white stage plate, used as background, with two different binocular scanning setups \citep{benet2025volcashdb}. One setup is a Leica scanning stage in Singapore, and the other is a Keyence VHX-7000 in Paris. Each scan, from either setup, is a multi-focus fused optical microscope image of particles lying on the white background.
+
+Individual particles were segmented from these images with FastSAM. The particle images that this model could not segment effectively were discarded \citep{benet2025volcashdb}. For the retained images, the colour was normalized by shifting the background pixel values to an average of 200 \citep{benet2025volcashdb}. Each particle was finally labelled from visual inspection of its image as free crystal, altered material, juvenile or lithic \citep{benet2025volcashdb}. That inspection was carried out by experts, and every label also holds a finer sub-type code within its main type.
+
+Throughout the paper, the word sample keeps its volcanological meaning of a collected ash sample, while an instance denotes a single particle image with its annotations. Each instance consists of a segmented, colour-normalized particle image $\mathbf{x} \in \mathbb{R}^{H \times W \times C}$ of height $H$, width $W$ and $C$ colour channels, together with its class label and its sample identifier. Its class label $y \in \mathcal{Y}$ takes values in the set $\mathcal{Y}$ of the four main types assigned by the experts: free crystal, altered material, juvenile and lithic. The sample identifier $g \in \mathcal{G}$ indicates the ash sample from which the particle was taken, with $\mathcal{G}$ the set of samples in the collection. Over the whole collection, these instances form the set $\mathcal{D} = \{(\mathbf{x}_n, y_n, g_n) : n = 1, \ldots, N\}$, indexed by $n$ up to the number of instances $N$. Because a single ash sample contributes many particles, all instances sharing an identifier $g$ are kept together, so that the particles of a sample never fall on both sides of a split. The split itself is specified in the experimental setup.
+
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{Figures/fig-volcashdb-acquisition}\caption{Acquisition protocol of the particle images. The coarsest available grain size of each ash sample is placed on adhesive-coated glass slides \citep{benet2025volcashdb}. Each sample is then scanned at two binocular setups; the multi-focus fused scans are segmented per particle with FastSAM, colour-normalized and labelled by experts into four main types, giving one image per particle tagged with its sample identifier $g$.}\label{fig:volcashdb-acquisition}\end{figure}
+%% paper-writing block materials-and-methods.mm-dataset end
+%% paper-writing block materials-and-methods.mm-borrowed-machinery begin sha256=f625e3be7c52a1b98d0f68063f98df1e8a503ab9e8f0bdbf79f2a1aa3204d70b
+\subsection{Kernel attention}
+
+An image $\mathbf{x}$ is split into $L$ patch tokens of width $d$, stacked as the token matrix $\mathbf{E}\in\mathbb{R}^{L\times d}$. With head width $d_h$, each attention head computes its queries, keys and values $\mathbf{Q},\mathbf{K},\mathbf{V}\in\mathbb{R}^{L\times d_h}$ as linear projections of the tokens \citep{touvron2021deit}, $\mathbf{Q}=\mathbf{E}\boldsymbol{\Theta}_Q$, $\mathbf{K}=\mathbf{E}\boldsymbol{\Theta}_K$ and $\mathbf{V}=\mathbf{E}\boldsymbol{\Theta}_V$, with learnable matrices $\boldsymbol{\Theta}_Q,\boldsymbol{\Theta}_K,\boldsymbol{\Theta}_V\in\mathbb{R}^{d\times d_h}$. The $i$-th row of $\mathbf{Q}$ is the query $\mathbf{q}_i$, the $j$-th rows of $\mathbf{K}$ and $\mathbf{V}$ are the key $\mathbf{k}_j$ and the value $\mathbf{v}_j$, with $i,j\in\{1,\dots,L\}$, and $\mathbf{1}_L$ is the all-ones vector of length $L$.
+
+Softmax self-attention \citep{touvron2021deit} matches each query against the keys through inner products, normalizes them with a softmax and returns the weighted sum of the values as the head output $\mathbf{A}\in\mathbb{R}^{L\times d_h}$:
+\begin{equation}
+\mathbf{A}=\operatorname{softmax}\left(\frac{\mathbf{Q}\mathbf{K}^{\top}}{\sqrt{d_h}}\right)\mathbf{V},
+\label{eq:softmax-attention}
+\end{equation}
+where the softmax acts on each row and $\sqrt{d_h}$ normalizes the inner products. Its cost per head is of order $L^{2}d_h$.
+
+In kernel terms, softmax attention belongs to the kernelizable attention mechanisms that the random-feature method of \citet{choromanski2021performer} models: read one row at a time, Equation~(\ref{eq:softmax-attention}) is a kernel smoother of the values with an exponential kernel $\kappa:\mathbb{R}^{d_h}\times\mathbb{R}^{d_h}\to\mathbb{R}_{+}$,
+\begin{equation}
+\mathbf{A}_{i,:}=\frac{\sum_{j=1}^{L}\kappa(\mathbf{q}_i,\mathbf{k}_j)\,\mathbf{v}_j^{\top}}{\sum_{j=1}^{L}\kappa(\mathbf{q}_i,\mathbf{k}_j)},\qquad\kappa(\mathbf{q},\mathbf{k})=\exp\left(\frac{\mathbf{q}^{\top}\mathbf{k}}{\sqrt{d_h}}\right),
+\label{eq:kernel-smoother}
+\end{equation}
+where $\mathbf{A}_{i,:}$ is the $i$-th row of $\mathbf{A}$, and $\mathbf{q}$ and $\mathbf{k}$ stand for any query and key. Each output row is a weighted average of the values, with weights set by the kernel similarity between the query and each key.
+
+\citet{choromanski2021performer} show that the softmax kernel admits an unbiased approximation by positive random features, which estimates the kernel $\kappa$ of Equation~(\ref{eq:kernel-smoother}) through a feature map $\phi:\mathbb{R}^{d_h}\to\mathbb{R}_{+}^{m}$ with $m$ random features, one per random vector $\boldsymbol{\omega}_{\ell}\in\mathbb{R}^{d_h}$ for $\ell=1,\dots,m$, applied to a rescaled query or key $\mathbf{u}\in\mathbb{R}^{d_h}$:
+\begin{equation}
+\phi(\mathbf{u})=\frac{1}{\sqrt{m}}\left[\exp\left(\boldsymbol{\omega}_{\ell}^{\top}\mathbf{u}-\frac{\lVert\mathbf{u}\rVert_2^{2}}{2}\right)\right]_{\ell=1}^{m},\qquad\mathbb{E}\left[\phi\left(\frac{\mathbf{q}}{d_h^{1/4}}\right)^{\top}\phi\left(\frac{\mathbf{k}}{d_h^{1/4}}\right)\right]=\kappa(\mathbf{q},\mathbf{k}),
+\label{eq:prf}
+\end{equation}
+where the random vectors are drawn independently from $\mathcal{N}(\mathbf{0},\mathbf{I}_{d_h})$, with $\mathbf{0}\in\mathbb{R}^{d_h}$ the zero vector and $\mathbf{I}_{d_h}$ the identity matrix of size $d_h$, and the expectation is taken over them. Rescaling a query as $\mathbf{u}=\mathbf{q}/d_h^{1/4}$, and a key in the same way, is what makes this expectation equal to $\kappa$ rather than to $\exp(\mathbf{q}^{\top}\mathbf{k})$.
+
+With $\phi$ of Equation~(\ref{eq:prf}) applied to the rescaled rows of $\mathbf{Q}$ and $\mathbf{K}$, the associativity of the matrix product lets \citet{choromanski2021performer} estimate softmax attention by $\hat{\mathbf{A}}\in\mathbb{R}^{L\times d_h}$ in space and time linear in $L$, with a diagonal normalizer $\boldsymbol{\Gamma}\in\mathbb{R}^{L\times L}$:
+\begin{equation}
+\hat{\mathbf{A}}=\boldsymbol{\Gamma}^{-1}\phi(\mathbf{Q})\left(\phi(\mathbf{K})^{\top}\mathbf{V}\right),\qquad\boldsymbol{\Gamma}=\operatorname{diag}\left(\phi(\mathbf{Q})\left(\phi(\mathbf{K})^{\top}\mathbf{1}_L\right)\right),
+\label{eq:linear-attention}
+\end{equation}
+where $\phi(\mathbf{Q}),\phi(\mathbf{K})\in\mathbb{R}^{L\times m}$ stack the features of those rescaled rows, the brackets fix the order of computation, and the hat marks $\hat{\mathbf{A}}$ as the estimate of $\mathbf{A}$.
+
+The softmax-free attention of \citet{lu2024soft} replaces the dot product with a Gaussian kernel, whose kernel matrix $\mathbf{S}\in\mathbb{R}^{L\times L}$ is approximated over a set $\mathcal{M}\subset\{1,\dots,L\}$ of landmark tokens as
+\begin{equation}
+\mathbf{S}\approx\mathbf{S}_{:,\mathcal{M}}\left(\mathbf{S}_{\mathcal{M},\mathcal{M}}\right)^{+}\mathbf{S}_{\mathcal{M},:},\qquad S_{ij}=\exp\left(-\frac{\lVert\mathbf{q}_i-\mathbf{k}_j\rVert_2^{2}}{2\sqrt{d_h}}\right),
+\label{eq:nystrom}
+\end{equation}
+where $S_{ij}$ is the entry of $\mathbf{S}$ in row $i$ and column $j$, $\mathbf{S}_{:,\mathcal{M}}$ and $\mathbf{S}_{\mathcal{M},:}$ keep the columns and the rows indexed by $\mathcal{M}$, $\mathbf{S}_{\mathcal{M},\mathcal{M}}$ keeps the entries whose row and column both lie in $\mathcal{M}$, and ${}^{+}$ denotes the Moore--Penrose pseudo-inverse. This Nystr\"{o}m form is the low-rank matrix decomposition that \citet{lu2024soft} introduce to approximate the softmax-free attention matrix. The proposal uses Equation~(\ref{eq:nystrom}) only in an ablation variant, in which it replaces the random features of Equation~(\ref{eq:prf}) and the linear attention of Equation~(\ref{eq:linear-attention}).
+
+\subsection{Gaussian-process output layer}
+
+Let $\boldsymbol{\Theta}\in\mathbb{R}^{d_{\mathrm{out}}\times d_{\mathrm{in}}}$ denote any hidden weight matrix of the network, with $d_{\mathrm{in}}$ inputs and $d_{\mathrm{out}}$ outputs, $\lVert\boldsymbol{\Theta}\rVert_2$ its spectral norm, that is, its largest singular value, and $c>0$ a bound on that norm. The penultimate embedding of an image $\mathbf{x}$ is $\mathbf{h}\in\mathbb{R}^{d}$, and its random-feature expansion $\boldsymbol{\Phi}(\mathbf{h})\in\mathbb{R}^{D_{\mathrm{gp}}}$ has $D_{\mathrm{gp}}$ features built from a random matrix $\boldsymbol{\Theta}_{\mathrm{gp}}\in\mathbb{R}^{D_{\mathrm{gp}}\times d}$ and a random bias $\mathbf{b}_{\mathrm{gp}}\in\mathbb{R}^{D_{\mathrm{gp}}}$. Each class $y\in\mathcal{Y}$ has output weights $\boldsymbol{\beta}_y\in\mathbb{R}^{D_{\mathrm{gp}}}$ and logit $f_y(\mathbf{h})$. Training instances of $\mathcal{D}$ are indexed by $n\in\mathcal{I}\subseteq\{1,\dots,N\}$, with embeddings $\mathbf{h}_n$ and features $\boldsymbol{\Phi}_n=\boldsymbol{\Phi}(\mathbf{h}_n)$.
+
+Spectral normalization, which \citet{liu2022sngp} add to the hidden layers, rescales every hidden weight matrix whose spectral norm goes beyond the bound:
+\begin{equation}
+\boldsymbol{\Theta}\leftarrow\frac{\boldsymbol{\Theta}}{\max\left(1,\lVert\boldsymbol{\Theta}\rVert_2/c\right)},
+\label{eq:spectral-norm}
+\end{equation}
+so that $\lVert\boldsymbol{\Theta}\rVert_2\leq c$ after the update. This bound on every hidden weight matrix is the condition identified for distance awareness in the Gaussian-process construction that follows.
+
+On hidden layers normalized by Equation~(\ref{eq:spectral-norm}), \citet{liu2022sngp} replace the dense output layer with a distance-aware Gaussian process, expanded in random Fourier features of the embedding:
+\begin{equation}
+\boldsymbol{\Phi}(\mathbf{h})=\sqrt{\frac{2}{D_{\mathrm{gp}}}}\cos\left(\boldsymbol{\Theta}_{\mathrm{gp}}\mathbf{h}+\mathbf{b}_{\mathrm{gp}}\right),\qquad f_y(\mathbf{h})=\boldsymbol{\Phi}(\mathbf{h})^{\top}\boldsymbol{\beta}_y,
+\label{eq:rff-gp}
+\end{equation}
+where the entries of $\boldsymbol{\Theta}_{\mathrm{gp}}$ are drawn from $\mathcal{N}(0,1)$, those of $\mathbf{b}_{\mathrm{gp}}$ from $\mathcal{U}(0,2\pi)$, and the cosine acts entrywise. The matrix $\boldsymbol{\Theta}_{\mathrm{gp}}$ and the vector $\mathbf{b}_{\mathrm{gp}}$ are sampled once and then held fixed.
+
+Laplace-approximation inference on this random-feature expansion \citep{liu2022sngp} gives each class $y$ a Gaussian posterior over the output weights $\boldsymbol{\beta}_y$ of Equation~(\ref{eq:rff-gp}), with covariance $\boldsymbol{\Sigma}_y\in\mathbb{R}^{D_{\mathrm{gp}}\times D_{\mathrm{gp}}}$ and predictive variance $\sigma_y^{2}(\mathbf{x})$ for an image $\mathbf{x}$:
+\begin{equation}
+\boldsymbol{\Sigma}_y^{-1}=\mathbf{I}_{D_{\mathrm{gp}}}+\sum_{n\in\mathcal{I}}\hat{p}_{ny}\left(1-\hat{p}_{ny}\right)\boldsymbol{\Phi}_n\boldsymbol{\Phi}_n^{\top},\qquad\sigma_y^{2}(\mathbf{x})=\boldsymbol{\Phi}(\mathbf{h})^{\top}\boldsymbol{\Sigma}_y\,\boldsymbol{\Phi}(\mathbf{h}),
+\label{eq:laplace}
+\end{equation}
+where $\hat{p}_{ny}\in[0,1]$ is the probability that the network assigns to class $y$ for instance $n$ at the maximum a posteriori estimate of the output weights, $\mathbf{h}$ is the embedding of $\mathbf{x}$, and $\mathbf{I}_{D_{\mathrm{gp}}}$ is the identity matrix of size $D_{\mathrm{gp}}$.
+
+The predictive distribution then follows from the mean-field approximation used by \citet{liu2022sngp}, which divides each logit by a factor that grows with its predictive variance:
+\begin{equation}
+p(y\mid\mathbf{x})\approx\operatorname{softmax}_y\left(\frac{f_y(\mathbf{h})}{\sqrt{1+\lambda\,\sigma_y^{2}(\mathbf{x})}}\right),\qquad\lambda=\frac{\pi}{8},
+\label{eq:mean-field}
+\end{equation}
+where $\operatorname{softmax}_y$ takes the adjusted logits of all classes in $\mathcal{Y}$ and returns the entry of class $y$, and $\lambda$ is the scaling factor at its commonly used value. When the predictive variance grows, this adjustment pulls the class probabilities toward the uniform distribution.
+
+\subsection{Knowledge distillation and integer quantization}
+
+Let $\mathbf{s}\in\mathbb{R}^{|\mathcal{Y}|}$ and $\mathbf{t}\in\mathbb{R}^{|\mathcal{Y}|}$ denote the logits that a student network and a teacher network produce for the same image, $\tau>0$ a temperature and $\alpha\in[0,1]$ a weight. For quantization, $r\in\mathbb{R}$ denotes a real value, $a>0$ the scale, $z\in\mathbb{Z}$ the zero point and $\tilde{r}$ the 8-bit integer code of $r$, the tilde marking its quantized version.
+
+Knowledge distillation \citep{hinton2015distilling} trains a small model on the class probabilities of a cumbersome model, which act as soft targets. These probabilities come from a softmax at the temperature $\tau$, and a higher temperature produces a softer distribution over the classes \citep{hinton2015distilling}. As \citet{hinton2015distilling} also train the distilled model to produce the correct labels, the loss is a weighted combination of a cross-entropy on the label $y$ and a soft-target term:
+\begin{equation}
+\mathcal{L}_{\mathrm{KD}}=(1-\alpha)\,\operatorname{CE}\left(y,\operatorname{softmax}(\mathbf{s})\right)+\alpha\,\tau^{2}\,\mathbb{D}_{\mathrm{KL}}\left(\operatorname{softmax}(\mathbf{t}/\tau)\,\middle\|\,\operatorname{softmax}(\mathbf{s}/\tau)\right),
+\label{eq:kd-loss}
+\end{equation}
+where $\operatorname{CE}$ is the cross-entropy, $\mathbb{D}_{\mathrm{KL}}$ the Kullback--Leibler divergence, and the factor $\tau^{2}$ keeps the gradients of the soft-target term at a scale that does not change with the temperature. The loss needs only the teacher logits, so any teacher with a softmax output over the classes fits it. In Equation~(\ref{eq:kd-loss}), the weight $\alpha$ sets the balance between the label term and the soft-target term.
+
+The affine scheme of \citet{jacob2018quantization} quantizes both weights and activations as 8-bit integers, mapping a real value to its integer code and back as
+\begin{equation}
+\tilde{r}=\operatorname{clamp}\left(\operatorname{round}(r/a)+z,\,-128,\,127\right),\qquad r\approx a\,(\tilde{r}-z),
+\label{eq:affine-quant}
+\end{equation}
+where $\operatorname{round}$ rounds to the nearest integer and the clamp keeps $\tilde{r}$ inside the signed 8-bit range. Its zero point $z$ is the integer code that corresponds to the real value zero \citep{jacob2018quantization}.
+
+The precision of Equation~(\ref{eq:laplace}) is stated per class, so the variance entering Equation~(\ref{eq:mean-field}) requires one $D_{\mathrm{gp}}\times D_{\mathrm{gp}}$ precision matrix for each of the $|\mathcal{Y}|$ classes. Positive random features, as defined in Equation~(\ref{eq:prf}), are exponentials whose values do not fit the range of the 8-bit integers of Equation~(\ref{eq:affine-quant}).
+%% paper-writing block materials-and-methods.mm-borrowed-machinery end
+%% paper-writing block materials-and-methods.mm-proposal begin sha256=dd04a08c8668c70934ec5ac423f0debd7e2498be871eb4ae0281421f17b0fa00
+\subsection{Accuracy per parameter}
+
+This work introduces the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a shallow vision-transformer student that is distilled from a vision-transformer teacher. It departs from the borrowed machinery at three points, which deliver accuracy per parameter, calibrated confidence and offline integer deployment, in that order. The first point replaces the softmax attention of Equation~(\ref{eq:softmax-attention}) in every head of the student, while the other two answer the gap on which the machinery closed: a precision matrix per class in the output layer, and exponential features outside the 8-bit range.
+
+Let $\rho\in\mathbb{N}$ denote the side, in pixels, of the square patches cut from an image $\mathbf{x}$, so that each patch token of $\mathbf{E}$ covers a $\rho\times\rho$ region of $\mathbf{x}$ and one row of $\mathbf{E}$ is reserved for a class token. The student stacks $\gamma\in\mathbb{N}$ transformer blocks $\psi_1,\dots,\psi_{\gamma}:\mathbb{R}^{L\times d}\to\mathbb{R}^{L\times d}$, each with $\eta\in\mathbb{N}$ attention heads of width $d_h$ that hold their own projections $\boldsymbol{\Theta}_Q$, $\boldsymbol{\Theta}_K$ and $\boldsymbol{\Theta}_V$, and $\boldsymbol{\xi}\in\mathbb{R}^{d_{\xi}}$ collects every learnable parameter of the student, $d_{\xi}\in\mathbb{N}$ being their number. The depth $\gamma$, the head count $\eta$, the patch side $\rho$ and the feature count $m$ of Equation~(\ref{eq:prf}) are the settings this contribution exposes.
+
+Kernel attention, the mechanism behind this property, sets the output of every head in every block to the linear-attention estimate $\hat{\mathbf{A}}$ of Equation~(\ref{eq:linear-attention}) in place of the softmax output $\mathbf{A}$, with $\mathbf{Q}$, $\mathbf{K}$ and $\mathbf{V}$ taken from that head's projections of the block input. Stacked in order, the blocks map the token matrix to the student embedding:
+\begin{equation}
+\mathbf{h}=\left(\left(\psi_{\gamma}\circ\cdots\circ\psi_1\right)(\mathbf{E})_{\mathrm{cls},:}\right)^{\top},
+\label{eq:student-blocks}
+\end{equation}
+where the subscript $\mathrm{cls},{:}$ keeps the row of the class token and the transpose returns the column vector $\mathbf{h}\in\mathbb{R}^{d}$.
+
+As \citet{choromanski2021performer} estimate softmax attention with linear space and time complexity, each head of the student costs of order $Lmd_h$ in its token count $L$. Read row by row, each head remains the kernel smoother of Equation~(\ref{eq:kernel-smoother}), with the exponential kernel estimated without bias by the positive random features of \citet{choromanski2021performer}. The embedding $\mathbf{h}$ is the input of the output layer defined next.
+
+\subsection{Calibrated confidence}
+
+Let $\mu_n=\max_{y\in\mathcal{Y}}\hat{p}_{ny}\in[0,1]$ denote the largest class probability that the network assigns to the training instance $n\in\mathcal{I}$, with $\hat{p}_{ny}$ the probability defined under Equation~(\ref{eq:laplace}). Marked by a bar, $\bar{\boldsymbol{\Sigma}}\in\mathbb{R}^{D_{\mathrm{gp}}\times D_{\mathrm{gp}}}$ denotes the covariance common to all classes and $\bar{\sigma}^{2}(\mathbf{x})\geq 0$ the predictive variance it gives an image $\mathbf{x}$, set apart from the per-class $\boldsymbol{\Sigma}_y$ and $\sigma_y^{2}(\mathbf{x})$ of the borrowed head.
+
+The Gaussian-process head keeps the random-feature Gaussian process of Equation~(\ref{eq:rff-gp}) on the student embedding $\mathbf{h}$, so that the logits of the student are $f_y(\mathbf{h})$ for $y\in\mathcal{Y}$. As in the construction of \citet{liu2022sngp}, this distance-aware Gaussian process takes the place of the dense output layer of the network. Its posterior is still obtained by the Laplace-approximation inference that \citet{liu2022sngp} perform on the random Fourier features of the Gaussian process. The delta lies in the precision, which gathers every training instance into a single matrix shared by the classes:
+\begin{equation}
+\bar{\boldsymbol{\Sigma}}^{-1}=\mathbf{I}_{D_{\mathrm{gp}}}+\sum_{n\in\mathcal{I}}\mu_n\left(1-\mu_n\right)\boldsymbol{\Phi}_n\boldsymbol{\Phi}_n^{\top},\qquad\bar{\sigma}^{2}(\mathbf{x})=\boldsymbol{\Phi}(\mathbf{h})^{\top}\bar{\boldsymbol{\Sigma}}\,\boldsymbol{\Phi}(\mathbf{h}),
+\label{eq:shared-covariance}
+\end{equation}
+where the weight $\mu_n(1-\mu_n)$ of each outer product $\boldsymbol{\Phi}_n\boldsymbol{\Phi}_n^{\top}$ takes the place of the class-specific weight $\hat{p}_{ny}(1-\hat{p}_{ny})$, and $\mathbf{h}$ is the student embedding of $\mathbf{x}$.
+
+One $D_{\mathrm{gp}}\times D_{\mathrm{gp}}$ matrix is then stored and inverted whatever the number of classes, and this saving in cost is the design reason for the shared form. Because $\bar{\sigma}^{2}(\mathbf{x})$ no longer depends on the class, the mean-field adjustment of Equation~(\ref{eq:mean-field}) divides every logit $f_y(\mathbf{h})$ by the same factor $\sqrt{1+\lambda\,\bar{\sigma}^{2}(\mathbf{x})}$. A large variance therefore pulls the whole class distribution toward the uniform one.
+
+Distance awareness of the head rests on the hidden layers beneath it, so every hidden weight matrix $\boldsymbol{\Theta}$ of the student, the attention projections included, is rescaled by Equation~(\ref{eq:spectral-norm}) with the bound $c$. The head thus leaves the logits $f_y(\mathbf{h})$ and the shared variance $\bar{\sigma}^{2}(\mathbf{x})$ to the training and deployment steps that follow.
+
+\subsection{Offline integer deployment}
+
+Let $\boldsymbol{\Theta}$ range over the weight matrices of the linear layers of the student, and let $\tilde{\boldsymbol{\Theta}}$ hold the 8-bit codes $\tilde{r}$ of its entries, so that $\tilde{\boldsymbol{\Theta}}$ has the same shape as $\boldsymbol{\Theta}$. The teacher is a vision transformer with a softmax output over the classes, whose logits for an image form the vector $\mathbf{t}$ of Equation~(\ref{eq:kd-loss}), while the student logits $\mathbf{s}$ of that equation are the head logits, $s_y=f_y(\mathbf{h})$.
+
+Integer deployment starts from a student trained by distillation: the loss $\mathcal{L}_{\mathrm{KD}}$ ties the student logits to the label $y$ and to the softened teacher distribution, with the temperature $\tau$ and the weight $\alpha$ as its settings. Soft targets are thus the class probabilities of the teacher, on which, as in \citet{hinton2015distilling}, the small model is trained.
+
+For deployment, the entries of every such $\boldsymbol{\Theta}$ are mapped to 8-bit codes by the affine scheme of Equation~(\ref{eq:affine-quant}), which in matrix form reads
+\begin{equation}
+\tilde{\boldsymbol{\Theta}}=\operatorname{clamp}\left(\operatorname{round}\left(\boldsymbol{\Theta}/a\right)+z,\,-128,\,127\right),\qquad\boldsymbol{\Theta}\approx a\left(\tilde{\boldsymbol{\Theta}}-z\right),
+\label{eq:int8-layers}
+\end{equation}
+where $\operatorname{round}$ and $\operatorname{clamp}$ act entrywise and the zero point $z$ is added to, or subtracted from, every entry. The codes follow the scheme of \citet{jacob2018quantization}, which quantizes both weights and activations as 8-bit integers. The feature map $\phi$ of Equation~(\ref{eq:prf}) stays in half precision (FP16), because its exponentials do not fit the 8-bit range.
+
+The three contributions meet in the training objective of the student, a distillation loss summed over the training instances under the norm bound of the head:
+\begin{equation}
+\boldsymbol{\xi}^{\star}=\arg\min_{\boldsymbol{\xi}}\sum_{n\in\mathcal{I}}\mathcal{L}_{\mathrm{KD}}\left(y_n,\mathbf{s}_n,\mathbf{t}_n\right)\quad\text{subject to}\quad\lVert\boldsymbol{\Theta}\rVert_2\leq c\ \text{for every hidden weight matrix}\ \boldsymbol{\Theta},
+\label{eq:kvit-objective}
+\end{equation}
+where $\mathbf{s}_n=\left(f_y(\mathbf{h}_n)\right)_{y\in\mathcal{Y}}$ holds the head logits of the embedding $\mathbf{h}_n$ that Equation~(\ref{eq:student-blocks}) gives for $\mathbf{x}_n$, $\mathbf{t}_n$ holds the teacher logits for $\mathbf{x}_n$, $\mathcal{L}_{\mathrm{KD}}(y_n,\mathbf{s}_n,\mathbf{t}_n)$ is the loss of Equation~(\ref{eq:kd-loss}) evaluated on instance $n$, and $\boldsymbol{\xi}^{\star}$ is the optimum. Each symbol of this objective traces to a prior declaration: the embedding to the kernel-attention blocks, the logits and the norm bound to the output head, and the loss to the distillation that prepares integer deployment. The deployed student takes $\boldsymbol{\xi}^{\star}$, stores every linear-layer matrix as its codes $\tilde{\boldsymbol{\Theta}}$ from Equation~(\ref{eq:int8-layers}) and evaluates $\phi$ in half precision.
+
+At inference, the deployed student keeps the mean-field form of Equation~(\ref{eq:mean-field}) with the shared variance in place of the per-class one:
+\begin{equation}
+\bar{p}(y\mid\mathbf{x})\approx\operatorname{softmax}_y\left(\frac{f_y(\mathbf{h})}{\sqrt{1+\lambda\,\bar{\sigma}^{2}(\mathbf{x})}}\right),\qquad y\in\mathcal{Y},
+\label{eq:predictive}
+\end{equation}
+where $\mathbf{h}$ is the student embedding of $\mathbf{x}$ and $\bar{\sigma}^{2}(\mathbf{x})$ follows from the precision of Equation~(\ref{eq:shared-covariance}). The tempered probabilities are what the deployed student returns for each image.
+
+Training by Equation~(\ref{eq:kvit-objective}) and prediction by Equation~(\ref{eq:predictive}) thus close the formulation. Figure~\ref{fig:kvit-summary} summarizes the proposed method from the patch tokens to the class probabilities, with a numbered panel for each contribution and the distillation loss feeding the training objective.
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{Figures/fig-kvit-summary}\caption{The proposed method, from the patch tokens of an image to its class probabilities. Its numbered panels hold, in order, Accuracy per parameter, Calibrated confidence and Offline integer deployment. In the diagram, solid arrows carry the forward pass of the student, dashed arrows carry the soft targets of the teacher, and shaded boxes mark the components this work introduces.}\label{fig:kvit-summary}
+\end{figure}
+%% paper-writing block materials-and-methods.mm-proposal end
+
+\section{Experimental Set-Up}\label{sec:experimental-setup}
+%% paper-writing block experimental-setup.es-preamble begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block experimental-setup.es-preamble end
+%% paper-writing block experimental-setup.es-assessment begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block experimental-setup.es-assessment end
+%% paper-writing block experimental-setup.es-training-details begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block experimental-setup.es-training-details end
+
+\section{Results and Discussion}\label{sec:results-and-discussion}
+%% paper-writing block results-and-discussion.rd-illustrative begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block results-and-discussion.rd-illustrative end
+%% paper-writing block results-and-discussion.rd-general-task begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block results-and-discussion.rd-general-task end
+%% paper-writing block results-and-discussion.rd-contribution-blocks begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block results-and-discussion.rd-contribution-blocks end
+%% paper-writing block results-and-discussion.rd-cost begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block results-and-discussion.rd-cost end
+
+\section{Limitations}\label{sec:limitations}
+%% paper-writing block limitations.lim-opening-concession begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block limitations.lim-opening-concession end
+%% paper-writing block limitations.lim-proposal-items begin sha256=719179e5a131045989ade40c10b56599b65928e06a23b5b62e733e34693f6b54
+First, the Gaussian-process head shares one precision matrix among the classes, a choice that saves cost by storing and inverting a single matrix whatever their number. Yet the predictive variance no longer depends on the class, so the mean-field adjustment can only pull the whole distribution toward the uniform one. The paper therefore cannot assert between which classes an image is uncertain. The per-class covariance of \citet{liu2022sngp} would recover that distinction, though computing it can be infeasible when the classes are too many. Second, the student stores its linear layers as 8-bit codes but keeps the kernel-attention feature map in half precision. Half precision holds the exponentials of the map, which lie beyond the 8-bit range. The student thus forgoes the integer-only inference of \citet{jacob2018quantization}, more efficient than floating point on integer-only hardware. No claim is made, then, that the student runs without floating-point support. Coding the map in 8 bits would lift that restriction but clamp the exponentials on which \citet{choromanski2021performer} rest their unbiased or nearly unbiased estimate.
+%% paper-writing block limitations.lim-proposal-items end
+%% paper-writing block limitations.lim-validation-items begin sha256=a8e957af7db4859a993d040a304e625a964b24e055f4bbd0d3a4d26a4d595106
+Third, every model was trained and tested on VolcAshDB alone, which holds no Colombian sample, and its acquisition setups were mixed inside the folds. That choice keeps the evaluation on a public, openly licensed record any group can verify. Its reach, however, ends at the samples and volcanoes the collection gathers \citep{benet2025volcashdb}. The results therefore sustain no claim about Colombian ash or about the shift between setups. Leave-one-volcano-out and setup-held-out splits would measure that transfer at a far higher training cost. Fourth, the folds were grouped by sample and stratified by class. Grouping stops a model from learning the sample instead of the particle type, a leak that a random particle split leaves open. The price is comparability, since \citet{benet2024ashml} split VolcAshDB particles at random. Verdicts on the proposed Kernel-Vit-Ash cannot be set directly against those published scores. Adopting that split would restore comparison, yet its authors caution that its randomness may affect the precision and accuracy of the measured F1-scores \citep{benet2024ashml}. Fifth, one fixed recipe served every arm without per-arm tuning, and latency was timed on one Raspberry Pi 5. Equal settings compare methods rather than tuning budgets, and one board holds timing conditions constant. A shared recipe may not suit every architecture, as transformers are relatively sensitive to initialization \citep{touvron2021deit}. Rankings and latencies thus hold for that recipe and board only, with no smartphone measured. Profiling diverse hardware platforms, as done for MobileNetV4 \citep{qin2024mobilenetv4}, would test that transfer but requires acquiring each device.
+%% paper-writing block limitations.lim-validation-items end
+%% paper-writing block limitations.lim-failure-mode begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block limitations.lim-failure-mode end
+%% paper-writing block limitations.lim-closing begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block limitations.lim-closing end
+
+\section{Conclusions}\label{sec:conclusions}
+%% paper-writing block conclusions.concl-block-1 begin sha256=a4ba57f430d0ce69a8ed148fae752c96bb68782f119f00225199953aa0b02bad
+For the classification of volcanic ash components that eruption monitoring relies on, this work introduced the kernel-attention vision transformer for volcanic ash (Kernel-Vit-Ash), a shallow vision-transformer student distilled from a vision-transformer teacher. Its design rested on three components, in this order: accuracy per parameter, calibrated confidence and offline integer deployment. Accuracy per parameter came from kernel attention, as every head of the student replaced softmax attention with a linear-attention estimate built on positive random features. For calibrated confidence, a distance-aware Gaussian process took the place of the dense output layer, with a single precision matrix shared by all classes and every hidden weight matrix held under a norm bound. Offline integer deployment trained the student on the soft targets of the teacher, then stored its linear layers as integer codes and kept the feature map of kernel attention in half precision. What distinguished the proposed Kernel-Vit-Ash was that one distilled student held all three properties at once, its attention cost growing linearly with the token count and its uncertainty head storing one matrix whatever the number of classes.
+%% paper-writing block conclusions.concl-block-1 end
+%% paper-writing block conclusions.concl-block-2 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block conclusions.concl-block-2 end
+%% paper-writing block conclusions.concl-block-3 begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block conclusions.concl-block-3 end
+%% paper-writing block conclusions.concl-block-4 begin sha256=a40a6005173be3a84f1bbe934f03c3aa1a967ae46c1c450fa8d813b2c32f2707
+
+The stated limitations point to extensions that could each stand as a study of its own. Replacing the precision matrix that the Gaussian-process head shares among the classes with the class-specific covariance of \citet{liu2022sngp}, keeping their upper bound for when that covariance is infeasible, would let the predictive variance depend on the class. The kernel-attention feature map, kept in half precision, could instead follow the quantization scheme of \citet{jacob2018quantization}, whose inference runs on integer-only arithmetic, and so bring the student to integer-only hardware. Timing the student on smartphones and across diverse hardware platforms, including CPUs, DSPs, GPUs and accelerators, as in the evaluation of \citet{qin2024mobilenetv4}, would test whether its latency comparisons hold beyond the board on which they were measured. Pursued together, these directions would widen where the student applies: to smartphones, to processors without floating-point support, and to decisions that need to know between which classes an image is uncertain.
+%% paper-writing block conclusions.concl-block-4 end
+
+\section*{Back matter}
+%% paper-writing block back-matter.bm-author-contributions begin sha256=1e6bdafc69ea327d0ca9c78753152d252eb52d3f4cec629b01d7d95b23262e5e
+
+
+\textbf{Author Contributions.} Conceptualization, LIVM and AMAM; methodology, LIVM and GCD; software, GCD; validation, GCD; formal analysis, LIVM; investigation, LIVM; resources, AMAM; data curation, AMAM; writing (original draft), LIVM and GCD; writing (review and editing), AMAM; visualization, GCD; supervision, AMAM. All authors have read and agreed to the published version.
+%% paper-writing block back-matter.bm-author-contributions end
+%% paper-writing block back-matter.bm-funding begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-funding end
+%% paper-writing block back-matter.bm-data-availability begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-data-availability end
+%% paper-writing block back-matter.bm-code-availability begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-code-availability end
+%% paper-writing block back-matter.bm-ethics-statement begin sha256=fc1bbcaa3b81a40963ab97e426336fe7b71955dacf1809d8bc7f08621904ae8c
+
+
+\textbf{Ethics approval.} Not applicable; the study analyses only a public, openly licensed dataset of volcanic ash particle images (VolcAshDB, CC-BY-4.0) and involves no human participants or animals.
+%% paper-writing block back-matter.bm-ethics-statement end
+%% paper-writing block back-matter.bm-informed-consent begin sha256=6410fa32a925672baa17b1b4b251c843fb95dccd347ca2d278c7660d8caefc45
+
+
+\textbf{Informed Consent.} Not applicable.
+%% paper-writing block back-matter.bm-informed-consent end
+%% paper-writing block back-matter.bm-conflicts-of-interest begin sha256=38ea848436f25d0d0c096d4a9ed556378c27f468472d22761b10e4eaa4607369
+
+\textbf{Conflicts of Interest.} The authors declare no conflicts of interest.
+%% paper-writing block back-matter.bm-conflicts-of-interest end
+%% paper-writing block back-matter.bm-acknowledgments begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-acknowledgments end
+%% paper-writing block back-matter.bm-supplementary-materials begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-supplementary-materials end
+%% paper-writing block back-matter.bm-abbreviations begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-abbreviations end
+%% paper-writing block back-matter.bm-highlights begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-highlights end
+%% paper-writing block back-matter.bm-graphical-abstract begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-graphical-abstract end
+%% paper-writing block back-matter.bm-ai-use-declaration begin sha256=90efb37af47dd0e811144defe6f99ff22e46d48c02cd9a2df99fbd55f4c57967
+
+
+\textbf{AI-use declaration.} The authors used AI agents orchestrated by the papersmith framework (version 0.90.0, \url{https://github.com/LIAUNAL/papersmith-ai}) and run in Antigravity and Claude Code across the pipeline phases Proposal deliberation, Proof of concept and experiments, and Declarations. In the Proof of concept and experiments phase, the agents paper-replicator, implementation-build and experiments-build generated the implementation code. The redactor agent drafted the sections title-and-keywords, abstract, introduction, materials-and-methods, limitations, conclusions and back-matter, each audited by the contract-auditor agent. The authors reviewed and edited all generated content and take full responsibility for this publication.
+%% paper-writing block back-matter.bm-ai-use-declaration end
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+%% paper-writing block back-matter.bm-appendices begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-appendices end
+\end{document}
+%% paper-writing declarations begin sha256=a32c2214c93f7e78af3e5781ea7dbcd9b5deb30cd0bb5b17024bc11dc699b76c
+%% {
+%%   "generation": 23,
+%%   "records": [
+%%     {
+%%       "basis": {
+%%         "proposals": "6ea97a2079253497135d4727410bc31ed713bd0c4d6e563f1454f74cf769635f"
+%%       },
+%%       "fixed": true,
+%%       "generation": 2,
+%%       "id": "formulation",
+%%       "kind": "fact",
+%%       "recorded": "2026-12-09T19:07:12.917094+00:00",
+%%       "resolution": "proposals/research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md (latest managed revision r02)"
+%%     },
+%%     {
+%%       "basis": {
+%%         "experiments": "b921716abc5034499812891aa7be68743a02a96faac4e4fb0b53f1dc224eed30"
+%%       },
+%%       "fixed": true,
+%%       "generation": 3,
+%%       "id": "experimental-design",
+%%       "kind": "fact",
+%%       "recorded": "2026-12-09T19:07:13.084306+00:00",
+%%       "resolution": "experiments/experiments-kernel-vit-ash-protocol-v02.md (latest published protocol v02)"
+%%     },
+%%     {
+%%       "assignments": [
+%%         {
+%%           "block": "materials-and-methods.mm-proposal",
+%%           "fact": "formulation",
+%%           "sections": [
+%%             "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring",
+%%             "1. Formulation"
+%%           ]
+%%         },
+%%         {
+%%           "block": "materials-and-methods.mm-borrowed-machinery",
+%%           "fact": "formulation",
+%%           "sections": [
+%%             "1. Formulation"
+%%           ],
+%%           "shares": true
+%%         }
+%%       ],
+%%       "document_digest": "7beda969fb57aaab508bd67a385a5f1f3a8375a580417ebdbf7fbe8598e6e63b",
+%%       "fixed": true,
+%%       "generation": 6,
+%%       "id": "separation::proposals::research-concept-kernel-attention-shallow-vision-transformers-for-calibrated::research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md::round-1",
+%%       "kind": "separation",
+%%       "lineage": "research-concept-kernel-attention-shallow-vision-transformers-for-calibrated",
+%%       "recorded": "2026-12-09T19:17:07.185762+00:00",
+%%       "revision": "research-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md",
+%%       "root": "proposals",
+%%       "round": 1,
+%%       "score": 0
+%%     },
+%%     {
+%%       "assignments": [
+%%         {
+%%           "block": "experimental-setup.es-assessment",
+%%           "fact": "experimental-design",
+%%           "sections": [
+%%             "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware",
+%%             "Reference Sources",
+%%             "Changes"
+%%           ]
+%%         },
+%%         {
+%%           "block": "limitations.lim-validation-items",
+%%           "fact": "experimental-design",
+%%           "sections": [
+%%             "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%           ],
+%%           "shares": true
+%%         },
+%%         {
+%%           "block": "abstract.slot-5",
+%%           "fact": "experimental-design",
+%%           "sections": [
+%%             "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%           ],
+%%           "shares": true
+%%         },
+%%         {
+%%           "block": "introduction.block-5",
+%%           "fact": "experimental-design",
+%%           "sections": [
+%%             "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%           ],
+%%           "shares": true
+%%         }
+%%       ],
+%%       "document_digest": "af2b51b84256a7401dcabf5f2014bbc78ac6e2017e6e7b5d20c5391ae1273ba9",
+%%       "fixed": true,
+%%       "generation": 7,
+%%       "id": "separation::experiments::experiments-kernel-vit-ash-protocol::experiments-kernel-vit-ash-protocol-v02.md::round-1",
+%%       "kind": "separation",
+%%       "lineage": "experiments-kernel-vit-ash-protocol",
+%%       "recorded": "2026-12-09T19:17:07.401973+00:00",
+%%       "revision": "experiments-kernel-vit-ash-protocol-v02.md",
+%%       "root": "experiments",
+%%       "round": 1,
+%%       "score": 0
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-proposal",
+%%       "fact": "formulation",
+%%       "fixed": true,
+%%       "generation": 8,
+%%       "id": "materials-and-methods.mm-proposal::formulation",
+%%       "kind": "binding",
+%%       "lineage": "research-concept-kernel-attention-shallow-vision-transformers-for-calibrated",
+%%       "recorded": "2026-12-09T19:17:15.485414+00:00",
+%%       "sections": [
+%%         "Degraded accuracy-per-parameter of volcanic ash componentry classifiers deployable offline on smartphones and embedded boards for Colombian volcano monitoring",
+%%         "1. Formulation"
+%%       ]
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-borrowed-machinery",
+%%       "fact": "formulation",
+%%       "fixed": true,
+%%       "generation": 9,
+%%       "id": "materials-and-methods.mm-borrowed-machinery::formulation",
+%%       "kind": "binding",
+%%       "lineage": "research-concept-kernel-attention-shallow-vision-transformers-for-calibrated",
+%%       "recorded": "2026-12-09T19:17:15.661421+00:00",
+%%       "sections": [
+%%         "1. Formulation"
+%%       ]
+%%     },
+%%     {
+%%       "block": "experimental-setup.es-assessment",
+%%       "fact": "experimental-design",
+%%       "fixed": true,
+%%       "generation": 10,
+%%       "id": "experimental-setup.es-assessment::experimental-design",
+%%       "kind": "binding",
+%%       "lineage": "experiments-kernel-vit-ash-protocol",
+%%       "recorded": "2026-12-09T19:17:15.857475+00:00",
+%%       "sections": [
+%%         "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware",
+%%         "Reference Sources",
+%%         "Changes"
+%%       ]
+%%     },
+%%     {
+%%       "block": "limitations.lim-validation-items",
+%%       "fact": "experimental-design",
+%%       "fixed": true,
+%%       "generation": 11,
+%%       "id": "limitations.lim-validation-items::experimental-design",
+%%       "kind": "binding",
+%%       "lineage": "experiments-kernel-vit-ash-protocol",
+%%       "recorded": "2026-12-09T19:17:16.033913+00:00",
+%%       "sections": [
+%%         "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%       ]
+%%     },
+%%     {
+%%       "block": "abstract.slot-5",
+%%       "fact": "experimental-design",
+%%       "fixed": true,
+%%       "generation": 12,
+%%       "id": "abstract.slot-5::experimental-design",
+%%       "kind": "binding",
+%%       "lineage": "experiments-kernel-vit-ash-protocol",
+%%       "recorded": "2026-12-09T19:17:16.220857+00:00",
+%%       "sections": [
+%%         "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%       ]
+%%     },
+%%     {
+%%       "block": "introduction.block-5",
+%%       "fact": "experimental-design",
+%%       "fixed": true,
+%%       "generation": 13,
+%%       "id": "introduction.block-5::experimental-design",
+%%       "kind": "binding",
+%%       "lineage": "experiments-kernel-vit-ash-protocol",
+%%       "recorded": "2026-12-09T19:17:16.363132+00:00",
+%%       "sections": [
+%%         "Experiments for a calibrated shallow kernel-attention vision transformer that classifies volcanic ash particles on edge hardware"
+%%       ]
+%%     },
+%%     {
+%%       "assignments": [
+%%         {
+%%           "block": "materials-and-methods.mm-dataset",
+%%           "fact": "dataset",
+%%           "sections": [
+%%             "What the data is",
+%%             "Access and license",
+%%             "What the data can and cannot support"
+%%           ]
+%%         },
+%%         {
+%%           "block": "introduction.block-1",
+%%           "fact": "dataset",
+%%           "sections": [
+%%             "What the data is",
+%%             "What the data can and cannot support"
+%%           ],
+%%           "shares": true
+%%         },
+%%         {
+%%           "block": "abstract.slot-1",
+%%           "fact": "dataset",
+%%           "sections": [
+%%             "What the data is",
+%%             "What the data can and cannot support"
+%%           ],
+%%           "shares": true
+%%         }
+%%       ],
+%%       "document_digest": "d264578aa9f562641b9f21c096a9b20e42f89bc0a0853388b77d9da7773e7878",
+%%       "fixed": true,
+%%       "generation": 14,
+%%       "id": "separation::evidence::volcashdb-2025::volcashdb-2025.md::round-1",
+%%       "kind": "separation",
+%%       "lineage": "volcashdb-2025",
+%%       "recorded": "2026-12-09T19:17:32.203243+00:00",
+%%       "revision": "volcashdb-2025.md",
+%%       "root": "evidence",
+%%       "round": 1,
+%%       "score": 0
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-dataset",
+%%       "fact": "dataset",
+%%       "fixed": true,
+%%       "generation": 15,
+%%       "id": "materials-and-methods.mm-dataset::dataset",
+%%       "kind": "binding",
+%%       "lineage": "volcashdb-2025",
+%%       "recorded": "2026-12-09T19:17:36.763290+00:00",
+%%       "sections": [
+%%         "What the data is",
+%%         "Access and license",
+%%         "What the data can and cannot support"
+%%       ]
+%%     },
+%%     {
+%%       "block": "introduction.block-1",
+%%       "fact": "dataset",
+%%       "fixed": true,
+%%       "generation": 16,
+%%       "id": "introduction.block-1::dataset",
+%%       "kind": "binding",
+%%       "lineage": "volcashdb-2025",
+%%       "recorded": "2026-12-09T19:17:36.955812+00:00",
+%%       "sections": [
+%%         "What the data is",
+%%         "What the data can and cannot support"
+%%       ]
+%%     },
+%%     {
+%%       "block": "abstract.slot-1",
+%%       "fact": "dataset",
+%%       "fixed": true,
+%%       "generation": 17,
+%%       "id": "abstract.slot-1::dataset",
+%%       "kind": "binding",
+%%       "lineage": "volcashdb-2025",
+%%       "recorded": "2026-12-09T19:17:37.122750+00:00",
+%%       "sections": [
+%%         "What the data is",
+%%         "What the data can and cannot support"
+%%       ]
+%%     },
+%%     {
+%%       "fixed": true,
+%%       "generation": 18,
+%%       "id": "keyword-bounds",
+%%       "kind": "declaration",
+%%       "recorded": "2026-12-09T19:32:56.582719+00:00",
+%%       "value": "5 keywords (operator decision 2026-12-09; Bulletin of Volcanology permits 4 to 6)"
+%%     },
+%%     {
+%%       "fixed": true,
+%%       "generation": 19,
+%%       "id": "classification-line",
+%%       "kind": "declaration",
+%%       "recorded": "2026-12-09T19:32:56.765400+00:00",
+%%       "value": "ACM CCS 2012: Computing methodologies → Artificial intelligence → Computer vision → Computer vision problems → Object recognition; Applied computing → Physical sciences and engineering → Earth and atmospheric sciences"
+%%     },
+%%     {
+%%       "fixed": true,
+%%       "generation": 20,
+%%       "id": "ethics-approval",
+%%       "kind": "declaration",
+%%       "recorded": "2026-12-09T19:32:56.918109+00:00",
+%%       "value": "Not applicable. The study analyses only a public, openly licensed dataset of volcanic ash particle images (VolcAshDB, CC-BY-4.0) and involves no human participants or animals; the operator stated that no ethics approval is required (2026-12-09)."
+%%     },
+%%     {
+%%       "fixed": true,
+%%       "generation": 21,
+%%       "id": "author-roles",
+%%       "kind": "declaration",
+%%       "recorded": "2026-12-09T19:36:22.160706+00:00",
+%%       "value": "Authors, in order: Laura Isabella Valero-Mora (LIVM), German Castellanos-Dominguez (GCD), [member-1] [member-1] [member-1]-[member-1] (AMAM; corresponding author). Conceptualization, LIVM and AMAM; methodology, LIVM and GCD; software, GCD; validation, GCD; formal analysis, LIVM; investigation, LIVM; resources, AMAM; data curation, AMAM; writing (original draft), LIVM and GCD; writing (review and editing), AMAM; visualization, GCD; supervision, AMAM. Roles assigned by the operator on 2026-12-09 following the pattern of the group's qmleegV2 paper."
+%%     },
+%%     {
+%%       "basis": {
+%%         "evidence": "2132aa01af458dbe0f9edbb948cd80d126200cb8bc118fae461416ca7d01e176",
+%%         "experiments": "b921716abc5034499812891aa7be68743a02a96faac4e4fb0b53f1dc224eed30"
+%%       },
+%%       "fixed": true,
+%%       "generation": 23,
+%%       "id": "dataset",
+%%       "kind": "fact",
+%%       "recorded": "2026-12-09T21:03:59.279723+00:00",
+%%       "resolution": "VolcAshDB (Benet et al., Scientific Data 2025, doi 10.1038/s41597-025-04942-9; figshare doi 10.6084/m9.figshare.c.7644656; CC-BY-4.0): official preparation datasets/volcashdb-2025/PREPARATION.md v1, labels.csv sha256 72ad0530a7e4876627cf3320255c5dcfa8f99ce5cb0c6daeb703679365b54239, 9087 rows, 22 sample groups, four classes; evidence guidance/data-paper/volcashdb-2025/volcashdb-2025.md and guidance/reference-papers/benet2025-volcashdb-dataset/"
+%%     }
+%%   ]
+%% }
+%% paper-writing declarations end
+%% paper-writing provenance begin sha256=51d9ed52394ff7d806d9edab51ade97aa3d49211e4c2d945d7942d6f04a5824e
+%% {
+%%   "records": [
+%%     {
+%%       "block": "back-matter.bm-conflicts-of-interest",
+%%       "contract": "./sections/10-back-matter.md",
+%%       "contract_sha256": "74d1552f16d3905df798cce2048cd74e4aa35f71091ca3b00a117ce2ad582fc7",
+%%       "generation": 3,
+%%       "written": "2026-12-09T19:11:25.118422+00:00"
+%%     },
+%%     {
+%%       "block": "back-matter.bm-ethics-statement",
+%%       "contract": "./sections/10-back-matter.md",
+%%       "contract_sha256": "74d1552f16d3905df798cce2048cd74e4aa35f71091ca3b00a117ce2ad582fc7",
+%%       "generation": 20,
+%%       "written": "2026-12-09T19:36:03.337820+00:00"
+%%     },
+%%     {
+%%       "block": "back-matter.bm-informed-consent",
+%%       "contract": "./sections/10-back-matter.md",
+%%       "contract_sha256": "74d1552f16d3905df798cce2048cd74e4aa35f71091ca3b00a117ce2ad582fc7",
+%%       "generation": 20,
+%%       "written": "2026-12-09T19:36:03.540847+00:00"
+%%     },
+%%     {
+%%       "block": "back-matter.bm-author-contributions",
+%%       "contract": "./sections/10-back-matter.md",
+%%       "contract_sha256": "74d1552f16d3905df798cce2048cd74e4aa35f71091ca3b00a117ce2ad582fc7",
+%%       "generation": 21,
+%%       "written": "2026-12-09T19:39:37.248924+00:00"
+%%     },
+%%     {
+%%       "block": "abstract.slot-5",
+%%       "contract": "./sections/08-abstract.md",
+%%       "contract_sha256": "a53ea54093cccdf2d3ef73bf504a0ef42069400ceb2673e6aa2a8be1a6065552",
+%%       "generation": 21,
+%%       "written": "2026-12-09T19:43:04.845764+00:00"
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-borrowed-machinery",
+%%       "contract": "./sections/01-materials-and-methods.md",
+%%       "contract_sha256": "82867757c110c8d7b8011f37a0574f0da85cbe98c09dd14eb5fcd788f7b2ffa0",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:07:22.604781+00:00"
+%%     },
+%%     {
+%%       "block": "conclusions.concl-block-1",
+%%       "contract": "./sections/07-conclusions.md",
+%%       "contract_sha256": "dd076d1b1390fbbe07e2c7259c0dfed7d369c50455a680110f8d683db5ef3ad3",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:34:30.544527+00:00"
+%%     },
+%%     {
+%%       "block": "abstract.slot-2",
+%%       "contract": "./sections/08-abstract.md",
+%%       "contract_sha256": "a53ea54093cccdf2d3ef73bf504a0ef42069400ceb2673e6aa2a8be1a6065552",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:40:59.027661+00:00"
+%%     },
+%%     {
+%%       "block": "abstract.slot-3",
+%%       "contract": "./sections/08-abstract.md",
+%%       "contract_sha256": "a53ea54093cccdf2d3ef73bf504a0ef42069400ceb2673e6aa2a8be1a6065552",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:41:39.338674+00:00"
+%%     },
+%%     {
+%%       "block": "title-and-keywords.title",
+%%       "contract": "./sections/09-title-and-keywords.md",
+%%       "contract_sha256": "15ac42cc9b18075ab49faeff532df1a61a26797865f9190291771b0609ce1ea2",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:44:03.476855+00:00"
+%%     },
+%%     {
+%%       "block": "limitations.lim-validation-items",
+%%       "contract": "./sections/04-limitations.md",
+%%       "contract_sha256": "69e4946072fef6415cf334840db123153f5485d05c213147b91c9c1e23ba2e6f",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:46:57.560220+00:00"
+%%     },
+%%     {
+%%       "block": "title-and-keywords.keywords",
+%%       "contract": "./sections/09-title-and-keywords.md",
+%%       "contract_sha256": "15ac42cc9b18075ab49faeff532df1a61a26797865f9190291771b0609ce1ea2",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:48:38.896692+00:00"
+%%     },
+%%     {
+%%       "block": "introduction.block-4a",
+%%       "contract": "./sections/06-introduction.md",
+%%       "contract_sha256": "b5609d442587b199d734a774adc304e5f8ff9c9f8eb1668dd22182932f23e95e",
+%%       "generation": 21,
+%%       "written": "2026-12-09T20:55:36.844787+00:00"
+%%     },
+%%     {
+%%       "block": "back-matter.bm-ai-use-declaration",
+%%       "contract": "./sections/10-back-matter.md",
+%%       "contract_sha256": "74d1552f16d3905df798cce2048cd74e4aa35f71091ca3b00a117ce2ad582fc7",
+%%       "generation": 21,
+%%       "written": "2026-12-09T21:00:06.678224+00:00"
+%%     },
+%%     {
+%%       "block": "introduction.block-1",
+%%       "contract": "./sections/06-introduction.md",
+%%       "contract_sha256": "b5609d442587b199d734a774adc304e5f8ff9c9f8eb1668dd22182932f23e95e",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:09:23.974251+00:00"
+%%     },
+%%     {
+%%       "block": "limitations.lim-proposal-items",
+%%       "contract": "./sections/04-limitations.md",
+%%       "contract_sha256": "69e4946072fef6415cf334840db123153f5485d05c213147b91c9c1e23ba2e6f",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:09:29.153100+00:00"
+%%     },
+%%     {
+%%       "block": "introduction.block-2",
+%%       "contract": "./sections/06-introduction.md",
+%%       "contract_sha256": "b5609d442587b199d734a774adc304e5f8ff9c9f8eb1668dd22182932f23e95e",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:09:34.210015+00:00"
+%%     },
+%%     {
+%%       "block": "conclusions.concl-block-4",
+%%       "contract": "./sections/07-conclusions.md",
+%%       "contract_sha256": "dd076d1b1390fbbe07e2c7259c0dfed7d369c50455a680110f8d683db5ef3ad3",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:09:47.614374+00:00"
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-proposal",
+%%       "contract": "./sections/01-materials-and-methods.md",
+%%       "contract_sha256": "82867757c110c8d7b8011f37a0574f0da85cbe98c09dd14eb5fcd788f7b2ffa0",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:11:06.286740+00:00"
+%%     },
+%%     {
+%%       "block": "related-work.rw-preamble",
+%%       "contract": "./sections/05-related-work.md",
+%%       "contract_sha256": "109e691ad2ae24ca02b2e6139192e44482a19e86bda57d62f2e3a372d86e1929",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:12:01.777023+00:00"
+%%     },
+%%     {
+%%       "block": "related-work.rw-panorama",
+%%       "contract": "./sections/05-related-work.md",
+%%       "contract_sha256": "109e691ad2ae24ca02b2e6139192e44482a19e86bda57d62f2e3a372d86e1929",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:16:37.697491+00:00"
+%%     },
+%%     {
+%%       "block": "related-work.rw-problem-blocks",
+%%       "contract": "./sections/05-related-work.md",
+%%       "contract_sha256": "109e691ad2ae24ca02b2e6139192e44482a19e86bda57d62f2e3a372d86e1929",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:23:29.311675+00:00"
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-dataset",
+%%       "contract": "./sections/01-materials-and-methods.md",
+%%       "contract_sha256": "82867757c110c8d7b8011f37a0574f0da85cbe98c09dd14eb5fcd788f7b2ffa0",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:57:05.798600+00:00"
+%%     },
+%%     {
+%%       "block": "abstract.slot-1",
+%%       "contract": "./sections/08-abstract.md",
+%%       "contract_sha256": "a53ea54093cccdf2d3ef73bf504a0ef42069400ceb2673e6aa2a8be1a6065552",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:57:17.924994+00:00"
+%%     },
+%%     {
+%%       "block": "related-work.rw-closing",
+%%       "contract": "./sections/05-related-work.md",
+%%       "contract_sha256": "109e691ad2ae24ca02b2e6139192e44482a19e86bda57d62f2e3a372d86e1929",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:57:51.441869+00:00"
+%%     },
+%%     {
+%%       "block": "materials-and-methods.mm-preamble",
+%%       "contract": "./sections/01-materials-and-methods.md",
+%%       "contract_sha256": "82867757c110c8d7b8011f37a0574f0da85cbe98c09dd14eb5fcd788f7b2ffa0",
+%%       "generation": 23,
+%%       "written": "2026-12-09T21:57:59.926323+00:00"
+%%     },
+%%     {
+%%       "block": "introduction.block-3",
+%%       "contract": "./sections/06-introduction.md",
+%%       "contract_sha256": "b5609d442587b199d734a774adc304e5f8ff9c9f8eb1668dd22182932f23e95e",
+%%       "generation": 23,
+%%       "written": "2026-12-09T22:02:52.810725+00:00"
+%%     },
+%%     {
+%%       "block": "related-work.rw-synthesis-artefact",
+%%       "contract": "./sections/05-related-work.md",
+%%       "contract_sha256": "109e691ad2ae24ca02b2e6139192e44482a19e86bda57d62f2e3a372d86e1929",
+%%       "generation": 23,
+%%       "written": "2026-12-09T22:03:42.645428+00:00"
+%%     }
+%%   ]
+%% }
+%% paper-writing provenance end

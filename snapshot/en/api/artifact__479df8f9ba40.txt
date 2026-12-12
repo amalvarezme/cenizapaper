@@ -1,0 +1,104 @@
+# Journal candidates: Q1-Q2, no author fee, shortest review time
+
+Request (S3): "explora a que revistas q1 o q2 podemos enviar el paper, que no requieran pago, mira el mejor match con menos tiempo de revision posible".
+
+Generated 2026-12-09. Paper profile read from `paper/sections/title-working.md` and `paper/sections/abstract-working.md`, because `paper/main.tex` holds no written blocks yet:
+
+- Title: "Kernel-attention shallow vision transformers for calibrated edge classification of Colombian volcanic ash"
+- Keywords: "volcanic ash; particle classification; vision transformer; kernel attention; random features; Gaussian process; knowledge distillation; edge computing; uncertainty calibration"
+- Abstract (114 words, working profile): "Volcanic ash componentry classification supports eruption monitoring, but classifiers that run offline on smartphones and embedded boards lose accuracy per parameter [...]"
+
+## How the search ran
+
+- SJR file: `~/.cache/papersmith/sjr/scimagojr-2025.csv` (SCImago 2025, imported). Every quartile below is an SJR 2025 best quartile. None is a proxy.
+- Run 1 (`--source auto`, Asta key present): Asta relevance search, then an OpenAlex lookup by DOI. It returned only 3 Q1-Q2 journals (Journal of Petroleum Geology, Computers in Biology and Medicine, International Transactions on Electrical Energy Systems), each with 1 similar work. That is too thin to rank, so it was superseded.
+- Run 2 (`--source openalex`, the run kept in `paper/journal-candidates.json`, generated_at 2026-12-09T18:58:58Z): `providers.similar_works = [openalex]`, `metadata = [openalex, sjr]`, `quartile = sjr`, `fallback.used = false`, 30 candidates, `excluded_reasons.quartile_range = 5`. Notes from the CLI: "paper/refs.bib holds no entries: the cited-venues signal is inactive"; "review_time estimates submission-to-acceptance from public article histories, including revision rounds; it is not the time to first decision."
+- Fee filter: `--max-apc 0` was **not** used. The CLI keeps a journal only when its published APC is at or below N, and OpenAlex gives a hybrid journal its open-access price. In run 2, 22 of the 30 candidates have `is_oa: false` (hybrid or subscription) and still carry `apc_usd` values of 2450-4290. `--max-apc 0` would therefore drop exactly the hybrid journals whose subscription route costs the author nothing. I filtered by hand instead. A journal qualifies only when its own site confirms a fee-free route: diamond open access, or a subscription route stated as free of APC.
+
+### What the CLI found, and why it is not enough on its own
+
+The application facet was searched with the phrases "volcanic ash", "particle classification", "edge computing" and "calibrated edge classification" (`query.facets`). The paper's keyword "edge computing" pulled the topic profile toward IoT: the top `query.topics` are "IoT and Edge/Fog Computing" (0.25) and "Advanced Neural Network Applications" (0.14). As a result, none of the 30 CLI candidates is a geoscience or volcanology journal. The CLI's top five, in its own order and with its own numbers:
+
+| CLI rank | Journal | Quartile (source) | is_oa / apc_usd (OpenAlex) | fit_score | Review time (CLI) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | IEEE Internet of Things Journal | Q1 (sjr 2025) | false / 2645 | 0.9787 | no public data (n=1) |
+| 2 | IEEE Access | Q1 (sjr 2025) | true / 2075 (OA, APC) | 0.6341 | no public data |
+| 3 | Sensors | Q1 (sjr 2025) | true / 3137 (OA, APC) | 0.4806 | 35 d median, n=40, pubmed |
+| 4 | Applied Sciences | Q2 (sjr 2025) | true / 2896 (OA, APC) | 0.4389 | no public data |
+| 5 | Engineering Applications of Artificial Intelligence | Q1 (sjr 2025) | false / 3200 | 0.4872 | no public data |
+
+Fully open-access candidates with a published APC (IEEE Access, Sensors, Applied Sciences, Scientific Reports, Frontiers in Plant Science, IEEE Open Journal of the Communications Society, Smart Agricultural Technology) fail the no-fee criterion. The remaining hybrid candidates (IEEE IoT Journal, EAAI, Pattern Recognition, the IEEE Transactions titles and others) are general ML, IoT or computing venues. For these I did not read the scope pages, and their fee-free route is **unverified on their sites** (scope page unread). They stay in the JSON at their CLI ranks.
+
+### Domain shortlist (supplementary; not a CLI ranking)
+
+Two kinds of evidence point to the journals that publish work like this paper:
+
+- The workspace's own SOTA pool (`sota-pool/candidates.json`). The dataset paper was published in **Bulletin of Volcanology**: "VolcAshDB: a Volcanic Ash DataBase of classified particle images and features" (2024, doi:10.1007/s00445-023-01695-4). A related ML paper, "Volcanic Ash Classification Through Machine Learning", appeared in Geochemistry, Geophysics, Geosystems (2024, doi:10.1029/2023GC011224).
+- An OpenAlex `group_by=primary_location.source.id` count over articles since 2019, run 2026-12-09 without a contact email. Bulletin of Volcanology holds 5 works for `"volcanic ash" "deep learning"` and 13 for `"volcanic ash" "machine learning" classification`. It is the only volcanology journal in either top 20. The other venues in those lists are Remote Sensing, Scientific Reports, Materials and similar, and every one of them is APC open access or off-topic.
+
+Quartiles below come from the imported SJR 2025 file, matched by ISSN. Review times are **declared by the journal** ("Submission to first decision (median)"), read on 2026-12-09. They measure the first decision, not acceptance. None of these journals is in the CLI output, so none has a CLI estimate.
+
+| Rank | Journal | Quartile (source) | Fee route (journal's own page) | Review time (declared by the journal) | Scope fit |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Bulletin of Volcanology (Springer, ISSN 0258-8900) | Q1 (sjr 2025; Geochemistry and Petrology Q1) | Hybrid; subscription route "no APC charges apply" | 16 days, https://link.springer.com/journal/445 | Strong: volcanic products, and the VolcAshDB dataset was published here |
+| 2 | Earth Science Informatics (Springer, ISSN 1865-0473) | Q1 (sjr 2025) | Hybrid; subscription route "no APC charges apply" | 7 days, https://link.springer.com/journal/12145 | Good: computational methods for Earth science, but no volcanology evidence |
+| 3 | Journal of Real-Time Image Processing (Springer, ISSN 1861-8200) | Q1 (sjr 2025; Information Systems Q1) | Hybrid; subscription route "no APC charges apply" | 2 days, https://link.springer.com/journal/11554 | Partial: covers edge latency, but has no geoscience scope |
+| 4 | Volcanica (ISSN 2610-3540) | Q1 (sjr 2025; SJR file marks it Open Access Diamond = Yes) | Diamond OA per the SJR file and DOAJ (`apc.has_apc: false`); **journal site unreachable** | not read | Likely strong; **scope page unread** (jvolcanica.org did not answer on 2026-12-09) |
+| 5 | Computers & Geosciences (Elsevier, ISSN 0098-3004) | Q1 (sjr 2025) | SJR file: Open Access = No; **fee route unverified** | not read | **Scope page unread** (ScienceDirect answered with a captcha, which was not bypassed) |
+| 6 | Journal of Volcanology and Geothermal Research (Elsevier, ISSN 0377-0273) | Q1 (sjr 2025) | **unverified**, same captcha | not read | **Scope page unread** |
+
+Excluded because they charge an author fee (APC open access only):
+
+- Geochemistry, Geophysics, Geosystems: DOAJ lists an APC of USD 3000.
+- Artificial Intelligence in Geosciences: its own page (https://www.keaipublishing.com/en/journals/artificial-intelligence-in-geosciences/open-access-journal/) says "this journal has an open access fee (also known as an article publishing charge APC) which needs to be paid by the authors [...] the APC will be USD 1100".
+- Applied Computing and Geosciences: DOAJ APC USD 2230.
+- Journal of Applied Volcanology: DOAJ APC USD 2090.
+- Frontiers in Earth Science: DOAJ APC CHF 3150.
+
+The DOAJ figures come from DOAJ's API, a third party, and are labelled as such.
+
+## 1. Bulletin of Volcanology (best match)
+
+- **Why it fits.** The paper: "Volcanic ash componentry classification supports eruption monitoring". The journal (https://link.springer.com/journal/445/aims-and-scope): "The Bulletin of Volcanology publishes papers on volcanoes, their products, their eruptive behavior, and their hazards." The paper trains and evaluates on VolcAshDB, and VolcAshDB was published in this journal (2024, doi:10.1007/s00445-023-01695-4). The OpenAlex counts above also place it first among volcanology venues for ML on volcanic ash.
+- **Scope risks.** The aims stress "understanding the deeper structure of volcanoes, and the evolution of magmatic systems". A paper centred on attention kernels and edge latency may be read as a methods paper. It should lead with componentry for eruption monitoring and keep the ML theory compact. The journal also "is the official journal of the International Association of Volcanology and Chemistry of the Earth's Interior (IAVCEI)", so its readers are volcanologists rather than ML specialists.
+- **OA and APC.** From https://link.springer.com/journal/445/how-to-publish-with-us: "Bulletin of Volcanology is a hybrid journal." and "Authors can also choose to publish under the subscription publishing model (no APC charges apply); both options will be offered after the paper has been accepted." The OA option costs "£2790.00 GBP / $4290.00 USD / €3190.00 EUR" and is optional. Also: "Color art is free of charge for print and online publication." (submission guidelines)
+- **Quartile and its source.** Q1, SJR 2025 (imported file), category Geochemistry and Petrology (Q1).
+- **Review time.** Declared by the journal: "Submission to first decision (median) 16 days" (https://link.springer.com/journal/445, read 2026-12-09). There is no CLI submission-to-acceptance estimate, because the journal is not in the CLI output.
+- **Fit to the format.** "Research Articles should not exceed 7000 words [...] plus 14 tables and/or figures." The journal asks for an abstract of 150-250 words and 4-6 keywords. The working profile has 114 words and 9 keywords, so both must change before submission.
+
+## 2. Earth Science Informatics
+
+- **Why it fits.** From https://link.springer.com/journal/12145: "Appropriate subject matter include: Articles on the application of formal and computational methods, computational Earth science, spatial and temporal analyses, and all aspects of computer applications to the Earth system."
+- **Scope risks.** The journal has no volcanology-specific evidence in the SOTA pool or the OpenAlex counts.
+- **OA and APC.** From https://link.springer.com/journal/12145/how-to-publish-with-us: "Earth Science Informatics is a hybrid journal." and the subscription route has "no APC charges apply". The OA APC is "£2690.00 GBP / $3990.00 USD / €3090.00 EUR" and is optional.
+- **Quartile.** Q1, SJR 2025.
+- **Review time.** Declared by the journal: "Submission to first decision (median) 7 days" (https://link.springer.com/journal/12145, read 2026-12-09).
+
+## 3. Journal of Real-Time Image Processing
+
+- **Why it fits.** From https://link.springer.com/journal/11554: the journal "is the only one that is solely dedicated to the real-time aspects of image and video processing such as computational complexity, frame processing rate of operation, real-time hardware implementation, real-time software optimization". That matches the INT8 Raspberry Pi 5 latency claims.
+- **Scope risks.** "To fall within the real-time scope of the journal, submitted manuscripts must address and discuss real-time issues for review consideration." The volcanology contribution would be secondary here.
+- **OA and APC.** Hybrid, and the subscription route has "no APC charges apply" (https://link.springer.com/journal/11554/how-to-publish-with-us). The OA APC is "£2490.00 GBP / $3390.00 USD / €2790.00 EUR" and is optional.
+- **Quartile.** Q1, SJR 2025.
+- **Review time.** Declared by the journal: "Submission to first decision (median) 2 days" (https://link.springer.com/journal/11554, read 2026-12-09).
+
+## 4-6. Volcanica, Computers & Geosciences, Journal of Volcanology and Geothermal Research
+
+These three had no page that could be read on 2026-12-09:
+
+- Volcanica: jvolcanica.org resolved but never answered, over curl, WebFetch and a browser.
+- Computers & Geosciences and JVGR: ScienceDirect answered "Are you a robot?".
+
+Their quartiles come from the SJR file. Their scope, fee route and review time are unread, so they are not ranked on those criteria. Volcanica is the one worth re-checking: the SJR file marks it diamond open access, and DOAJ records `apc.has_apc: false` and `other_charges.has_other_charges: false`.
+
+## Best match
+
+**Bulletin of Volcanology.** It is the only shortlisted journal that meets all three criteria on its own pages:
+
+- (a) Strongest scope fit: "publishes papers on volcanoes, their products". It also published the dataset the paper runs on.
+- (b) A confirmed fee-free route: "subscription publishing model (no APC charges apply)".
+- (c) A short measured first decision: "Submission to first decision (median) 16 days".
+
+Earth Science Informatics (7 days) and the Journal of Real-Time Image Processing (2 days) decide faster but fit the volcanology subject less well, and scope comes first in the ranking. Earth Science Informatics is the natural fallback. The choice is the operator's.
+
+Nothing was submitted, and no editor was contacted.

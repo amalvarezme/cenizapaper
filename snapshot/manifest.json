@@ -1,0 +1,1002 @@
+{
+ "version": 1,
+ "generated": "2026-12-12T00:52:06Z",
+ "workspace": "cenizapaper",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "ai_history": true,
+ "entries": {
+  "/api/agents": {
+   "file": "snapshot/en/api/agents.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/agents?lang=es": {
+   "file": "snapshot/es/api/agents__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/ai-history": {
+   "file": "snapshot/en/api/ai-history.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/ai-history/session?lang=es&ref=claude-code%3A1f13d22e": {
+   "file": "snapshot/en/api/ai-history/session__30ab59564263.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/ai-history/session?lang=es&ref=claude-code%3A340ad897": {
+   "file": "snapshot/en/api/ai-history/session__44b8284fdb2a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/ai-history/session?ref=claude-code%3A1f13d22e": {
+   "file": "snapshot/en/api/ai-history/session__30ab59564263.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/ai-history/session?ref=claude-code%3A340ad897": {
+   "file": "snapshot/en/api/ai-history/session__44b8284fdb2a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/ai-history?lang=es": {
+   "file": "snapshot/es/api/ai-history__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-10.json": {
+   "file": "snapshot/en/api/artifact__c42e84da62b0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-11.json": {
+   "file": "snapshot/en/api/artifact__41f66541131a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-12.json": {
+   "file": "snapshot/en/api/artifact__5db354e9f7aa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-13.json": {
+   "file": "snapshot/en/api/artifact__60580201af0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-2.json": {
+   "file": "snapshot/en/api/artifact__84c32545d7c0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-3.json": {
+   "file": "snapshot/en/api/artifact__fcdd5f191f1e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-4.json": {
+   "file": "snapshot/en/api/artifact__e928aba4a4bf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-5.json": {
+   "file": "snapshot/en/api/artifact__2fddad8435e8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-6.json": {
+   "file": "snapshot/en/api/artifact__456c224aede4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-7.json": {
+   "file": "snapshot/en/api/artifact__093999cccfe7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-8.json": {
+   "file": "snapshot/en/api/artifact__318c6d7bb1fd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07-9.json": {
+   "file": "snapshot/en/api/artifact__d9614097fbe5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-07.json": {
+   "file": "snapshot/en/api/artifact__e7b15d4cab3e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-kernel-vit-ash-protocol-v01.md": {
+   "file": "snapshot/en/api/artifact__32ba7ce7b747.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-kernel-vit-ash-protocol-v02.md": {
+   "file": "snapshot/en/api/artifact__8ba89671ade1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fkernel-vit-ash%2Frequirements.txt": {
+   "file": "snapshot/en/api/artifact__d8819b1d1131.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2FFigures%2Ffig-kvit-summary.pdf": {
+   "file": "snapshot/en/api/artifact__504973976db4.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2FFigures%2Ffig-volcashdb-acquisition.pdf": {
+   "file": "snapshot/en/api/artifact__b0b9f22608d1.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=papersmith.yaml": {
+   "file": "snapshot/en/api/artifact__24b6d9e062f2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r01.md": {
+   "file": "snapshot/en/api/artifact__72f634433fee.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r01.sky.json": {
+   "file": "snapshot/en/api/artifact__fb6c592ea43f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md": {
+   "file": "snapshot/en/api/artifact__374f95d56123.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json": {
+   "file": "snapshot/en/api/artifact__4a48e0169125.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r03.md": {
+   "file": "snapshot/en/api/artifact__43af8fa26ebb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r04.md": {
+   "file": "snapshot/en/api/artifact__0f735927a636.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r04.sky.json": {
+   "file": "snapshot/en/api/artifact__d61cf7e1450b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=requirements.txt": {
+   "file": "snapshot/en/api/artifact__8a01722a0cee.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sota-pool%2Fcandidates.json": {
+   "file": "snapshot/en/api/artifact__af7a2d0390ad.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-10.json": {
+   "file": "snapshot/en/api/artifact__c42e84da62b0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-11.json": {
+   "file": "snapshot/en/api/artifact__41f66541131a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-12.json": {
+   "file": "snapshot/en/api/artifact__5db354e9f7aa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-13.json": {
+   "file": "snapshot/en/api/artifact__60580201af0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-2.json": {
+   "file": "snapshot/en/api/artifact__84c32545d7c0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-3.json": {
+   "file": "snapshot/en/api/artifact__fcdd5f191f1e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-4.json": {
+   "file": "snapshot/en/api/artifact__e928aba4a4bf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-5.json": {
+   "file": "snapshot/en/api/artifact__2fddad8435e8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-6.json": {
+   "file": "snapshot/en/api/artifact__456c224aede4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-7.json": {
+   "file": "snapshot/en/api/artifact__093999cccfe7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-8.json": {
+   "file": "snapshot/en/api/artifact__318c6d7bb1fd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07-9.json": {
+   "file": "snapshot/en/api/artifact__d9614097fbe5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-07.json": {
+   "file": "snapshot/en/api/artifact__e7b15d4cab3e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-kernel-vit-ash-protocol-v01.md": {
+   "file": "snapshot/en/api/artifact__32ba7ce7b747.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-kernel-vit-ash-protocol-v02.md": {
+   "file": "snapshot/en/api/artifact__8ba89671ade1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fkernel-vit-ash%2Frequirements.txt": {
+   "file": "snapshot/en/api/artifact__d8819b1d1131.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2FFigures%2Ffig-kvit-summary.pdf": {
+   "file": "snapshot/en/api/artifact__504973976db4.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2FFigures%2Ffig-volcashdb-acquisition.pdf": {
+   "file": "snapshot/en/api/artifact__b0b9f22608d1.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=papersmith.yaml": {
+   "file": "snapshot/en/api/artifact__24b6d9e062f2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r01.md": {
+   "file": "snapshot/en/api/artifact__72f634433fee.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r01.sky.json": {
+   "file": "snapshot/en/api/artifact__fb6c592ea43f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.md": {
+   "file": "snapshot/en/api/artifact__374f95d56123.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r02.sky.json": {
+   "file": "snapshot/en/api/artifact__4a48e0169125.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r03.md": {
+   "file": "snapshot/en/api/artifact__43af8fa26ebb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r04.md": {
+   "file": "snapshot/en/api/artifact__0f735927a636.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-kernel-attention-shallow-vision-transformers-for-calibrated-r04.sky.json": {
+   "file": "snapshot/en/api/artifact__d61cf7e1450b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=requirements.txt": {
+   "file": "snapshot/en/api/artifact__8a01722a0cee.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=sota-pool%2Fcandidates.json": {
+   "file": "snapshot/en/api/artifact__af7a2d0390ad.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/candidates/view": {
+   "file": "snapshot/en/api/atlas/candidates/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/candidates/view?lang=es": {
+   "file": "snapshot/es/api/atlas/candidates/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/cited-papers": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/cited-papers?lang=es": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage?lang=es": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view": {
+   "file": "snapshot/en/api/atlas/manuscript-graph/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view?lang=es": {
+   "file": "snapshot/es/api/atlas/manuscript-graph/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/novelty/view": {
+   "file": "snapshot/en/api/atlas/novelty/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/novelty/view?lang=es": {
+   "file": "snapshot/es/api/atlas/novelty/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs00445-023-01695-4": {
+   "file": "snapshot/en/api/atlas/reference__006457c64966.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs00445-023-01695-4&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__006457c64966.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs11263-024-02035-5": {
+   "file": "snapshot/en/api/atlas/reference__a1a6c7fd11e0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs11263-024-02035-5&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a1a6c7fd11e0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1029%2F2023GC011224": {
+   "file": "snapshot/en/api/atlas/reference__424ac853503b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1029%2F2023GC011224&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__424ac853503b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1038%2Fs41597-025-04942-9": {
+   "file": "snapshot/en/api/atlas/reference__74352156568e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1038%2Fs41597-025-04942-9&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__74352156568e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FTPAMI.2021.3097011": {
+   "file": "snapshot/en/api/atlas/reference__b6cc814838fd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FTPAMI.2021.3097011&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__b6cc814838fd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3389%2Ffrai.2025.1612502": {
+   "file": "snapshot/en/api/atlas/reference__42e7c2c73703.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3389%2Ffrai.2025.1612502&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__42e7c2c73703.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fapp13137853": {
+   "file": "snapshot/en/api/atlas/reference__740fb3bb2310.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fapp13137853&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__740fb3bb2310.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1503.02531": {
+   "file": "snapshot/en/api/atlas/reference__cdf75653165e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1503.02531&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__cdf75653165e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1511.02222": {
+   "file": "snapshot/en/api/atlas/reference__36bb6e4b46b5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1511.02222&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__36bb6e4b46b5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1712.05877": {
+   "file": "snapshot/en/api/atlas/reference__a1399af38d96.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1712.05877&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a1399af38d96.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1805.10522": {
+   "file": "snapshot/en/api/atlas/reference__00897fdca393.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1805.10522&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__00897fdca393.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2004.09602": {
+   "file": "snapshot/en/api/atlas/reference__f73b45cd9657.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2004.09602&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__f73b45cd9657.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2009.14794": {
+   "file": "snapshot/en/api/atlas/reference__722603cc0e2a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2009.14794&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__722603cc0e2a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2012.12877": {
+   "file": "snapshot/en/api/atlas/reference__58686c532870.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2012.12877&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__58686c532870.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2102.03902": {
+   "file": "snapshot/en/api/atlas/reference__55ce966e679e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2102.03902&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__55ce966e679e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2107.02239": {
+   "file": "snapshot/en/api/atlas/reference__a20cf391504d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2107.02239&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a20cf391504d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2110.02178": {
+   "file": "snapshot/en/api/atlas/reference__13696e49f624.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2110.02178&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__13696e49f624.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.06512": {
+   "file": "snapshot/en/api/atlas/reference__ae228d853919.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.06512&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ae228d853919.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.00403": {
+   "file": "snapshot/en/api/atlas/reference__0d1f3df36963.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.00403&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__0d1f3df36963.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.14756": {
+   "file": "snapshot/en/api/atlas/reference__f79116ae363b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.14756&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__f79116ae363b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2206.01191": {
+   "file": "snapshot/en/api/atlas/reference__c5ced3f12016.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2206.01191&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__c5ced3f12016.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2207.10666": {
+   "file": "snapshot/en/api/atlas/reference__08b6e57f2c44.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2207.10666&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__08b6e57f2c44.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2303.02444": {
+   "file": "snapshot/en/api/atlas/reference__57657010145a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2303.02444&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__57657010145a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2404.07236": {
+   "file": "snapshot/en/api/atlas/reference__f97350823675.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2404.07236&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__f97350823675.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2404.10518": {
+   "file": "snapshot/en/api/atlas/reference__0bfe3b1bfc27.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2404.10518&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__0bfe3b1bfc27.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/view": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/view?lang=es": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/candidates": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/candidates?lang=es": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations?lang=es": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments?lang=es": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/flow": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/flow?lang=es": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/journals": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals?lang=es": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model": {
+   "file": "snapshot/en/api/model.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math?lang=es": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps?lang=es": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model?lang=es": {
+   "file": "snapshot/es/api/model__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status?lang=es": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa?lang=es": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf": {
+   "file": "snapshot/en/api/pdf.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/pdf/annotations": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf/annotations?lang=es": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf?lang=es": {
+   "file": "snapshot/en/api/pdf.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/pdf?lang=es&venue=bulletin-of-volcanology": {
+   "file": "snapshot/en/api/pdf__d34a2680822b.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/pdf?venue=bulletin-of-volcanology": {
+   "file": "snapshot/en/api/pdf__d34a2680822b.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/section-translation?file=01-materials-and-methods.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__89dffa3b1b1a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=02-experimental-setup.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__90124568da6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=03-results-and-discussion.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__62078028c72e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=04-limitations.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__4bf8814d069b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=05-related-work.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__9ae4580de6ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=06-introduction.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__25c8f80062b5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=07-conclusions.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__c2b4c1be78c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=08-abstract.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__0cf9643d8d0a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=09-title-and-keywords.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__532e030d5ee3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=10-back-matter.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__5858c1cbabe0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/status": {
+   "file": "snapshot/en/api/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/status?lang=es": {
+   "file": "snapshot/es/api/status__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues/bulletin-of-volcanology": {
+   "file": "snapshot/en/api/venues/bulletin-of-volcanology.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues/bulletin-of-volcanology?lang=es": {
+   "file": "snapshot/en/api/venues/bulletin-of-volcanology.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues?lang=es": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  }
+ }
+}
